@@ -27,7 +27,7 @@ jobs:
           node-version: '24'
       - run: pip install pandas==2.3.3 numpy==2.3.4 pyarrow==22.0.0
       - run: python scripts/pro/test-weekly-nfl.py
-      - name: Tuesday publication, allowing hosted queue delays
+      - name: Weekly publication gate
         id: gate
         env:
           EVENT: ${{ github.event_name }}
@@ -44,7 +44,7 @@ jobs:
       - name: Generate from fresh completed-week observations
         if: steps.gate.outputs.publish == 'true'
         run: python scripts/pro/create-weekly-nfl.py --output /tmp/rr-weekly
-      - name: Publish one validated Tuesday snapshot
+      - name: Publish the validated weekly snapshot
         if: steps.gate.outputs.publish == 'true'
         run: |
           python - <<'PY'
@@ -53,9 +53,10 @@ jobs:
           new=json.loads(pathlib.Path('/tmp/rr-weekly/weekly-projections.json').read_text())
           old=json.loads(pathlib.Path('data/weekly-projections.json').read_text())
           today=datetime.datetime.now(ZoneInfo('America/Los_Angeles')).date()
+          tuesday=today-datetime.timedelta(days=(today.weekday()-1)%7)
           prior=datetime.datetime.fromisoformat(old['updatedAt'].replace('Z','+00:00')).astimezone(ZoneInfo('America/Los_Angeles')).date()
-          if old['season']==new['season'] and old['week']==new['week'] and prior>=today:
-              print('This week already published today; keeping the validated snapshot.')
+          if old['season']==new['season'] and old['week']==new['week'] and prior>=tuesday:
+              print('This week already published in the current release window; keeping the validated snapshot.')
           else:
               for p in pathlib.Path('/tmp/rr-weekly').iterdir():
                   if p.suffix not in ('.csv','.json'):continue

@@ -5,12 +5,12 @@ ROOT=pathlib.Path(__file__).resolve().parents[2]
 TEMPLATE_HASH='c95ac28e53c2c9550827391269dcaff95127ee8397730b33072bc81d00441d6d'
 BASE='https://github.com/nflverse/nflverse-data/releases/download/'
 def publication_allowed(event,now=None,recovery=False):
- # Hosted schedules can arrive hours late. Keep Tuesday intent, not a narrow deadline.
+ # Allow Tuesday jobs queued into Wednesday. The generator also checks kickoff.
  now=(now or datetime.datetime.now(datetime.timezone.utc)).astimezone(ZoneInfo('America/Los_Angeles'))
  if event=='workflow_dispatch' or (event=='push' and recovery):return True
  if event!='schedule':return False
- if now.weekday()!=1:raise ValueError('Scheduled NFL publication missed Tuesday; use an explicit recovery run')
- return now.hour>=8
+ if now.weekday() not in (1,2):raise ValueError('Scheduled NFL publication missed the Tuesday–Wednesday window; use an explicit recovery run')
+ return now.weekday()==2 or now.hour>=8
 def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def bind_calendar(source,season,week,games):
  if hashlib.sha256(source.encode()).hexdigest()!=TEMPLATE_HASH:raise ValueError('Established model template changed; review required')
@@ -64,7 +64,7 @@ def create(output,season=None,week=None,now=None):
   selected=season_games[season_games.week.eq(week)]
   teams=list(selected.away_team)+list(selected.home_team)
   if len(set(teams))!=len(teams):raise ValueError('Duplicate scheduled team')
-  # Tuesday creation only; never regenerate already-started games with later observations.
+  # Never regenerate already-started games with later observations.
   first=pd.to_datetime(selected.gameday+' '+selected.gametime).dt.tz_localize('America/New_York').dt.tz_convert('UTC').min()
   if first<=pd.Timestamp(now):raise ValueError('Forecast week has already started')
   inputs=work/f'data/projections/inputs/week{week}';inputs.mkdir(parents=True)
@@ -93,7 +93,7 @@ def create(output,season=None,week=None,now=None):
   for team,group in rows.groupby('Team'):
    qb=group[group.Position.eq('QB')];receivers=group[~group.Position.eq('QB')]
    if len(qb)!=1 or receivers.Targets.sum()>qb.Pass_Att.iloc[0]+.2 or abs(receivers.Rec_Yds.sum()-qb.Pass_Yds.iloc[0])>.2:raise ValueError('Team-volume validation failed')
-  manifest={'as_of':now.isoformat(),'forecast_week':week,'input_weeks':[1,week-1],'snap_weeks':[max(1,week-3),week-1],'counts':{k:int(v) for k,v in rows.Position.value_counts().items()},'model_base':'Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.','model_sha256':digest(pathlib.Path(__file__)),'generator_path':'scripts/pro/create-weekly-nfl.py','template_sha256':TEMPLATE_HASH,'bound_script_sha256':digest(runner),'sources':sources,'sha256':{p.name:digest(p) for p in inputs.iterdir()},'conditional_starters':{},'update_note':'Tuesday preliminary forecast using completed prior-week stats and current roster/injury data. No previous-week game-day overrides inherited; final availability remains subject to updates.'}
+  manifest={'as_of':now.isoformat(),'forecast_week':week,'input_weeks':[1,week-1],'snap_weeks':[max(1,week-3),week-1],'counts':{k:int(v) for k,v in rows.Position.value_counts().items()},'model_base':'Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.','model_sha256':digest(pathlib.Path(__file__)),'generator_path':'scripts/pro/create-weekly-nfl.py','template_sha256':TEMPLATE_HASH,'bound_script_sha256':digest(runner),'sources':sources,'sha256':{p.name:digest(p) for p in inputs.iterdir()},'conditional_starters':{},'update_note':'Preliminary weekly forecast using completed prior-week stats and current roster/injury data. No previous-week game-day overrides inherited; final availability remains subject to updates.'}
   manifest_path=work/f'data/projections/{season}_week{week}_run_manifest.json';manifest_path.write_text(json.dumps(manifest,indent=2))
   subprocess.run([sys.executable,'scripts/publish-weekly-projections.py'],cwd=work,check=True,capture_output=True)
   for path in (work/'data/projections').glob('*.csv'):shutil.copyfile(path,output/path.name)

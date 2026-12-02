@@ -22,9 +22,11 @@ class PublicationGateTests(unittest.TestCase):
   for stamp in ['2026-11-17T08:00:00-08:00','2026-09-08T08:00:00-07:00']:
    self.assertTrue(m.publication_allowed('schedule',self.pacific(stamp)))
   self.assertFalse(m.publication_allowed('schedule',self.pacific('2026-11-17T07:30:00-08:00')))
+ def test_delayed_wednesday_job_still_publishes(self):
+  self.assertTrue(m.publication_allowed('schedule',self.pacific('2026-12-02T04:45:00-08:00')))
  def test_late_day_does_not_silently_pass_as_success(self):
-  with self.assertRaisesRegex(ValueError,'missed Tuesday'):
-   m.publication_allowed('schedule',self.pacific('2026-11-18T00:01:00-08:00'))
+  with self.assertRaisesRegex(ValueError,'missed the Tuesday–Wednesday window'):
+   m.publication_allowed('schedule',self.pacific('2026-11-19T00:01:00-08:00'))
  def test_only_explicit_recovery_push_publishes(self):
   self.assertFalse(m.publication_allowed('push',recovery=False))
   self.assertTrue(m.publication_allowed('push',recovery=True))
