@@ -86,7 +86,7 @@ def create(output,season=None,week=None,now=None):
   result=subprocess.run([sys.executable,str(runner)],cwd=work,capture_output=True,text=True,timeout=300)
   if result.returncode:
    (output/'failed-model-run.log').write_text(result.stdout+result.stderr)
-   raise RuntimeError('Established weekly model failed; no release written')
+   raise RuntimeError('Established weekly model failed; no release written\n' + result.stderr[-4000:])
   master=work/f'data/projections/{season}_week{week}_league_v4_full.csv'
   rows=pd.read_csv(master)
   if set(rows.Team)!=set(teams) or rows.Player.duplicated().any():raise ValueError('Incomplete or ambiguous forecast pool')
