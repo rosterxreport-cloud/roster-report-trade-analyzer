@@ -28,10 +28,6 @@ def bind_calendar(source,season,week,games):
  'schedule_all.week.eq(10)':f'schedule_all.week.eq({week})',
  'reports.week.eq(10)':f'reports.week.eq({week})',
  'assert len(week_games)==14':f'assert len(week_games)=={games}',
- 'full[full.Position.eq("QB")].Team.nunique()==28, "Missing starting QB"':(
-  'set(full.loc[full.Position.eq("QB"),"Team"])==set(opponents), '
-  '("Missing starting QB", sorted(set(opponents)-set(full.loc[full.Position.eq("QB"),"Team"])))'
-  if week!=10 else 'full[full.Position.eq("QB")].Team.nunique()==28, "Missing starting QB"'),
  'Team.nunique()==28':f'Team.nunique()=={2*games}',
  'max()>=9':f'max()>={week-1}',
  'season.eq(2026)':f'season.eq({season})',
@@ -39,6 +35,17 @@ def bind_calendar(source,season,week,games):
  'profile["input_season"]==2026':f'profile["input_season"]=={season}',
  }
  for old,new in replacements.items():source=source.replace(old,new)
+ if week!=10:
+  # Choose the latest observed starter among QBs still eligible on that team.
+  # Explicit game-day starter overrides still take precedence in the template.
+  source=source.replace(
+   'starters=qhist.drop_duplicates("recent_team")',
+   'eligible_qbs=last.loc[last.position.eq("QB"),["recent_team","player_id"]]\n'
+   'qhist=qhist.merge(eligible_qbs,on=["recent_team","player_id"],how="inner",validate="many_to_one",sort=False)\n'
+   'starters=qhist.drop_duplicates("recent_team")')
+  source=source.replace('"Missing starting QB"',
+   '("Missing starting QB", sorted(set(opponents)-set(full.loc[full.Position.eq("QB"),"Team"])))')
+
  return source
 def download(url,path):
  with urllib.request.urlopen(url,timeout=90) as r:raw=r.read()
