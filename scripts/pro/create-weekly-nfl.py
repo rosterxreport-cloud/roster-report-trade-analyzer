@@ -28,6 +28,10 @@ def bind_calendar(source,season,week,games):
  'schedule_all.week.eq(10)':f'schedule_all.week.eq({week})',
  'reports.week.eq(10)':f'reports.week.eq({week})',
  'assert len(week_games)==14':f'assert len(week_games)=={games}',
+ 'full[full.Position.eq("QB")].Team.nunique()==28, "Missing starting QB"':(
+  'set(full.loc[full.Position.eq("QB"),"Team"])==set(opponents), '
+  '("Missing starting QB", sorted(set(opponents)-set(full.loc[full.Position.eq("QB"),"Team"])))'
+  if week!=10 else 'full[full.Position.eq("QB")].Team.nunique()==28, "Missing starting QB"'),
  'Team.nunique()==28':f'Team.nunique()=={2*games}',
  'max()>=9':f'max()>={week-1}',
  'season.eq(2026)':f'season.eq({season})',
@@ -86,7 +90,7 @@ def create(output,season=None,week=None,now=None):
   result=subprocess.run([sys.executable,str(runner)],cwd=work,capture_output=True,text=True,timeout=300)
   if result.returncode:
    (output/'failed-model-run.log').write_text(result.stdout+result.stderr)
-   raise RuntimeError('Established weekly model failed; no release written\n' + result.stderr[-4000:])
+   raise RuntimeError('Established weekly model failed; no release written\n' + (result.stdout+result.stderr)[-5000:])
   master=work/f'data/projections/{season}_week{week}_league_v4_full.csv'
   rows=pd.read_csv(master)
   if set(rows.Team)!=set(teams) or rows.Player.duplicated().any():raise ValueError('Incomplete or ambiguous forecast pool')
