@@ -1563,5 +1563,25 @@
     "id": "00-0033699",
     "name": "Austin Ekeler",
     "slug": "austin-ekeler"
+  },
+  "00-0038977": {
+    "id": "00-0038977",
+    "name": "Tank Dell",
+    "slug": "tank-dell"
+  },
+  "00-0039398": {
+    "id": "00-0039398",
+    "name": "Joe Milton III",
+    "slug": "joe-milton-iii"
+  },
+  "00-0040879": {
+    "id": "00-0040879",
+    "name": "Matthew Hibner",
+    "slug": "matthew-hibner"
+  },
+  "00-0039792": {
+    "id": "00-0039792",
+    "name": "Devontez Walker",
+    "slug": "devontez-walker"
   }
 }
