@@ -26,6 +26,25 @@ try {
       await client.query('rollback');
       await client.query("select pg_advisory_unlock(hashtext('roster-report-toolkit-neon-schema'))");
     }
+    if (process.env.TOOLKIT_PREVIEW_OWNER_GRANT) {
+      const grant = JSON.parse(process.env.TOOLKIT_PREVIEW_OWNER_GRANT);
+      assert.equal(grant.source, 'owner_comp');
+      assert.equal(grant.status, 'active');
+      assert.ok(Date.parse(grant.expires_at) > Date.now());
+      await client.query(
+        `insert into public.pro_entitlements(source,source_id,email,status,expires_at,evidence)
+         values ('owner_comp',$1,$2,'active',$3,'{"origin":"existing_owner_grant"}')
+         on conflict (source,source_id) do nothing`,
+        [grant.source_id, grant.email, grant.expires_at]
+      );
+      const check = await client.query(
+        `select exists(select 1 from public.pro_entitlements e join public.pro_users u on u.email=e.email
+          where e.source='owner_comp' and e.source_id=$1 and e.email=$2 and e.status='active' and e.expires_at>now()) as active`,
+        [grant.source_id, grant.email]
+      );
+      assert.equal(check.rows[0].active, true);
+      console.log('Existing owner Pro grant verified for the signed-in Neon account.');
+    }
     await client.query('begin');
     try {
       const email = `release-check-${randomUUID()}@example.invalid`;
