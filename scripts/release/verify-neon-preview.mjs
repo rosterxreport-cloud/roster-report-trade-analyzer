@@ -15,11 +15,13 @@ const pool = new Pool({ connectionString, connectionTimeoutMillis: 15000, max: 1
 try {
   const client = await pool.connect();
   try {
-    const migration = await readFile(new URL('../../database/neon/001-toolkit-pro.sql', import.meta.url), 'utf8');
     // Serialize builds even when Vercel deploys several revisions concurrently.
     await client.query("select pg_advisory_lock(hashtext('roster-report-toolkit-neon-schema'))");
     try {
-      await client.query(migration);
+      for (const name of ['001-toolkit-pro.sql', '002-email-sign-in.sql']) {
+        const migration = await readFile(new URL('../../database/neon/' + name, import.meta.url), 'utf8');
+        await client.query(migration);
+      }
     } finally {
       await client.query('rollback');
       await client.query("select pg_advisory_unlock(hashtext('roster-report-toolkit-neon-schema'))");

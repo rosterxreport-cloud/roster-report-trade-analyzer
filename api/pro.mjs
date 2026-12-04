@@ -8,6 +8,8 @@ import {reconcileEvent,syncEmail,reconcileKnown,stripeConfig} from '../server/me
 import {optimize,validateSlate} from '../server/optimizer.mjs';
 import {tradeAnalysis} from '../server/trade.mjs';
 import {existingModelPreview} from '../server/nba-baseline.mjs';
+import {neonAccounts} from '../server/neon-store.mjs';
+import {emailReady,sendSignInLink,redeemSignInLink,sessionUser,revokeSession} from '../server/email-sign-in.mjs';
 import {allowedRequestOrigin} from '../server/request-origin.mjs';
 export const config={api:{bodyParser:false}};
 const read=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
@@ -20,7 +22,7 @@ async function body(req,max=16384){
  const bytes=await rawBody(req,max);try{return JSON.parse(bytes.length?bytes.toString('utf8'):'{}');}catch{fail(400,'Invalid request body.');}
 }
 async function rate(key,limit,seconds=60){if(!await rpc('pro_rate_limit',{p_key:key,p_limit:limit,p_seconds:seconds}))fail(429,'Too many requests. Please try again shortly.');}
-async function identity(req){const token=cookies(req).rr_access;if(!token)fail(401,'Sign in to use this tool.');const user=await supa('user',{auth:true,token});if(!user.id||!user.email_confirmed_at)fail(401,'Verify your email before continuing.');let claims;try{claims=JSON.parse(Buffer.from(token.split('.')[1],'base64url'));}catch{fail(401,'Invalid session.');}if(!/^[0-9a-f-]{36}$/i.test(claims.session_id||'')||!await rpc('pro_session_active',{p_user:user.id,p_session:claims.session_id}))fail(401,'Your session has ended. Please sign in again.');return user;}
+async function identity(req){const token=cookies(req).rr_access;if(neonAccounts())return sessionUser(token);if(!token)fail(401,'Sign in to use this tool.');const user=await supa('user',{auth:true,token});if(!user.id||!user.email_confirmed_at)fail(401,'Verify your email before continuing.');let claims;try{claims=JSON.parse(Buffer.from(token.split('.')[1],'base64url'));}catch{fail(401,'Invalid session.');}if(!/^[0-9a-f-]{36}$/i.test(claims.session_id||'')||!await rpc('pro_session_active',{p_user:user.id,p_session:claims.session_id}))fail(401,'Your session has ended. Please sign in again.');return user;}
 async function membership(user){const rows=await supa('pro_entitlements?email=eq.'+encodeURIComponent(normalizeEmail(user.email))+'&select=status,expires_at,source');return {pro:activeMembership(rows),memberships:rows};}
 async function requirePro(req){const user=await identity(req),status=await membership(user);if(!status.pro)fail(403,'Roster Report Pro membership is required.');return user;}
 function origin(req){if(!allowedRequestOrigin(req.headers.origin))fail(403,'Request origin could not be verified.');}
@@ -41,9 +43,9 @@ async function handle(req,res){
    result=await reconcileEvent(event);
   }else if(req.method==='GET'&&action==='status'){
    let serviceConfigured=true;try{serviceConfig();}catch{serviceConfigured=false;}
-   let backendVerified=false;if(serviceConfigured){try{await rpc('pro_session_active',{p_user:'00000000-0000-0000-0000-000000000000',p_session:'00000000-0000-0000-0000-000000000000'});backendVerified=true;}catch{}}
+   let backendVerified=false;if(serviceConfigured){try{await (neonAccounts()?rpc('pro_backend_ready',{}):rpc('pro_session_active',{p_user:'00000000-0000-0000-0000-000000000000',p_session:'00000000-0000-0000-0000-000000000000'}));backendVerified=true;}catch{}}
    let billingConfigured=true;try{stripeConfig();}catch{billingConfigured=false;}
-   result={accountsConfigured:serviceConfigured,backendVerified,emailSignInReady:process.env.AUTH_EMAIL_READY==='true',billingVerified:billingConfigured,upgradeUrl:'https://rosterxreport.substack.com/subscribe',dailyReset:'Midnight America/Los_Angeles',modelRelease:'Requires approved private model artifacts'};
+   result={accountsConfigured:serviceConfigured,backendVerified,emailSignInReady:neonAccounts()?emailReady():process.env.AUTH_EMAIL_READY==='true',signInMethod:neonAccounts()?'link':'code',billingVerified:billingConfigured,upgradeUrl:'https://rosterxreport.substack.com/subscribe',dailyReset:'Midnight America/Los_Angeles',modelRelease:'Requires approved private model artifacts'};
   }else if(req.method==='GET'&&action==='nfl-details'){
    const user=await requirePro(req);await rate('nfl-details:'+user.id,30);
    const player=new URL(req.url,'https://toolkit.local').searchParams.get('player');
@@ -89,20 +91,31 @@ async function handle(req,res){
    const hash=crypto.createHmac('sha256',serviceConfig().RATE_LIMIT_SECRET).update(String(ip)).digest('hex');
    await rate('ip:'+hash,60);
    if(action==='login'){
-    if(process.env.AUTH_EMAIL_READY!=='true')fail(503,'Email sign-in is being configured. Please try again later.');
+    if(neonAccounts()?!emailReady():process.env.AUTH_EMAIL_READY!=='true')fail(503,'Email sign-in is being configured. Please try again later.');
     const email=normalizeEmail(input.email);if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>254)fail(400,'Enter a valid email.');
     await rate('login:'+hash,5,900);await rate('email:'+crypto.createHash('sha256').update(email).digest('hex'),3,900);
-    await supa('otp',{auth:true,method:'POST',body:{email,create_user:true}});result={sent:true};
+    if(neonAccounts()){
+     const browser=await sendSignInLink(email,req.headers.origin,cookies(req).rr_signin);
+     res.setHeader('Set-Cookie',`rr_signin=${browser}${cookieOptions}; Max-Age=900`);
+    }else await supa('otp',{auth:true,method:'POST',body:{email,create_user:true}});
+    result={sent:true,method:neonAccounts()?'link':'code'};
    }else if(action==='verify'){
     await rate('verify:'+hash,10,900);
+    if(neonAccounts()){
+     const {user,session:access}=await redeemSignInLink(input.token,cookies(req).rr_signin);
+     res.setHeader('Set-Cookie',[`rr_access=${access}${cookieOptions}; Max-Age=604800`,`rr_refresh=${cookieOptions}; Max-Age=0`]);
+     let syncPending=false;if(process.env.STRIPE_SYNC_VERIFIED==='true'){try{await syncEmail(user.email);}catch{syncPending=true;}}
+     res.status(200).json({signedIn:true,syncPending});return;
+    }
     if(!/^\d{6,8}$/.test(input.code||''))fail(400,'Enter the emailed verification code.');
     const data=await supa('verify',{auth:true,method:'POST',body:{email:normalizeEmail(input.email),token:input.code,type:'email'}});
     if(!data.user?.email_confirmed_at||!data.access_token||!data.refresh_token)fail(401,'Email verification failed.');session(res,data);let syncPending=false;if(process.env.STRIPE_SYNC_VERIFIED==='true'){try{await syncEmail(data.user.email);}catch{syncPending=true;}}result={signedIn:true,syncPending};
    }else if(action==='refresh'){
+    if(neonAccounts())fail(401,'Sign in again.');
     const token=cookies(req).rr_refresh;if(!token)fail(401,'Sign in again.');
     const data=await supa('token?grant_type=refresh_token',{auth:true,method:'POST',body:{refresh_token:token}});session(res,data);result={refreshed:true};
    }else if(action==='logout'){
-    const token=cookies(req).rr_access;if(token)await supa('logout',{auth:true,method:'POST',token});
+    const token=cookies(req).rr_access;if(neonAccounts())await revokeSession(token);else if(token)await supa('logout',{auth:true,method:'POST',token});
     res.setHeader('Set-Cookie',[`rr_access=${cookieOptions}; Max-Age=0`,`rr_refresh=${cookieOptions}; Max-Age=0`]);result={signedOut:true};
    }else if(action==='sync'){
     const u=await identity(req);await rate('sync:'+u.id,2,300);result=await syncEmail(u.email);
