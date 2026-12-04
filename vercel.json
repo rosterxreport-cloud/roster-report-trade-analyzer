@@ -33,6 +33,14 @@
     },
     "api/dfs-refresh.mjs": {
       "maxDuration": 300
+    },
+    "api/dfs-refresh-scheduled.mjs": {
+      "maxDuration": 300,
+      "experimentalTriggers": [
+        {
+          "type": "schedule/v1beta"
+        }
+      ]
     }
   },
   "crons": [
@@ -40,5 +48,11 @@
       "path": "/api/pro/?action=reconcile",
       "schedule": "*/15 * * * *"
     }
-  ]
+  ],
+  "schedules": {
+    "toolkit-preview-dfs-refresh": {
+      "schedule": "*/30 * * * *",
+      "function": "api/dfs-refresh-scheduled"
+    }
+  }
 }
