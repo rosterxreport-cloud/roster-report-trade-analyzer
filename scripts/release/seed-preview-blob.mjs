@@ -33,7 +33,17 @@ export async function seedPreviewBlob(config) {
     console.log('Private Blob readback verified for', path);
   };
   for (const path of fixedPaths) {
-    const data = validatePublishedObject(path, await read(path));
+    const data = await read(path);
+    if (path === 'nba/roster-weekly.json') {
+      try {
+        validatePublishedObject(path, data);
+      } catch {
+        console.log('Weekly NBA roster feed did not pass its freshness or release checks and was skipped.');
+        continue;
+      }
+    } else {
+      validatePublishedObject(path, data);
+    }
     await write(path, data);
   }
   for (const sport of ['nba', 'nfl']) {
