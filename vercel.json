@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run build",
+  "buildCommand": "node scripts/release/verify-neon-preview.mjs && npm run build",
   "outputDirectory": "dist",
   "trailingSlash": true,
   "redirects": [
