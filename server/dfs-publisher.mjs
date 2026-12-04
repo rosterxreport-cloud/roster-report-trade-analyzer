@@ -54,14 +54,15 @@ export function createPublisher({expectedTokenHash,root,key,fetchImpl=fetch,now=
     const response=await fetchImpl(root+'/storage/v1/object/authenticated/toolkit-private/'+name,{headers,redirect:'error'});
     return response.ok?await response.text():null;
    };
-   if(input.inspect===true&&storage){
-    const body=await readObject(path);
-    return body===null?reply({error:'Published object unavailable'},404):reply({path,sha256:hash(body),bytes:Buffer.byteLength(body)});
-   }
    if(input.inspect===true){
-    const r=await fetchImpl(root+'/storage/v1/object/authenticated/toolkit-private/'+path,{headers,redirect:'error'});
-    if(!r.ok)return reply({error:'Published object unavailable'},404);
-    const body=await r.text();return reply({path,sha256:hash(body),bytes:Buffer.byteLength(body)});
+    const body=await readObject(path);
+    if(body===null)return reply({error:'Published object unavailable'},404);
+    let weekStart;
+    if(path===weeklyPath){
+     try{weekStart=validatePublishedObject(path,JSON.parse(body),now()).weekStart;}
+     catch{return reply({error:'A current weekly release is unavailable'},404);}
+    }
+    return reply({path,sha256:hash(body),bytes:Buffer.byteLength(body),...(weekStart?{weekStart}:{})});
    }
    const data=input.data;
    if(catalog){

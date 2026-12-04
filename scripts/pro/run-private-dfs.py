@@ -116,7 +116,7 @@ def execute():
      except urllib.error.HTTPError as error:
       if error.code!=404:raise
       stored=None
-     if stored:
+     if stored and stored.get('weekStart')==weekly.WEEK_START.isoformat():
       report['weeklyNBA']={'state':'already-published','receipt':stored}
      else:
       release=weekly.build_release(run_forward,data,manifest,REPO,work)

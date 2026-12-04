@@ -24,7 +24,8 @@ export const POST = handleSchedule(async metadata => {
     state: receipt?.state,
     nbaFeed: receipt?.nba?.state,
     nbaSlate: receipt?.slates?.NBA?.state,
-    nflSlate: receipt?.slates?.NFL?.state
+    nflSlate: receipt?.slates?.NFL?.state,
+    weeklyNBA: receipt?.weeklyNBA
   });
   if (status !== 200 || (receipt?.state !== 'already-running' &&
       receipt?.nba?.state !== 'published' && receipt?.slates?.NFL?.state !== 'published')) {

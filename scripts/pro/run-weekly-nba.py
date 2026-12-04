@@ -8,13 +8,10 @@ import subprocess
 
 from nba_release import authorize
 
-WEEK_START = datetime.date(2026, 11, 30)
-# ESPN daily counts reconciled after the NBA announced the 2026 Cup bracket.
-GAME_COUNTS = (7, 8, 11, 3, 2, 2, 7)
-CUP_GAMES = {
-    datetime.date(2026, 12, 4): {('PHI', 'ATL'), ('SAS', 'DAL')},
-    datetime.date(2026, 12, 5): {('BOS', 'DET'), ('MEM', 'POR')},
-}
+WEEK_START = datetime.date(2026, 12, 7)
+# Full schedule counts, including the two Cup semifinals and the championship.
+# A game with placeholder teams never satisfies fixture validation.
+GAME_COUNTS = (4, 2, 0, 11, 1, 8, 6)
 TEAMS = dict(enumerate('ATL BOS NOP CHI CLE DAL DEN DET GSW HOU IND LAC LAL MIA MIL MIN BKN NYK ORL PHI PHX POR SAC SAS OKC UTA WAS TOR MEM CHA'.split(), 1))
 ESPN = 'https://site.api.espn.com/apis/site/v2/sports/basketball/nba/'
 WEEKLY_PATH = 'nba/roster-weekly.json'
@@ -42,12 +39,15 @@ def capture_week(fetch):
             day_games = []
             for event in board['events']:
                 competition = event['competitions'][0]
-                team = {p['homeAway']: int(p['team']['id']) for p in competition['competitors']}
+                try:
+                    team = {p['homeAway']: int(p['team']['id']) for p in competition['competitors']}
+                except (KeyError, TypeError, ValueError):
+                    raise ValueError(f'NBA matchup has unconfirmed teams on {day}') from None
                 if set(team) != {'home', 'away'} or not set(team.values()) <= TEAMS.keys() or competition['status']['type']['state'] != 'pre':
                     raise ValueError(f'Unverified NBA matchup on {day}')
                 team_ids.update(team.values())
                 day_games.append(dict(id=str(event['id']), startsAt=event['date'], home=TEAMS[team['home']], away=TEAMS[team['away']]))
-            if len(day_games) != count or (day in CUP_GAMES and {(g['away'], g['home']) for g in day_games} != CUP_GAMES[day]):
+            if len(day_games) != count:
                 raise ValueError(f'Updated NBA schedule does not match the verified slate on {day}')
             games.extend(day_games)
             schedule_days.append(dict(day=day.isoformat(), gameIds=[g['id'] for g in day_games], sourceHash=fingerprint(board)))
@@ -59,7 +59,7 @@ def capture_week(fetch):
         if not roster:
             raise ValueError(f'Team roster is empty: {TEAMS[team]}')
         identities.extend(dict(id=str(athlete['id']), team=TEAMS[team]) for athlete in roster)
-    return dates, {**boards, **rosters}, dict(weekStart=WEEK_START.isoformat(), games=games, scheduleDays=schedule_days, roster=identities)
+    return [day for day, count in zip(dates, GAME_COUNTS) if count], {**boards, **rosters}, dict(weekStart=WEEK_START.isoformat(), games=games, scheduleDays=schedule_days, roster=identities)
 
 
 def build_release(producer, data, frozen_manifest, repo, work):
