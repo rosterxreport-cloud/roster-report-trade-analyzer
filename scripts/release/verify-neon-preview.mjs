@@ -74,9 +74,13 @@ try {
   } finally {
     client.release();
   }
+  if (process.env.TOOLKIT_PREVIEW_BLOB_TRANSFER) {
+    const { seedPreviewBlob } = await import('./seed-preview-blob.mjs');
+    await seedPreviewBlob(process.env.TOOLKIT_PREVIEW_BLOB_TRANSFER);
+  }
   console.log('Neon preview verified: schema, owner entitlement, shared daily DFS limit, and request retry.');
 } catch (error) {
-  console.error('Neon preview verification failed.', { type: error.name, code: error.code });
+  console.error('Toolkit preview verification failed.', { type: error.name, code: error.code });
   process.exitCode = 1;
 } finally {
   await pool.end();
