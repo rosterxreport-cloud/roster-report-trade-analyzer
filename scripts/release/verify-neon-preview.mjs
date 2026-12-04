@@ -74,36 +74,6 @@ try {
   } finally {
     client.release();
   }
-
-  const schedulerSetupDeadline = Number(process.env.TOOLKIT_PREVIEW_SCHEDULE_SETUP_DEADLINE);
-  if (schedulerSetupDeadline > Date.now()) {
-    try {
-      const oidc = process.env.VERCEL_OIDC_TOKEN;
-      assert.ok(oidc);
-      const endpoint = 'https://vercel-schedules.com/v1/schedules/toolkit-preview-dfs-refresh';
-      const request = (suffix = '', method = 'GET') => fetch(endpoint + suffix, {
-        method, headers: { authorization: 'Bearer ' + oidc }, redirect: 'error',
-        signal: AbortSignal.timeout(12000)
-      });
-      const response = await request();
-      if (!response.ok) throw new Error('Vercel schedule lookup returned HTTP ' + response.status);
-      const record = await response.json();
-      assert.equal(record.projectId, 'prj_Yh4nqosEYTcKKgJmnXoVEVN16YR7');
-      assert.equal(record.name, 'toolkit-preview-dfs-refresh');
-      assert.equal(record.source, 'static');
-      assert.equal(record.expression?.cron, '*/30 * * * *');
-      assert.equal(record.target?.type, 'function');
-      if (record.state !== 'active') {
-        const changed = await request('/enable', 'POST');
-        if (!changed.ok) throw new Error('Vercel schedule activation returned HTTP ' + changed.status);
-        assert.equal((await changed.json()).state, 'active');
-      }
-      console.log('Toolkit preview recurring schedule is active.');
-    } catch (error) {
-      console.log('Toolkit preview schedule activation is unverified.', error.name,
-        /^Vercel schedule (lookup|activation) returned HTTP [0-9]{3}$/.test(error.message) ? error.message : '');
-    }
-  }
   console.log('Neon preview verified: schema, owner entitlement, shared daily DFS limit, and request retry.');
 } catch (error) {
   console.error('Toolkit preview verification failed.', { type: error.name, code: error.code });
