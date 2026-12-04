@@ -22,7 +22,7 @@ export function validatePublishedObject(path,data,now=Date.now()){
  }
  return data;
 }
-export function createPublisher({expectedTokenHash,root,key,fetchImpl=fetch,now=Date.now}){
+export function createPublisher({expectedTokenHash,root,key,fetchImpl=fetch,now=Date.now,storage}){
  const reply=(body,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'no-store'}});
  return async request=>{
   if(request.method!=='POST')return reply({error:'Method not allowed'},405);
@@ -35,6 +35,10 @@ export function createPublisher({expectedTokenHash,root,key,fetchImpl=fetch,now=
    const authHeaders={Authorization:'Bearer '+key,apikey:key,'Content-Type':'application/json'};
    if(['acquire','release'].includes(input.operation)){
     if(!/^[0-9a-f-]{36}$/i.test(input.runId||''))return reply({error:'Invalid run identity'},400);
+    if(storage){
+     const result=await storage.coordinate(input.operation,input.runId);
+     return reply({[input.operation==='acquire'?'acquired':'released']:result});
+    }
     const rpc=input.operation==='acquire'?'dfs_acquire_runner':'dfs_release_runner';
     const r=await fetchImpl(root+'/rest/v1/rpc/'+rpc,{method:'POST',headers:authHeaders,body:JSON.stringify({p_owner:input.runId}),redirect:'error'});
     if(!r.ok)return reply({error:'Runner coordination unavailable'},502);
@@ -45,6 +49,15 @@ export function createPublisher({expectedTokenHash,root,key,fetchImpl=fetch,now=
    if(!catalog&&!object)return reply({error:'Unsupported publication path'},403);
    const headers={Authorization:'Bearer '+key,apikey:key};
    const url=root+'/storage/v1/object/toolkit-private/'+path;
+   const readObject=async name=>{
+    if(storage)return storage.read(name);
+    const response=await fetchImpl(root+'/storage/v1/object/authenticated/toolkit-private/'+name,{headers,redirect:'error'});
+    return response.ok?await response.text():null;
+   };
+   if(input.inspect===true&&storage){
+    const body=await readObject(path);
+    return body===null?reply({error:'Published object unavailable'},404):reply({path,sha256:hash(body),bytes:Buffer.byteLength(body)});
+   }
    if(input.inspect===true){
     const r=await fetchImpl(root+'/storage/v1/object/authenticated/toolkit-private/'+path,{headers,redirect:'error'});
     if(!r.ok)return reply({error:'Published object unavailable'},404);
@@ -59,13 +72,17 @@ export function createPublisher({expectedTokenHash,root,key,fetchImpl=fetch,now=
      if(!/^[-a-zA-Z0-9_]{1,80}$/.test(row.id)||ids.has(row.id)||!row.name||Date.parse(row.locksAt)<=now())throw Error('Invalid catalog entry.');
      ids.add(row.id);
      const objectPath=path.split('/')[0]+'/slates/'+row.id+'.json';
-     const r=await fetchImpl(root+'/storage/v1/object/authenticated/toolkit-private/'+objectPath,{headers,redirect:'error'});
-     if(!r.ok)throw Error('Catalog references an unpublished slate.');
-     const artifact=await r.json();validatePublishedObject(objectPath,artifact,now());
+     const raw=await readObject(objectPath);
+     if(raw===null)throw Error('Catalog references an unpublished slate.');
+     const artifact=JSON.parse(raw);validatePublishedObject(objectPath,artifact,now());
      if(artifact.sport!==sport||artifact.validUntil!==row.locksAt)throw Error('Catalog does not match its slate.');
     }
    }else validatePublishedObject(path,data,now());
    const body=JSON.stringify(data);
+   if(storage){
+    if(!await storage.write(path,body))return reply({error:'Private publication conflict'},409);
+    return reply({path,sha256:hash(body),bytes:Buffer.byteLength(body)});
+   }
    const r=await fetchImpl(url,{method:'POST',headers:{...headers,'Content-Type':'application/json','x-upsert':path.includes('/slates/')?'false':'true'},body,redirect:'error'});
    if(!r.ok)return reply({error:'Private publication failed'},r.status===409?409:502);
    return reply({path,sha256:hash(body),bytes:Buffer.byteLength(body)});
