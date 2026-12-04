@@ -9,7 +9,10 @@ PUBLISH=os.environ['DFS_PUBLISH_URL']
 TOKEN=os.environ['DFS_PUBLISH_TOKEN']
 def publish(path,data=None,*,inspect=False):
  raw=json.dumps({'path':path,'inspect':True} if inspect else {'path':path,'data':data},separators=(',',':'),allow_nan=False).encode()
- request=urllib.request.Request(PUBLISH,data=raw,headers={'Authorization':'Bearer '+TOKEN,'Content-Type':'application/json'})
+ headers={'Authorization':'Bearer '+TOKEN,'Content-Type':'application/json'}
+ if os.getenv('DFS_PUBLISH_VERCEL_BYPASS'):
+  headers['x-vercel-protection-bypass']=os.environ['DFS_PUBLISH_VERCEL_BYPASS']
+ request=urllib.request.Request(PUBLISH,data=raw,headers=headers)
  with urllib.request.urlopen(request,timeout=45) as response:return json.load(response)
 def nba_slate_date(pool,now=None):
  """Choose the real upcoming operator slate's game date; never relabel an old forecast."""

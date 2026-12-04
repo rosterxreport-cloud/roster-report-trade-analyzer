@@ -64,7 +64,7 @@ export async function refreshBundle(bundle,env=process.env,{now=new Date(),fetch
  let published=0;
  for(const a of ordered){
   let response;
-  try{response=publisher?await fetchImpl(publisher,{method:'POST',headers:{Authorization:'Bearer '+env.DFS_PUBLISH_TOKEN,'Content-Type':'application/json'},body:JSON.stringify({path:a.path,data:a.data}),redirect:'error',signal:AbortSignal.timeout(60000)}):await fetchImpl(endpoint+'/storage/v1/object/'+bucket+'/'+a.path,{method:'POST',headers:{Authorization:'Bearer '+env.SUPABASE_SERVICE_ROLE_KEY,apikey:env.SUPABASE_SERVICE_ROLE_KEY,'Content-Type':'application/json','x-upsert':a.path.includes('/slates/')?'false':'true'},body:JSON.stringify(a.data),redirect:'error',signal:AbortSignal.timeout(30000)});}
+  try{response=publisher?await fetchImpl(publisher,{method:'POST',headers:{Authorization:'Bearer '+env.DFS_PUBLISH_TOKEN,'Content-Type':'application/json',...(env.DFS_PUBLISH_VERCEL_BYPASS?{'x-vercel-protection-bypass':env.DFS_PUBLISH_VERCEL_BYPASS}:{})},body:JSON.stringify({path:a.path,data:a.data}),redirect:'error',signal:AbortSignal.timeout(60000)}):await fetchImpl(endpoint+'/storage/v1/object/'+bucket+'/'+a.path,{method:'POST',headers:{Authorization:'Bearer '+env.SUPABASE_SERVICE_ROLE_KEY,apikey:env.SUPABASE_SERVICE_ROLE_KEY,'Content-Type':'application/json','x-upsert':a.path.includes('/slates/')?'false':'true'},body:JSON.stringify(a.data),redirect:'error',signal:AbortSignal.timeout(30000)});}
   catch{throw Error('Private artifact upload failed; refresh stopped.');}
   if(!response.ok)throw Error('Private artifact upload failed; refresh stopped.');
   published++;
