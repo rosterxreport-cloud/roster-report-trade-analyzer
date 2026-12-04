@@ -1,5 +1,6 @@
 import {AsyncLocalStorage} from 'node:async_hooks';
 import {fail} from './domain.mjs';
+import {readBlobArtifact} from './blob-artifacts.mjs';
 import {neonAccounts,neonRead,neonRpc} from './neon-store.mjs';
 const identity=new AsyncLocalStorage();
 export const withBackendIdentity=(token,fn)=>identity.run(token,fn);
@@ -28,7 +29,7 @@ export async function supa(path,{method='GET',body,token,auth=false}={}){
 }
 export async function rpc(name,args){return neonAccounts()?neonRpc(name,args):supa('rpc/'+name,{method:'POST',body:args});}
 export async function modelArtifact(name){
- if(neonAccounts())fail(503,'Release-approved data is not available for this tool yet.');
+ if(neonAccounts())return readBlobArtifact(name);
  const env=config();const response=env.SUPABASE_GATEWAY_URL?await gateway({storage:name,method:'GET'}):await fetch(`${env.SUPABASE_URL}/storage/v1/object/authenticated/${env.MODEL_BUCKET||'toolkit-private'}/${name}`,{headers:{Authorization:'Bearer '+env.SUPABASE_SERVICE_ROLE_KEY},signal:AbortSignal.timeout(15000)});
  if(!response.ok)fail(503,'Release-approved data is not available for this tool yet.');return response.json();
 }
