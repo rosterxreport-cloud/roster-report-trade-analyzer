@@ -1,44 +1,44 @@
 {
   "overall": {
-    "players": 245,
-    "mae": 4.8874,
-    "bias": -0.6285,
-    "within_1": 15.92,
-    "within_3": 44.9,
-    "within_5": 62.45
+    "players": 260,
+    "mae": 5.0742,
+    "bias": -0.3676,
+    "within_1": 15.38,
+    "within_3": 43.85,
+    "within_5": 61.15
   },
   "by_position": {
     "QB": {
-      "players": 26,
-      "mae": 7.2169,
-      "bias": -1.2331,
-      "within_1": 7.69,
-      "within_3": 23.08,
-      "within_5": 34.62
+      "players": 28,
+      "mae": 7.5854,
+      "bias": -0.2611,
+      "within_1": 7.14,
+      "within_3": 21.43,
+      "within_5": 32.14
     },
     "RB": {
-      "players": 61,
-      "mae": 4.3044,
-      "bias": 1.1982,
-      "within_1": 21.31,
-      "within_3": 52.46,
-      "within_5": 65.57
+      "players": 66,
+      "mae": 4.5224,
+      "bias": 1.0539,
+      "within_1": 21.21,
+      "within_3": 51.52,
+      "within_5": 63.64
     },
     "WR": {
-      "players": 99,
-      "mae": 5.5994,
-      "bias": -1.7628,
-      "within_1": 12.12,
-      "within_3": 41.41,
-      "within_5": 59.6
+      "players": 105,
+      "mae": 5.7512,
+      "bias": -1.2162,
+      "within_1": 11.43,
+      "within_3": 40.0,
+      "within_5": 59.05
     },
     "TE": {
-      "players": 59,
-      "mae": 3.2688,
-      "bias": -0.3475,
-      "within_1": 20.34,
-      "within_3": 52.54,
-      "within_5": 76.27
+      "players": 61,
+      "mae": 3.3533,
+      "bias": -0.4939,
+      "within_1": 19.67,
+      "within_3": 52.46,
+      "within_5": 75.41
     }
   },
   "matched": [
@@ -59,6 +59,15 @@
       "actual": 31.5,
       "absolute_error": 25.82,
       "signed_error": -25.82
+    },
+    {
+      "player": "Jaxon Smith-Njigba",
+      "team": "SEA",
+      "position": "WR",
+      "projected": 28.74,
+      "actual": 5.2,
+      "absolute_error": 23.54,
+      "signed_error": 23.54
     },
     {
       "player": "Reggie Virgil",
@@ -88,6 +97,15 @@
       "signed_error": -17.6
     },
     {
+      "player": "Dak Prescott",
+      "team": "DAL",
+      "position": "QB",
+      "projected": 24.76,
+      "actual": 7.82,
+      "absolute_error": 16.94,
+      "signed_error": 16.94
+    },
+    {
       "player": "Harrison Wallace III",
       "team": "ARI",
       "position": "WR",
@@ -104,6 +122,15 @@
       "actual": 29.2,
       "absolute_error": 16.05,
       "signed_error": -16.05
+    },
+    {
+      "player": "Javonte Williams",
+      "team": "DAL",
+      "position": "RB",
+      "projected": 23.46,
+      "actual": 7.6,
+      "absolute_error": 15.86,
+      "signed_error": 15.86
     },
     {
       "player": "Emmett Johnson",
@@ -232,6 +259,15 @@
       "signed_error": -11.69
     },
     {
+      "player": "George Pickens",
+      "team": "DAL",
+      "position": "WR",
+      "projected": 16.61,
+      "actual": 5.3,
+      "absolute_error": 11.31,
+      "signed_error": 11.31
+    },
+    {
       "player": "Darnell Mooney",
       "team": "NYG",
       "position": "WR",
@@ -257,6 +293,15 @@
       "actual": 16.6,
       "absolute_error": 10.74,
       "signed_error": -10.74
+    },
+    {
+      "player": "AJ Barner",
+      "team": "SEA",
+      "position": "TE",
+      "projected": 5.94,
+      "actual": 16.6,
+      "absolute_error": 10.66,
+      "signed_error": -10.66
     },
     {
       "player": "Shedeur Sanders",
@@ -302,6 +347,15 @@
       "actual": 11.0,
       "absolute_error": 10.23,
       "signed_error": -10.23
+    },
+    {
+      "player": "Zach Charbonnet",
+      "team": "SEA",
+      "position": "RB",
+      "projected": 16.51,
+      "actual": 26.5,
+      "absolute_error": 9.99,
+      "signed_error": -9.99
     },
     {
       "player": "Pat Freiermuth",
@@ -502,6 +556,15 @@
       "signed_error": -8.27
     },
     {
+      "player": "Emanuel Wilson",
+      "team": "SEA",
+      "position": "RB",
+      "projected": 3.07,
+      "actual": 11.2,
+      "absolute_error": 8.13,
+      "signed_error": -8.13
+    },
+    {
       "player": "Devaughn Vele",
       "team": "NO",
       "position": "WR",
@@ -518,6 +581,15 @@
       "actual": 16.8,
       "absolute_error": 8.07,
       "signed_error": -8.07
+    },
+    {
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "position": "QB",
+      "projected": 14.09,
+      "actual": 6.28,
+      "absolute_error": 7.81,
+      "signed_error": 7.81
     },
     {
       "player": "Isaac TeSlaa",
@@ -599,6 +671,15 @@
       "actual": 0.0,
       "absolute_error": 7.0,
       "signed_error": 7.0
+    },
+    {
+      "player": "Cooper Kupp",
+      "team": "SEA",
+      "position": "WR",
+      "projected": 9.02,
+      "actual": 2.2,
+      "absolute_error": 6.82,
+      "signed_error": 6.82
     },
     {
       "player": "Stefon Diggs",
@@ -1132,6 +1213,15 @@
       "signed_error": 3.38
     },
     {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "position": "WR",
+      "projected": 24.27,
+      "actual": 20.9,
+      "absolute_error": 3.37,
+      "signed_error": 3.37
+    },
+    {
       "player": "C.J. Williams",
       "team": "JAX",
       "position": "WR",
@@ -1184,6 +1274,15 @@
       "actual": 13.64,
       "absolute_error": 3.19,
       "signed_error": -3.19
+    },
+    {
+      "player": "Ryan Flournoy",
+      "team": "DAL",
+      "position": "WR",
+      "projected": 10.44,
+      "actual": 7.3,
+      "absolute_error": 3.14,
+      "signed_error": 3.14
     },
     {
       "player": "J. Michael Sturdivant",
@@ -1690,6 +1789,15 @@
       "signed_error": 1.6
     },
     {
+      "player": "Velus Jones Jr.",
+      "team": "SEA",
+      "position": "RB",
+      "projected": 0.2,
+      "actual": 1.8,
+      "absolute_error": 1.6,
+      "signed_error": -1.6
+    },
+    {
       "player": "Zachariah Branch",
       "team": "ATL",
       "position": "WR",
@@ -1760,6 +1868,15 @@
       "actual": 2.4,
       "absolute_error": 1.37,
       "signed_error": -1.37
+    },
+    {
+      "player": "Rashid Shaheed",
+      "team": "SEA",
+      "position": "WR",
+      "projected": 2.84,
+      "actual": 4.2,
+      "absolute_error": 1.36,
+      "signed_error": -1.36
     },
     {
       "player": "Jonah Coleman",
@@ -1859,6 +1976,15 @@
       "actual": 0.0,
       "absolute_error": 1.06,
       "signed_error": 1.06
+    },
+    {
+      "player": "Brevyn Spann-Ford",
+      "team": "DAL",
+      "position": "TE",
+      "projected": 5.63,
+      "actual": 4.6,
+      "absolute_error": 1.03,
+      "signed_error": 1.03
     },
     {
       "player": "Austin Hooper",
@@ -2185,6 +2311,15 @@
       "signed_error": -0.35
     },
     {
+      "player": "Hunter Luepke",
+      "team": "DAL",
+      "position": "RB",
+      "projected": 0.73,
+      "actual": 0.4,
+      "absolute_error": 0.33,
+      "signed_error": 0.33
+    },
+    {
       "player": "Quentin Johnston",
       "team": "LAC",
       "position": "WR",
@@ -2257,6 +2392,13 @@
       "snap_count_rows": 1
     },
     {
+      "player": "Jashaun Corbin",
+      "team": "DAL",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
       "player": "Carlos Washington",
       "team": "MIA",
       "position": "RB",
@@ -2280,6 +2422,13 @@
     {
       "player": "Jawhar Jordan",
       "team": "HOU",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Israel Abanikanda",
+      "team": "DAL",
       "position": "RB",
       "reason": "No offensive stats; participation unverified",
       "snap_count_rows": 0
@@ -2385,6 +2534,13 @@
     {
       "player": "Lewis Bond",
       "team": "HOU",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Jordan Hudson",
+      "team": "DAL",
       "position": "WR",
       "reason": "No offensive stats; participation unverified",
       "snap_count_rows": 0
@@ -2525,6 +2681,7 @@
     "CHI",
     "CIN",
     "CLE",
+    "DAL",
     "DEN",
     "DET",
     "GB",
@@ -2540,6 +2697,7 @@
     "NYG",
     "PHI",
     "PIT",
+    "SEA",
     "SF",
     "TB",
     "TEN",
@@ -2549,14 +2707,11 @@
   "week": 13,
   "projection_source": "data/audits/snapshots/2026_week13.json",
   "actuals_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-  "source_rows": 873,
-  "snap_rows": 1215,
-  "eligible_projections": 267,
-  "coverage_pct": 91.76,
-  "generated_at": "2026-12-08T03:05:37.449248+00:00",
-  "missing_team_results": [
-    "DAL",
-    "SEA"
-  ],
-  "status": "partial"
+  "source_rows": 941,
+  "snap_rows": 1309,
+  "eligible_projections": 285,
+  "coverage_pct": 91.23,
+  "generated_at": "2026-12-09T00:13:03.315606+00:00",
+  "missing_team_results": [],
+  "status": "all projected teams have game stats"
 }
