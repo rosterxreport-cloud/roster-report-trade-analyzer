@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T01:02:07.091963+00:00",
+  "as_of": "2026-12-11T16:04:09.707394+00:00",
   "forecast_week": 14,
   "input_weeks": [
     1,
@@ -11,7 +11,7 @@
   ],
   "counts": {
     "WR": 139,
-    "RB": 81,
+    "RB": 79,
     "TE": 76,
     "QB": 30
   },
@@ -19,7 +19,7 @@
   "model_sha256": "e8e51e4ccb4ebb8c76346ce2cadc5dc48b2b9f0934927f1413c6c11a91209102",
   "generator_path": "scripts/pro/create-weekly-nfl.py",
   "template_sha256": "c95ac28e53c2c9550827391269dcaff95127ee8397730b33072bc81d00441d6d",
-  "bound_script_sha256": "4975467b50582bb37d764627cb399054cb64cff7e78110f30a1d049f601c65a0",
+  "bound_script_sha256": "a0c4ba8c830779bbe972adbea0a658e0ba7d0b078f0b39a0736dcfdcad0f0c0d",
   "sources": {
     "games.csv": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
     "player_stats.parquet": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
@@ -28,14 +28,131 @@
     "injuries.parquet": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
   },
   "sha256": {
-    "games.csv": "adf4397745727465eba2af1aac2768eba0783e5afbd30d0b506126ff11c33162",
-    "roster.parquet": "0d469ecc2e12b4e524af831fa8bad85260253f4e7e879e4ea82f47f21f6e3012",
-    "snaps.parquet": "0b09f1df4e23736e2b275fdc2ce9d796e88d04bc998d640d46003738bfe833c9",
-    "injuries.parquet": "0309ac9571d2c88ab60cfed366b7b8e8840c8da2992d9b30113233e7c7306fdd",
-    "gameday_availability.json": "ed4dbfd6d96b2d167df18aa7a42d2337f9ab5f8f5aec011c9d2ae75f3a365ff8",
     "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "player_stats.parquet": "1e396b89a4d1f5a164f9b7b6ba18ea9175d62febc6a7275fb2839d0327d9a1f2"
+    "gameday_availability.json": "41d0362943f20fb03716f11c2e0aae64b67c49953ec5a0eadf82a80647571f90",
+    "injuries.parquet": "aa597b2ae4d75719b38cb03430c2ee9bd951f7e864dfc31028c994e159ae428a",
+    "roster.parquet": "11e8a063952150a444dcfcdf62a4a6dbc3a8e3f3f5d2bccd30f998d636faffd7",
+    "snaps.parquet": "04c745dfdf9263b77c8c2fd7e9ca7bef397d46a3d42544e630d6f1b1a429b795",
+    "player_stats.parquet": "aeb1406c37dd0b1508056c68946dfa5584be9adff6a60ff67c552938434bc357",
+    "games.csv": "a812eb37a6dba12c98505cba065e71607ef746fce3f6bb83bb0553ba6540b12b"
   },
   "conditional_starters": {},
-  "update_note": "Preliminary weekly forecast using completed prior-week stats and current roster/injury data. No previous-week game-day overrides inherited; final availability remains subject to updates."
+  "update_note": "Friday injury and practice refresh for Sunday and Monday games using results through Week 13. Thursday projections are the original pregame forecasts. Player notes reflect reported practice and availability as of this run. Final game-day inactives are pending.",
+  "kickoff_preserved_teams": [
+    "MIN",
+    "NE"
+  ],
+  "refreshed_teams": [
+    "ATL",
+    "BAL",
+    "BUF",
+    "CAR",
+    "CHI",
+    "CIN",
+    "CLE",
+    "DEN",
+    "DET",
+    "GB",
+    "HOU",
+    "IND",
+    "JAX",
+    "KC",
+    "LA",
+    "LAC",
+    "LV",
+    "MIA",
+    "NO",
+    "NYG",
+    "NYJ",
+    "PHI",
+    "PIT",
+    "SEA",
+    "SF",
+    "TB",
+    "TEN",
+    "WAS"
+  ],
+  "previous_snapshot": {
+    "updatedAt": "2026-12-09T01:02:07.091963+00:00",
+    "commit": "8e4140d6c5c00ce5583a20a00abb3da5aed2c84b"
+  },
+  "kickoff_by_refreshed_team": {
+    "TB": "2026-12-13T18:00:00+00:00",
+    "BAL": "2026-12-13T18:00:00+00:00",
+    "NO": "2026-12-13T18:00:00+00:00",
+    "CAR": "2026-12-13T18:00:00+00:00",
+    "ATL": "2026-12-13T18:00:00+00:00",
+    "CLE": "2026-12-13T18:00:00+00:00",
+    "TEN": "2026-12-13T18:00:00+00:00",
+    "DET": "2026-12-13T18:00:00+00:00",
+    "CHI": "2026-12-13T18:00:00+00:00",
+    "MIA": "2026-12-13T18:00:00+00:00",
+    "DEN": "2026-12-13T18:00:00+00:00",
+    "NYJ": "2026-12-13T18:00:00+00:00",
+    "IND": "2026-12-13T18:00:00+00:00",
+    "PHI": "2026-12-13T18:00:00+00:00",
+    "HOU": "2026-12-13T18:00:00+00:00",
+    "WAS": "2026-12-13T18:00:00+00:00",
+    "LAC": "2026-12-13T21:05:00+00:00",
+    "LV": "2026-12-13T21:05:00+00:00",
+    "KC": "2026-12-13T18:00:00+00:00",
+    "CIN": "2026-12-13T18:00:00+00:00",
+    "NYG": "2026-12-13T21:25:00+00:00",
+    "SEA": "2026-12-13T21:25:00+00:00",
+    "LA": "2026-12-13T21:25:00+00:00",
+    "SF": "2026-12-13T21:25:00+00:00",
+    "BUF": "2026-12-14T01:20:00+00:00",
+    "GB": "2026-12-14T01:20:00+00:00",
+    "PIT": "2026-12-15T01:15:00+00:00",
+    "JAX": "2026-12-15T01:15:00+00:00"
+  },
+  "gameday_availability": {
+    "active": {
+      "00-0027973": "Andy Dalton",
+      "00-0039910": "Jayden Daniels",
+      "00-0039376": "Spencer Rattler"
+    },
+    "out": {
+      "00-0039917": "Michael Penix Jr.",
+      "00-0040743": "Tyler Shough",
+      "00-0035685": "David Montgomery",
+      "00-0041512": "Jadarian Price",
+      "00-0035659": "Terry McLaurin",
+      "00-0040164": "Jaylin Lane",
+      "00-0033955": "Jeremy McNichols"
+    },
+    "starters": {
+      "ATL": "Andy Dalton",
+      "WAS": "Jayden Daniels",
+      "NO": "Spencer Rattler"
+    }
+  },
+  "verified_out_overrides": {
+    "00-0039917": "Michael Penix Jr.",
+    "00-0040743": "Tyler Shough",
+    "00-0035685": "David Montgomery",
+    "00-0041512": "Jadarian Price",
+    "00-0035659": "Terry McLaurin",
+    "00-0040164": "Jaylin Lane",
+    "00-0033955": "Jeremy McNichols"
+  },
+  "availability_sources": [
+    "https://www.nfl.com/injuries/",
+    "https://www.atlantafalcons.com/news/falcons-qb-michael-penix-jr-injured-reserve",
+    "https://www.commanders.com/news/jayden-daniels-ankle-injury-commanders-practice",
+    "https://www.neworleanssaints.com/news/spencer-rattler-to-start-at-quarterback-for-new-orleans-saints-against-green-bay",
+    "https://www.detroitlions.com/news/lions-vs-titans-practice-report-dec-10-gibbs-sewell-moore",
+    "https://www.houstontexans.com/news/houston-texans-transactions-12-09-2026",
+    "https://www.seahawks.com/news/seahawks-make-several-roster-moves-heading-into-week-14",
+    "https://www.detroitlions.com/news/notebook-lions-confident-in-vaki-pacheco-if-gibbs-can-t-go-nowaske",
+    "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
+    "https://www.footballguys.com/injuries/weekly-report",
+    "https://www.commanders.com/news/final-thoughts-positive-updates-on-jayden-daniels"
+  ],
+  "individual_workload_exclusions": {
+    "00-0039910": {
+      "week": 13,
+      "reason": "Injury-shortened game; individual healthy-starter baseline excludes this appearance. Team totals retain Week 13."
+    }
+  }
 }
