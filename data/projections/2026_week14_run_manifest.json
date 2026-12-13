@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T16:04:09.707394+00:00",
+  "as_of": "2026-12-13T08:59:59.750557+00:00",
   "forecast_week": 14,
   "input_weeks": [
     1,
@@ -10,16 +10,16 @@
     13
   ],
   "counts": {
-    "WR": 139,
-    "RB": 79,
-    "TE": 76,
+    "WR": 134,
+    "RB": 75,
+    "TE": 73,
     "QB": 30
   },
   "model_base": "Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.",
   "model_sha256": "e8e51e4ccb4ebb8c76346ce2cadc5dc48b2b9f0934927f1413c6c11a91209102",
   "generator_path": "scripts/pro/create-weekly-nfl.py",
   "template_sha256": "c95ac28e53c2c9550827391269dcaff95127ee8397730b33072bc81d00441d6d",
-  "bound_script_sha256": "a0c4ba8c830779bbe972adbea0a658e0ba7d0b078f0b39a0736dcfdcad0f0c0d",
+  "bound_script_sha256": "34520726e906113dd765194085b7bb5026ccc49da28187f4c248dea35221eea8",
   "sources": {
     "games.csv": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
     "player_stats.parquet": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
@@ -29,15 +29,15 @@
   },
   "sha256": {
     "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "gameday_availability.json": "41d0362943f20fb03716f11c2e0aae64b67c49953ec5a0eadf82a80647571f90",
-    "injuries.parquet": "aa597b2ae4d75719b38cb03430c2ee9bd951f7e864dfc31028c994e159ae428a",
-    "roster.parquet": "11e8a063952150a444dcfcdf62a4a6dbc3a8e3f3f5d2bccd30f998d636faffd7",
+    "gameday_availability.json": "8a2c82665aa98f6fd67ac7b682174aefb30e35a84bc71298d3069e2fdd701257",
+    "injuries.parquet": "c7972980861bc27463b425dc294ea1e7dff29f55e89170ccb61a8a6c6441221c",
+    "roster.parquet": "b359e655b145b6f2eaa2d2d20f2833c1faec665ff356c34c32dd5f58b5082795",
     "snaps.parquet": "04c745dfdf9263b77c8c2fd7e9ca7bef397d46a3d42544e630d6f1b1a429b795",
     "player_stats.parquet": "aeb1406c37dd0b1508056c68946dfa5584be9adff6a60ff67c552938434bc357",
-    "games.csv": "a812eb37a6dba12c98505cba065e71607ef746fce3f6bb83bb0553ba6540b12b"
+    "games.csv": "32d4884e4fabafb825cb0d36fa6d00ddf498ae20d27aec74f2c36ffd228e231d"
   },
   "conditional_starters": {},
-  "update_note": "Friday injury and practice refresh for Sunday and Monday games using results through Week 13. Thursday projections are the original pregame forecasts. Player notes reflect reported practice and availability as of this run. Final game-day inactives are pending.",
+  "update_note": "Sunday pregame injury refresh using the latest game designations and transactions. Doubtful players are excluded from the active projection pool. Thursday forecasts are preserved. Final game-day inactives are pending.",
   "kickoff_preserved_teams": [
     "MIN",
     "NE"
@@ -73,8 +73,8 @@
     "WAS"
   ],
   "previous_snapshot": {
-    "updatedAt": "2026-12-09T01:02:07.091963+00:00",
-    "commit": "8e4140d6c5c00ce5583a20a00abb3da5aed2c84b"
+    "updatedAt": "2026-12-11T16:04:09.707394+00:00",
+    "commit": "46b5a9f80eb01601704f03c909dfa75d3ae99cf0"
   },
   "kickoff_by_refreshed_team": {
     "TB": "2026-12-13T18:00:00+00:00",
@@ -110,7 +110,9 @@
     "active": {
       "00-0027973": "Andy Dalton",
       "00-0039910": "Jayden Daniels",
-      "00-0039376": "Spencer Rattler"
+      "00-0039376": "Spencer Rattler",
+      "00-0037197": "Isiah Pacheco",
+      "00-0039384": "Tyrone Tracy Jr."
     },
     "out": {
       "00-0039917": "Michael Penix Jr.",
@@ -119,7 +121,26 @@
       "00-0041512": "Jadarian Price",
       "00-0035659": "Terry McLaurin",
       "00-0040164": "Jaylin Lane",
-      "00-0033955": "Jeremy McNichols"
+      "00-0033955": "Jeremy McNichols",
+      "00-0040432": "Beaux Collins",
+      "00-0040126": "Colston Loveland",
+      "00-0040784": "Quinshon Judkins",
+      "00-0038090": "Skyy Moore",
+      "00-0038608": "Kayshon Boutte",
+      "00-0038394": "Will Mallory",
+      "00-0038606": "Parker Washington",
+      "00-0039391": "Kimani Vidal",
+      "00-0038728": "Jared Wayne",
+      "00-0041099": "Barion Brown",
+      "00-0041326": "CJ Donaldson",
+      "00-0034351": "Dallas Goedert",
+      "00-0039355": "Luke McCaffrey",
+      "00-0041040": "Antonio Williams",
+      "00-0041170": "Hayden Large",
+      "00-0038128": "Malik Willis",
+      "00-0041125": "Seth McGowan",
+      "00-0036550": "Rashod Bateman",
+      "00-0040198": "Ollie Gordon II"
     },
     "starters": {
       "ATL": "Andy Dalton",
@@ -134,7 +155,24 @@
     "00-0041512": "Jadarian Price",
     "00-0035659": "Terry McLaurin",
     "00-0040164": "Jaylin Lane",
-    "00-0033955": "Jeremy McNichols"
+    "00-0033955": "Jeremy McNichols",
+    "00-0040432": "Beaux Collins",
+    "00-0040126": "Colston Loveland",
+    "00-0040784": "Quinshon Judkins",
+    "00-0038090": "Skyy Moore",
+    "00-0038608": "Kayshon Boutte",
+    "00-0038394": "Will Mallory",
+    "00-0038606": "Parker Washington",
+    "00-0039391": "Kimani Vidal",
+    "00-0038728": "Jared Wayne",
+    "00-0041099": "Barion Brown",
+    "00-0041326": "CJ Donaldson",
+    "00-0034351": "Dallas Goedert",
+    "00-0039355": "Luke McCaffrey",
+    "00-0041040": "Antonio Williams",
+    "00-0041170": "Hayden Large",
+    "00-0038128": "Malik Willis",
+    "00-0041125": "Seth McGowan"
   },
   "availability_sources": [
     "https://www.nfl.com/injuries/",
@@ -147,12 +185,20 @@
     "https://www.detroitlions.com/news/notebook-lions-confident-in-vaki-pacheco-if-gibbs-can-t-go-nowaske",
     "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday",
     "https://www.footballguys.com/injuries/weekly-report",
-    "https://www.commanders.com/news/final-thoughts-positive-updates-on-jayden-daniels"
+    "https://www.commanders.com/news/final-thoughts-positive-updates-on-jayden-daniels",
+    "https://fantasy-www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+    "https://www.jaguars.com/news/jaguars-saturday-washington-ruled-out",
+    "https://sports.yahoo.com/nfl/articles/giants-activate-tyrone-tracy-jr-220128413.html",
+    "https://sports.yahoo.com/nfl/articles/lions-activate-isiah-pacheco-place-215427952.html"
   ],
   "individual_workload_exclusions": {
     "00-0039910": {
       "week": 13,
       "reason": "Injury-shortened game; individual healthy-starter baseline excludes this appearance. Team totals retain Week 13."
     }
+  },
+  "projected_unavailable_doubtful": {
+    "00-0036550": "Rashod Bateman",
+    "00-0040198": "Ollie Gordon II"
   }
 }
