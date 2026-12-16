@@ -1613,5 +1613,20 @@
     "id": "00-0040154",
     "name": "Tai Felton",
     "slug": "tai-felton"
+  },
+  "00-0040466": {
+    "id": "00-0040466",
+    "name": "Raheim Sanders",
+    "slug": "raheim-sanders"
+  },
+  "00-0041472": {
+    "id": "00-0041472",
+    "name": "Marlin Klein",
+    "slug": "marlin-klein"
+  },
+  "00-0034365": {
+    "id": "00-0034365",
+    "name": "Ian Thomas",
+    "slug": "ian-thomas"
   }
 }
