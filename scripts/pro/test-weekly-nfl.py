@@ -12,6 +12,14 @@ class CalendarTests(unittest.TestCase):
   self.assertIn('alpha=.45',s);self.assertIn('factor=float(np.clip(1+.15*(ratio-1),.925,1.075))',s)
  def test_unreviewed_template_is_rejected(self):
   with self.assertRaises(ValueError):m.bind_calendar(self.original+'\n',2026,11,15)
+ def test_availability_validation_uses_player_ids(self):
+  import pandas as pd
+  source=m.bind_calendar(self.original,2026,15,16)
+  check=next(line for line in source.splitlines() if 'Unavailable player survived injury filter' in line)
+  last=pd.DataFrame({'Player':['Brandon Johnson'],'player_id':['available-id']})
+  exec(check,{'last':last,'excluded_ids':{'unavailable-id'}})
+  with self.assertRaisesRegex(AssertionError,'Unavailable player survived injury filter'):
+   exec(check,{'last':last,'excluded_ids':{'available-id'}})
  def test_invalid_schedule_rejected(self):
   with self.assertRaises(ValueError):m.bind_calendar(self.original,2026,11,0)
 class PublicationGateTests(unittest.TestCase):

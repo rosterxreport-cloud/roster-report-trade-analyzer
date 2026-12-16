@@ -45,6 +45,10 @@ def bind_calendar(source,season,week,games):
    'starters=qhist.drop_duplicates("recent_team")')
   source=source.replace('"Missing starting QB"',
    '("Missing starting QB", sorted(set(opponents)-set(full.loc[full.Position.eq("QB"),"Team"])))')
+  # Validate the same player IDs used by the availability filter. Different
+  # players can share a display name, even across active and reserve rosters.
+  source=source.replace('assert not full.Player.isin(inactive_players).any()',
+   'assert not last.player_id.isin(excluded_ids).any()')
 
  return source
 def download(url,path):
