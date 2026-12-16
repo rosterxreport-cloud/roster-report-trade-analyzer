@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "season": 2026,
   "throughWeek": 14,
-  "capturedAt": "2026-12-16T04:45:13.492854+00:00",
+  "capturedAt": "2026-12-16T07:13:37.921320+00:00",
   "source": {
     "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
     "sha256": "91006eebbd03208f68105252077215829d3a63ade8a1680319d9e356ebd99197"
