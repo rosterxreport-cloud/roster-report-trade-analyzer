@@ -33,7 +33,6 @@ DJ Moore,BUF,CHI,WR,0.002,0.566,0.567
 Tommy Tremble,CAR,CIN,TE,0.0,0.565,0.565
 Rhamondre Stevenson,NE,KC,RB,0.417,0.137,0.554
 Amon-Ra St. Brown,DET,MIN,WR,0.001,0.551,0.552
-Sean Tucker,TB,NO,RB,0.548,0.001,0.549
 Jonah Coleman,DEN,LV,RB,0.533,0.015,0.549
 Josh Jacobs,GB,MIA,RB,0.384,0.163,0.547
 Luther Burden III,CHI,BUF,WR,0.001,0.539,0.54
@@ -45,6 +44,7 @@ Tee Higgins,CIN,CAR,WR,0.002,0.479,0.481
 Omarion Hampton,LAC,SF,RB,0.472,0.005,0.477
 Jacory Croskey-Merritt,WAS,ATL,RB,0.468,0.005,0.473
 Drake London,ATL,WAS,WR,0.0,0.472,0.472
+Sean Tucker,TB,NO,RB,0.463,0.001,0.465
 Travis Kelce,KC,NE,TE,0.0,0.458,0.458
 Aaron Jones,MIN,DET,RB,0.245,0.205,0.451
 Cam Ward,TEN,IND,QB,0.449,0.0,0.449
@@ -177,6 +177,7 @@ Shedeur Sanders,CLE,NYG,QB,0.115,0.0,0.115
 Makai Lemon,PHI,SEA,WR,0.0,0.114,0.114
 Kaleb Johnson,GB,MIA,RB,0.108,0.002,0.11
 Xavier Worthy,KC,NE,WR,0.002,0.106,0.108
+Josh Williams,TB,NO,RB,0.1,0.007,0.106
 Brevyn Spann-Ford,DAL,LA,TE,0.001,0.103,0.104
 Mike Evans,SF,LAC,WR,0.003,0.098,0.101
 Brenton Strange,JAX,HOU,TE,0.0,0.096,0.096
@@ -314,7 +315,6 @@ Ja'Seem Reed,CAR,CIN,WR,0.003,0.004,0.007
 Zay Jones,ARI,NYJ,WR,0.001,0.006,0.007
 Malachi Corley,CLE,NYG,WR,0.003,0.004,0.007
 Tanner Koziol,JAX,HOU,TE,0.0,0.007,0.007
-Josh Williams,TB,NO,RB,0.0,0.007,0.007
 Cody White,MIN,DET,WR,0.002,0.004,0.006
 Johnny Mundt,PHI,SEA,TE,0.0,0.006,0.006
 Deion Burks,IND,TEN,WR,0.0,0.005,0.006

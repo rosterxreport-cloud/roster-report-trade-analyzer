@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T07:03:41.409881+00:00",
+  "as_of": "2026-12-19T07:04:53.281510+00:00",
   "forecast_week": 15,
   "input_weeks": [
     1,
@@ -19,7 +19,7 @@
   "model_sha256": "a96a75abb9acb9f190453b455a09db608f86a94473123bea7b26974694b04a63",
   "generator_path": "scripts/pro/create-weekly-nfl.py",
   "template_sha256": "c95ac28e53c2c9550827391269dcaff95127ee8397730b33072bc81d00441d6d",
-  "bound_script_sha256": "e5aabebc1d9686ac604db35dcd5adae7705bc01e3d17c09e6058d797d38116e5",
+  "bound_script_sha256": "f82d60b2b204a179c7279163078da163406aa28eb37d724f237bc90d7ac560bd",
   "sources": {
     "games.csv": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
     "player_stats.parquet": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
@@ -275,6 +275,6 @@
   },
   "usage_overrides": {
     "JAX": "Existing first-start team QB baseline for Ewers (three relief attempts).",
-    "TB": "Keep Sean Tucker eligible for the confirmed committee using observed inputs and standard carry allocation."
+    "TB": "Keep Sean Tucker eligible for the confirmed committee using observed inputs. Preserve Josh Williams’ model-estimated share before the recent-carry allocation because the team confirmed his role despite zero recent carries."
   }
 }
