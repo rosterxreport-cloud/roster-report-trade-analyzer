@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T04:45:06.003802+00:00",
+  "as_of": "2026-12-19T07:03:41.409881+00:00",
   "forecast_week": 15,
   "input_weeks": [
     1,
@@ -10,32 +10,271 @@
     14
   ],
   "counts": {
-    "WR": 151,
-    "RB": 93,
-    "TE": 83,
+    "WR": 146,
+    "RB": 89,
+    "TE": 74,
     "QB": 32
   },
-  "model_base": "Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.",
+  "model_base": "Established structural v4 model with Week 15 calendar, current availability, and official starter inputs. Thursday forecasts retained from the original pregame release.",
   "model_sha256": "a96a75abb9acb9f190453b455a09db608f86a94473123bea7b26974694b04a63",
   "generator_path": "scripts/pro/create-weekly-nfl.py",
   "template_sha256": "c95ac28e53c2c9550827391269dcaff95127ee8397730b33072bc81d00441d6d",
-  "bound_script_sha256": "00f90eb57cd8d3aef0f623b0d86f13ca52b4991f068be5827a8a7b8b30e0da15",
+  "bound_script_sha256": "e5aabebc1d9686ac604db35dcd5adae7705bc01e3d17c09e6058d797d38116e5",
   "sources": {
     "games.csv": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
     "player_stats.parquet": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
     "snaps.parquet": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.parquet",
     "roster.parquet": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.parquet",
-    "injuries.parquet": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
+    "injuries.parquet": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
+    "official_game_status": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+    "tampa_bay_backfield": "https://www.buccaneers.com/news/collective-running-back-approach-week-15-facing-a-slippery-qb-in-spencer-rattler-more-bucs-blitz",
+    "jacksonville_starter": "https://www.jaguars.com/news/friday-news-lawrence-out-sunday",
+    "miami_qb": "https://www.miamidolphins.com/news/game-preview-miami-dolphins-vs-green-bay-packers",
+    "monday_practice_report": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
   },
   "sha256": {
-    "games.csv": "bbdc719b865e3f8d9e45c3699c07fcc6626df6c15b60f41bc51e595b53c2102a",
-    "roster.parquet": "6229b45e389d85829ce7e5db54141125c6205586d52b46dd2a582ddd58b8d823",
-    "snaps.parquet": "63556cb5a364005d23554b79c0e39b67e9297dc30bf7056bb406c7fe9987b554",
-    "injuries.parquet": "6f13333106acea909d1d4cad5d5ce27f71ecc11d5d485d50a0e83c3479f9ea58",
-    "gameday_availability.json": "ed4dbfd6d96b2d167df18aa7a42d2337f9ab5f8f5aec011c9d2ae75f3a365ff8",
     "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "player_stats.parquet": "91006eebbd03208f68105252077215829d3a63ade8a1680319d9e356ebd99197"
+    "gameday_availability.json": "71da5c82d856a10ba4515e5f7a3e8d0fd8f702ab66beacb0ebe3fcf5c1c480d8",
+    "injuries.parquet": "011032f61983fedffe3e00ccc3547729300d1022c3ea4a61d28d9ef487b4362d",
+    "roster.parquet": "a2c4ca8c1bdc976365454a80f9aa74a2dce99acfb34ba4d35bb68157f95495d4",
+    "snaps.parquet": "ab4d0eee47f4c1f585313e4c64f0efac61e918a0cce1f0dd158397a9727e4fdc",
+    "player_stats.parquet": "6063b49cb7ee6e78ed774ad6c1c6696876f6d55890c279c0442a5bbc202727f9",
+    "games.csv": "8eef0a44f4ab11890b5390487beba4d8e2c88cb3ad46780acfa57ad4a93264e2",
+    "nfl.html": "0cd388d091c7a115a043b72798c1a46e09f0b71338c25f9b653b00f11549967d"
   },
-  "conditional_starters": {},
-  "update_note": "Preliminary weekly forecast using completed prior-week stats and current roster/injury data. No previous-week game-day overrides inherited; final availability remains subject to updates."
+  "conditional_starters": {
+    "MIA": "Kyle McCord",
+    "NE": "Tommy DeVito"
+  },
+  "update_note": "Friday injury refresh for the 15 remaining games. Official Out and Doubtful players are excluded. Thursday forecasts are preserved. Questionable players remain subject to game-day inactives, and Monday’s final injury designations are pending.",
+  "baseline_as_of": "2026-12-16T04:45:06.003802+00:00",
+  "locked_teams": [
+    "LAC",
+    "SF"
+  ],
+  "availability": [
+    {
+      "team": "SEA",
+      "player": "Zach Charbonnet",
+      "id": "00-0039165",
+      "status": "Questionable"
+    },
+    {
+      "team": "PHI",
+      "player": "Darius Cooper",
+      "id": "00-0040024",
+      "status": "Out"
+    },
+    {
+      "team": "PHI",
+      "player": "Dallas Goedert",
+      "id": "00-0034351",
+      "status": "Out"
+    },
+    {
+      "team": "CHI",
+      "player": "Colston Loveland",
+      "id": "00-0040126",
+      "status": "Out"
+    },
+    {
+      "team": "CHI",
+      "player": "Hayden Large",
+      "id": "00-0041170",
+      "status": "Questionable"
+    },
+    {
+      "team": "BUF",
+      "player": "Keleki Latu",
+      "id": "00-0040363",
+      "status": "Out"
+    },
+    {
+      "team": "CIN",
+      "player": "Samaje Perine",
+      "id": "00-0033526",
+      "status": "Questionable"
+    },
+    {
+      "team": "CAR",
+      "player": "Feleipe Franks",
+      "id": "00-0036825",
+      "status": "Out"
+    },
+    {
+      "team": "CAR",
+      "player": "Darren Waller",
+      "id": "00-0031610",
+      "status": "Doubtful"
+    },
+    {
+      "team": "MIA",
+      "player": "Malik Willis",
+      "id": "00-0038128",
+      "status": "Questionable"
+    },
+    {
+      "team": "MIA",
+      "player": "Ollie Gordon II",
+      "id": "00-0040198",
+      "status": "Questionable"
+    },
+    {
+      "team": "GB",
+      "player": "Skyy Moore",
+      "id": "00-0038090",
+      "status": "Questionable"
+    },
+    {
+      "team": "JAX",
+      "player": "Trevor Lawrence",
+      "id": "00-0036971",
+      "status": "Out"
+    },
+    {
+      "team": "HOU",
+      "player": "Marlin Klein",
+      "id": "00-0041472",
+      "status": "Out"
+    },
+    {
+      "team": "CLE",
+      "player": "Quinshon Judkins",
+      "id": "00-0040784",
+      "status": "Out"
+    },
+    {
+      "team": "CLE",
+      "player": "Denzel Boston",
+      "id": "00-0041037",
+      "status": "Questionable"
+    },
+    {
+      "team": "NYG",
+      "player": "Darnell Mooney",
+      "id": "00-0036309",
+      "status": "Out"
+    },
+    {
+      "team": "BAL",
+      "player": "Devontez Walker",
+      "id": "00-0039792",
+      "status": "Out"
+    },
+    {
+      "team": "NO",
+      "player": "Tyler Shough",
+      "id": "00-0040743",
+      "status": "Out"
+    },
+    {
+      "team": "NO",
+      "player": "Barion Brown",
+      "id": "00-0041099",
+      "status": "Out"
+    },
+    {
+      "team": "TB",
+      "player": "Bucky Irving",
+      "id": "00-0039361",
+      "status": "Out"
+    },
+    {
+      "team": "IND",
+      "player": "Will Mallory",
+      "id": "00-0038394",
+      "status": "Out"
+    },
+    {
+      "team": "IND",
+      "player": "Andrew Ogletree",
+      "id": "00-0037292",
+      "status": "Out"
+    },
+    {
+      "team": "ATL",
+      "player": "Brian Robinson",
+      "id": "00-0037746",
+      "status": "Questionable"
+    },
+    {
+      "team": "WAS",
+      "player": "Dyami Brown",
+      "id": "00-0036626",
+      "status": "Out"
+    },
+    {
+      "team": "WAS",
+      "player": "Antonio Williams",
+      "id": "00-0041040",
+      "status": "Questionable"
+    },
+    {
+      "team": "ARI",
+      "player": "Carson Beck",
+      "id": "00-0041561",
+      "status": "Questionable"
+    },
+    {
+      "team": "ARI",
+      "player": "Jeremiyah Love",
+      "id": "00-0041027",
+      "status": "Questionable"
+    },
+    {
+      "team": "ARI",
+      "player": "Teagan Quitoriano",
+      "id": "00-0037277",
+      "status": "Questionable"
+    },
+    {
+      "team": "DAL",
+      "player": "KaVontae Turpin",
+      "id": "00-0037801",
+      "status": "Questionable"
+    },
+    {
+      "team": "DAL",
+      "player": "Jake Ferguson",
+      "id": "00-0038041",
+      "status": "Questionable"
+    },
+    {
+      "team": "LV",
+      "player": "Jack Bech",
+      "id": "00-0040729",
+      "status": "Questionable"
+    },
+    {
+      "team": "DET",
+      "player": "Isiah Pacheco",
+      "id": "00-0037197",
+      "status": "Out"
+    },
+    {
+      "team": "DET",
+      "player": "Sione Vaki",
+      "id": "00-0039364",
+      "status": "Out"
+    },
+    {
+      "team": "DET",
+      "player": "DeAndre Carter",
+      "id": "00-0031763",
+      "status": "Questionable"
+    },
+    {
+      "team": "MIN",
+      "player": "T.J. Hockenson",
+      "id": "00-0035229",
+      "status": "Questionable"
+    }
+  ],
+  "confirmed_starters": {
+    "JAX": "Quinn Ewers"
+  },
+  "usage_overrides": {
+    "JAX": "Existing first-start team QB baseline for Ewers (three relief attempts).",
+    "TB": "Keep Sean Tucker eligible for the confirmed committee using observed inputs and standard carry allocation."
+  }
 }
