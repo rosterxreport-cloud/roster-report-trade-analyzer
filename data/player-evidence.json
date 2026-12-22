@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "season": 2026,
   "throughWeek": 15,
-  "capturedAt": "2026-12-22T16:44:35.613352+00:00",
+  "capturedAt": "2026-12-22T20:36:40.369105+00:00",
   "sources": [
     {
       "file": "player_stats.parquet",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
       "sha256": "0ed58837230bad0fa7b692f7c037c1e8d2d556d1aec66d50b10c815c82e2080b",
-      "capturedAt": "2026-12-22T16:44:35.613352+00:00"
+      "capturedAt": "2026-12-22T20:36:40.369105+00:00"
     },
     {
       "file": "snaps.parquet",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.parquet",
       "sha256": "5f8ae7e45f107184b0da2b4f44e5d563ce18952c92f19f3286bbc7fce6c0daff",
-      "capturedAt": "2026-12-22T16:44:35.613352+00:00"
+      "capturedAt": "2026-12-22T20:36:40.369105+00:00"
     },
     {
       "file": "roster.parquet",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.parquet",
-      "sha256": "5e028af91ca563823b89c1444e3fcec62e5205f5790ae4e1d2b8f2456ca59ea9",
-      "capturedAt": "2026-12-22T16:44:35.613352+00:00"
+      "sha256": "0adc83ed2e625d3ddf72b660969e515bf0552561ca2e5d669439eed69dc5caf6",
+      "capturedAt": "2026-12-22T20:36:40.369105+00:00"
     }
   ],
   "players": {
