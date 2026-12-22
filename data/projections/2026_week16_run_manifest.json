@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T15:34:19.770157+00:00",
+  "as_of": "2026-12-22T17:22:13.797648+00:00",
   "forecast_week": 16,
   "input_weeks": [
     1,
@@ -37,5 +37,23 @@
     "games.csv": "0c3e0cea45c987f9213564f86680a7c51c11c9f55bbe232e12600c06f6996efc"
   },
   "conditional_starters": {},
-  "update_note": "Preliminary weekly forecast using completed prior-week stats and current roster/injury data. No previous-week game-day overrides inherited; final availability remains subject to updates."
+  "update_note": "Week 16 preliminary forecast using completed Week 15 results. Rams running back carries and rushing efficiency were adjusted for Seattle’s season-to-date defense. Final availability remains subject to updates.",
+  "baseline_as_of": "2026-12-22T15:34:19.770157+00:00",
+  "matchup_rushing_adjustment": {
+    "offense": "LA",
+    "defense": "SEA",
+    "position": "RB",
+    "through_week": 15,
+    "opposing_rb_games": 14,
+    "opposing_rb_carries": 290,
+    "opposing_rb_rushing_yards": 915,
+    "opposing_rb_max_individual_rushing_yards": 69,
+    "blend_weights": {
+      "established_model": 0.5,
+      "defense_allowed": 0.5
+    },
+    "method": "Blend team RB carries with opposing RB carries allowed per game; preserve the individual carry split. Blend each RB’s model yards per carry with yards per carry allowed to RBs. Scale rushing touchdown expectations with carries.",
+    "stats_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+    "stats_sha256": "74bed36e0600318e48b2f6a4216e6deb900fd6ca4d403c73ae9454792c87e246"
+  }
 }

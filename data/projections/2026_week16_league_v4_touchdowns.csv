@@ -14,10 +14,10 @@ Josh Allen,BUF,DEN,QB,0.75,0.0,0.75
 Christian Watson,GB,CHI,WR,0.003,0.743,0.746
 George Kittle,SF,KC,TE,0.0,0.742,0.742
 Pat Bryant,DEN,BUF,WR,0.0,0.721,0.721
-Kyren Williams,LA,SEA,RB,0.139,0.518,0.657
 Zach Charbonnet,SEA,LA,RB,0.396,0.253,0.649
 Ashton Jeanty,LV,TEN,RB,0.29,0.358,0.648
 Luther Burden III,CHI,GB,WR,0.001,0.64,0.64
+Kyren Williams,LA,SEA,RB,0.120,0.518,0.638
 Elic Ayomanor,TEN,LV,WR,0.001,0.634,0.635
 Jonathan Taylor,IND,CIN,RB,0.431,0.202,0.633
 Jahmyr Gibbs,DET,NYG,RB,0.603,0.022,0.625
@@ -29,7 +29,6 @@ Chris Olave,NO,ARI,WR,0.002,0.595,0.597
 DeVonta Smith,PHI,HOU,WR,0.001,0.594,0.596
 Bucky Irving,TB,ATL,RB,0.369,0.223,0.592
 Jonah Coleman,DEN,BUF,RB,0.569,0.017,0.586
-Blake Corum,LA,SEA,RB,0.576,0.01,0.586
 Justin Jefferson,MIN,WAS,WR,0.0,0.583,0.584
 Carnell Tate,TEN,LV,WR,0.002,0.562,0.564
 Tommy Tremble,CAR,PIT,TE,0.0,0.55,0.55
@@ -39,6 +38,7 @@ Dak Prescott,DAL,JAX,QB,0.535,0.0,0.535
 Tre Tucker,LV,TEN,WR,0.002,0.524,0.526
 Kyle Monangai,CHI,GB,RB,0.517,0.007,0.524
 T.J. Hockenson,MIN,WAS,TE,0.0,0.509,0.509
+Blake Corum,LA,SEA,RB,0.496,0.01,0.506
 Bhayshul Tuten,JAX,DAL,RB,0.474,0.026,0.5
 Braelon Allen,NYJ,NE,RB,0.483,0.009,0.492
 Derrick Henry,BAL,CLE,RB,0.479,0.011,0.49
