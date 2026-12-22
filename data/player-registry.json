@@ -1628,5 +1628,25 @@
     "id": "00-0034365",
     "name": "Ian Thomas",
     "slug": "ian-thomas"
+  },
+  "00-0040522": {
+    "id": "00-0040522",
+    "name": "Xavier Restrepo",
+    "slug": "xavier-restrepo"
+  },
+  "00-0041483": {
+    "id": "00-0041483",
+    "name": "Eli Stowers",
+    "slug": "eli-stowers"
+  },
+  "00-0039376": {
+    "id": "00-0039376",
+    "name": "Spencer Rattler",
+    "slug": "spencer-rattler"
+  },
+  "00-0037805": {
+    "id": "00-0037805",
+    "name": "Jeremy Ruckert",
+    "slug": "jeremy-ruckert"
   }
 }
