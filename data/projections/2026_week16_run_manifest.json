@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T17:22:13.797648+00:00",
+  "as_of": "2026-12-24T02:53:07.107243+00:00",
   "forecast_week": 16,
   "input_weeks": [
     1,
@@ -10,9 +10,9 @@
     15
   ],
   "counts": {
-    "WR": 148,
-    "RB": 90,
-    "TE": 81,
+    "WR": 147,
+    "RB": 88,
+    "TE": 79,
     "QB": 32
   },
   "model_base": "Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.",
@@ -36,8 +36,11 @@
     "player_stats.parquet": "0ed58837230bad0fa7b692f7c037c1e8d2d556d1aec66d50b10c815c82e2080b",
     "games.csv": "0c3e0cea45c987f9213564f86680a7c51c11c9f55bbe232e12600c06f6996efc"
   },
-  "conditional_starters": {},
-  "update_note": "Week 16 preliminary forecast using completed Week 15 results. Rams running back carries and rushing efficiency were adjusted for Seattle’s season-to-date defense. Final availability remains subject to updates.",
+  "conditional_starters": {
+    "JAX": "Quinn Ewers",
+    "NE": "Tommy DeVito"
+  },
+  "update_note": "Wednesday injury and starter refresh. Confirmed outs and new starters are reflected. Practice notes are provisional until final designations. The Rams’ rushing matchup adjustment is preserved.",
   "baseline_as_of": "2026-12-22T15:34:19.770157+00:00",
   "matchup_rushing_adjustment": {
     "offense": "LA",
@@ -55,5 +58,73 @@
     "method": "Blend team RB carries with opposing RB carries allowed per game; preserve the individual carry split. Blend each RB’s model yards per carry with yards per carry allowed to RBs. Scale rushing touchdown expectations with carries.",
     "stats_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
     "stats_sha256": "74bed36e0600318e48b2f6a4216e6deb900fd6ca4d403c73ae9454792c87e246"
+  },
+  "injury_refresh_previous_as_of": "2026-12-22T17:22:13.797648+00:00",
+  "confirmed_starters": {
+    "PHI": "Tanner McKee",
+    "PIT": "Will Howard",
+    "ATL": "Daniel Jones",
+    "ARI": "Carson Beck"
+  },
+  "confirmed_out": {
+    "PHI": [
+      "Saquon Barkley",
+      "Joe Milton III",
+      "Will Shipley",
+      "Darius Cooper"
+    ],
+    "HOU": [
+      "Marlin Klein",
+      "David Montgomery"
+    ],
+    "PIT": [
+      "Mason Rudolph"
+    ],
+    "DAL": [
+      "Jake Ferguson"
+    ],
+    "LA": [
+      "Davante Adams"
+    ],
+    "NO": [
+      "Tyler Shough"
+    ],
+    "NE": [
+      "Drake Maye"
+    ]
+  },
+  "injury_refresh": {
+    "teams_recomputed": [
+      "ATL",
+      "DAL",
+      "HOU",
+      "PHI",
+      "PIT"
+    ],
+    "model_sha256": "6a940c5b9180c792dbf101704dd6e91df5ae91ea39b1d38d2a4440677d207ca0",
+    "source_sha256": {
+      "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "gameday_availability.json": "764e789fec1bf77a237685805bbb3e8831e83251b9d314efd19ebfd112f6e962",
+      "injuries.parquet": "0efbf2e2f770f0e70dfcd1a48c84a3a1a779fcc102bb28b1fd2d4f805d00d0d5",
+      "roster.parquet": "bb000903f4a8133e029829299fcba5c4c39be71db5aa847383638a9151bbacc6",
+      "snaps.parquet": "5f8ae7e45f107184b0da2b4f44e5d563ce18952c92f19f3286bbc7fce6c0daff",
+      "player_stats.parquet": "a92da4152446ed97ad1c1348d14900401137cbbaa3523b284df41a43e0480bce",
+      "games.csv": "c76a132ed956b003d31e8bcd188dda9b1d8c1583cecc145415f0f4ded72ef0dc"
+    },
+    "philadelphia_backfield": {
+      "projected_team_rb_carries": 18.419999999999998,
+      "Tank Bigsby": 0.8,
+      "AJ Dillon": 0.2
+    },
+    "sources": [
+      "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+      "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson",
+      "https://www.philadelphiaeagles.com/news/tanner-mckee-will-start-thursday-vs-texans-eagles-qb-jalen-hurts-joe-milton-cole-payton",
+      "https://www.steelers.com/news/steelers-to-start-will-howard-at-qb-vs-carolina",
+      "https://www.atlantafalcons.com/news/atlanta-falcons-name-daniel-jones-the-starting-quarterback-for-week-16",
+      "https://www.dallascowboys.com/news/jake-ferguson-to-miss-remainder-of-2026-season-with-knee-injury",
+      "https://www.therams.com/news/rams-wide-receiver-davante-adams-ruled-out-against-the-seahawks-on-christmas-night",
+      "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    ]
   }
 }
