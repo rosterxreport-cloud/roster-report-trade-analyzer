@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T02:53:07.107243+00:00",
+  "as_of": "2026-12-26T19:10:40.723524+00:00",
   "forecast_week": 16,
   "input_weeks": [
     1,
@@ -10,9 +10,9 @@
     15
   ],
   "counts": {
-    "WR": 147,
-    "RB": 88,
-    "TE": 79,
+    "WR": 141,
+    "RB": 86,
+    "TE": 77,
     "QB": 32
   },
   "model_base": "Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.",
@@ -37,10 +37,9 @@
     "games.csv": "0c3e0cea45c987f9213564f86680a7c51c11c9f55bbe232e12600c06f6996efc"
   },
   "conditional_starters": {
-    "JAX": "Quinn Ewers",
     "NE": "Tommy DeVito"
   },
-  "update_note": "Wednesday injury and starter refresh. Confirmed outs and new starters are reflected. Practice notes are provisional until final designations. The Rams’ rushing matchup adjustment is preserved.",
+  "update_note": "Saturday injury refresh. Updated for confirmed outs, Trevor Lawrence clearing concussion protocol, and Jeremiyah Love’s activation. Games already started retain their pregame forecasts. Questionable players remain subject to inactives.",
   "baseline_as_of": "2026-12-22T15:34:19.770157+00:00",
   "matchup_rushing_adjustment": {
     "offense": "LA",
@@ -59,12 +58,13 @@
     "stats_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
     "stats_sha256": "74bed36e0600318e48b2f6a4216e6deb900fd6ca4d403c73ae9454792c87e246"
   },
-  "injury_refresh_previous_as_of": "2026-12-22T17:22:13.797648+00:00",
+  "injury_refresh_previous_as_of": "2026-12-24T02:53:07.107243+00:00",
   "confirmed_starters": {
     "PHI": "Tanner McKee",
     "PIT": "Will Howard",
     "ATL": "Daniel Jones",
-    "ARI": "Carson Beck"
+    "ARI": "Carson Beck",
+    "JAX": "Trevor Lawrence"
   },
   "confirmed_out": {
     "PHI": [
@@ -126,5 +126,146 @@
       "https://www.therams.com/news/rams-wide-receiver-davante-adams-ruled-out-against-the-seahawks-on-christmas-night",
       "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
     ]
+  },
+  "locked_teams": [
+    "BUF",
+    "CHI",
+    "DEN",
+    "GB",
+    "HOU",
+    "LA",
+    "PHI",
+    "SEA"
+  ],
+  "late_week_refresh": {
+    "official_report": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+    "official_report_sha256": "8fdd73716722326d1211aa8bdffbb2c6661823a0e4c794cecf77f76c6d2c344d",
+    "roster_cutoff_stats_through_week": 15,
+    "last_forecast_for_started_teams": "2026-12-24T02:53:07.107243+00:00",
+    "team_rb_carry_splits": {
+      "TB": {
+        "Sean Tucker": 0.8,
+        "Josh Williams": 0.2
+      },
+      "ATL": {
+        "Brian Robinson": 0.75,
+        "Khalil Herbert": 0.2,
+        "Jam Miller": 0.05
+      },
+      "ARI": {
+        "Tyler Allgeier": 0.63,
+        "Jeremiyah Love": 0.25,
+        "Bam Knight": 0.08,
+        "Jerome Ford": 0.04
+      }
+    },
+    "rerun_teams": [
+      "ARI",
+      "ATL",
+      "CAR",
+      "JAX",
+      "LAC",
+      "LV",
+      "SF",
+      "TB",
+      "TEN",
+      "WAS"
+    ],
+    "confirmed_out_or_doubtful": [
+      [
+        "ARI",
+        "Kedon Slovis"
+      ],
+      [
+        "ATL",
+        "Bijan Robinson"
+      ],
+      [
+        "ATL",
+        "Drake London"
+      ],
+      [
+        "CAR",
+        "Darren Waller"
+      ],
+      [
+        "DAL",
+        "Camden Brown"
+      ],
+      [
+        "DAL",
+        "Jake Ferguson"
+      ],
+      [
+        "JAX",
+        "LeQuint Allen Jr."
+      ],
+      [
+        "LAC",
+        "Tre Harris"
+      ],
+      [
+        "LV",
+        "Michael Mayer"
+      ],
+      [
+        "MIA",
+        "Jalen Reagor"
+      ],
+      [
+        "MIN",
+        "Josh Oliver"
+      ],
+      [
+        "NE",
+        "Drake Maye"
+      ],
+      [
+        "NE",
+        "TreVeyon Henderson"
+      ],
+      [
+        "NO",
+        "Barion Brown"
+      ],
+      [
+        "NO",
+        "Tyler Shough"
+      ],
+      [
+        "PIT",
+        "Mason Rudolph"
+      ],
+      [
+        "SF",
+        "Deebo Samuel Sr."
+      ],
+      [
+        "SF",
+        "Mike Evans"
+      ],
+      [
+        "TB",
+        "Bucky Irving"
+      ],
+      [
+        "TEN",
+        "Carnell Tate"
+      ],
+      [
+        "WAS",
+        "Treylon Burks"
+      ]
+    ],
+    "bound_model_sha256": "f821278fa6744175bdf56e041765cd31d50859c718267e0bc818caeb719824dd",
+    "input_sha256": {
+      "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "gameday_availability.json": "c4dae2dfb2278916c631902712b68225956f68864c869e7c08a210027f789470",
+      "injuries.parquet": "8b292fe9ca91d9ea0d1c7303d1ccb82d7c15a8900d63c3b6de102633dbc4a64a",
+      "roster.parquet": "3bab9b684c9f24e5f6f141b5399184e4f746b04bdca03f570aada4b0759af4a9",
+      "snaps.parquet": "0a03bf854d3011a808c01ef3bd2b6ffcea2dce19b3f731af76b13a9db998860d",
+      "player_stats.parquet": "645de803d1833e0687bc27e9235a065645635be8453dd7cff2720e2d35c4b21f",
+      "games.csv": "63f97f1e929abc3683438cb9e7c9a5faf9393bdc68fb85f5b7a721d0c226ac0e"
+    }
   }
 }
