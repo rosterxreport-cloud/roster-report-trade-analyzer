@@ -3,13 +3,14 @@ import { randomUUID } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { Pool } from '@neondatabase/serverless';
 
-if (process.env.VERCEL_ENV !== 'preview' ||
-    process.env.VERCEL_GIT_COMMIT_REF !== 'feat/toolkit-pro-without-supabase') {
-  process.exit(0);
-}
+const preview = process.env.VERCEL_ENV === 'preview' &&
+    process.env.VERCEL_GIT_COMMIT_REF === 'feat/toolkit-pro-without-supabase';
+const production = process.env.VERCEL_ENV === 'production' &&
+    process.env.TOOLKIT_ACCOUNT_BACKEND === 'neon';
+if (!preview && !production) process.exit(0);
 
 const connectionString = process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL;
-if (!connectionString) throw new Error('The Toolkit migration preview needs a Neon database connection.');
+if (!connectionString) throw new Error('The Toolkit deployment needs a Neon database connection.');
 
 const pool = new Pool({ connectionString, connectionTimeoutMillis: 15000, max: 1 });
 try {
@@ -26,7 +27,7 @@ try {
       await client.query('rollback');
       await client.query("select pg_advisory_unlock(hashtext('roster-report-toolkit-neon-schema'))");
     }
-    if (process.env.TOOLKIT_PREVIEW_OWNER_GRANT) {
+    if (preview && process.env.TOOLKIT_PREVIEW_OWNER_GRANT) {
       const grant = JSON.parse(process.env.TOOLKIT_PREVIEW_OWNER_GRANT);
       assert.equal(grant.source, 'owner_comp');
       assert.equal(grant.status, 'active');
@@ -74,7 +75,7 @@ try {
   } finally {
     client.release();
   }
-  console.log('Neon preview verified: schema, owner entitlement, shared daily DFS limit, and request retry.');
+  console.log('Neon verified: schema, shared daily DFS limit, and request retry.');
 } catch (error) {
   console.error('Toolkit preview verification failed.', { type: error.name, code: error.code });
   process.exitCode = 1;

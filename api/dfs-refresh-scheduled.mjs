@@ -26,11 +26,14 @@ export const POST = handleSchedule(async metadata => {
     nbaSlate: receipt?.slates?.NBA?.state,
     nflSlate: receipt?.slates?.NFL?.state,
     nflSalary: receipt?.salaries?.NFL?.state,
+    nflSalaryError: receipt?.salaries?.NFL?.code,
     nflOffenseWeek: receipt?.slates?.NFL?.availableWeek,
     nflDefenseWeek: receipt?.slates?.NFL?.requiredWeek,
     nflStage: receipt?.slates?.NFL?.code,
     weeklyNBA: receipt?.weeklyNBA?.state,
-    weeklyNBAWeek: receipt?.weeklyNBA?.weekStart
+    weeklyNBAWeek: receipt?.weeklyNBA?.weekStart,
+    weeklyNBAStage: receipt?.weeklyNBA?.stage,
+    weeklyNBAError: receipt?.weeklyNBA?.errorType
   });
   if (status !== 200 || (receipt?.state !== 'already-running' &&
       receipt?.nba?.state !== 'published' && receipt?.slates?.NFL?.state !== 'published')) {

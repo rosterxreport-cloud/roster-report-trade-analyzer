@@ -8,12 +8,15 @@ function authorized(value,expected){
 export function createRefreshHandler({SandboxClass=Sandbox,fetchImpl=fetch,env=process.env}={}){
  return async function handler(req,res){
   res.setHeader('Cache-Control','private, no-store');
-  if(env.VERCEL_ENV!=='preview'){res.status(403).json({error:'This runner is restricted to staging.'});return;}
-  if(req.method!=='POST'||!authorized(req.headers.authorization,env.DFS_RUNNER_TOKEN)){res.status(401).json({error:'Unauthorized.'});return;}
-  const native=env.VERCEL_GIT_COMMIT_REF==='feat/toolkit-pro-without-supabase';
-  const url=native&&/^[a-z0-9-]+\.vercel\.app$/i.test(env.VERCEL_URL||'')?`https://${env.VERCEL_URL}/api/dfs-publish/`:env.DFS_PUBLISH_URL;
-  const bypass=native?env.DFS_PREVIEW_BYPASS:undefined;
-  if(!url||!env.DFS_PUBLISH_TOKEN||!env.DFS_SANDBOX_NAME||(native&&!bypass)){res.status(503).json({error:'Private runner is not configured.'});return;}
+  const production=env.VERCEL_ENV==='production'&&env.TOOLKIT_ACCOUNT_BACKEND==='neon'&&env.DFS_PRODUCTION_ENABLED==='true';
+  if(env.VERCEL_ENV!=='preview'&&!production){res.status(403).json({error:'The private runner is disabled for this deployment.'});return;}
+  const expectedToken=production&&req.method==='GET'?env.CRON_SECRET:env.VERCEL_ENV==='preview'&&req.method==='POST'?env.DFS_RUNNER_TOKEN:null;
+  if(!authorized(req.headers.authorization,expectedToken)){res.status(401).json({error:'Unauthorized.'});return;}
+  const neonPreview=env.VERCEL_ENV==='preview'&&env.VERCEL_GIT_COMMIT_REF==='feat/toolkit-pro-without-supabase';
+  const native=production||neonPreview;
+  const url=native?(/^[a-z0-9-]+\.vercel\.app$/i.test(env.VERCEL_URL||'')?`https://${env.VERCEL_URL}/api/dfs-publish/`:null):env.DFS_PUBLISH_URL;
+  const bypass=neonPreview?env.DFS_PREVIEW_BYPASS:production?env.DFS_PRODUCTION_BYPASS:undefined;
+  if(!url||!env.DFS_PUBLISH_TOKEN||!env.DFS_SANDBOX_NAME||(neonPreview&&!bypass)){res.status(503).json({error:'Private runner is not configured.'});return;}
   const runId=crypto.randomUUID();
   async function coordinate(operation){
    const response=await fetchImpl(url,{method:'POST',headers:{Authorization:'Bearer '+env.DFS_PUBLISH_TOKEN,'Content-Type':'application/json',...(bypass?{'x-vercel-protection-bypass':bypass}:{})},body:JSON.stringify({operation,runId}),redirect:'error',signal:AbortSignal.timeout(15000)});
@@ -46,6 +49,13 @@ export function createRefreshHandler({SandboxClass=Sandbox,fetchImpl=fetch,env=p
   }
   })();
   // Hosting may freeze work after the response: finish cleanup before sending it.
+  if(production){
+   const {body}=outcome;
+   const nba=body.nba?.state,nfl=body.slates?.NFL?.state,weeklyNBA=body.weeklyNBA?.state;
+   console.log('Toolkit production scheduled refresh',{run:body.runId,state:body.state,nba,nfl,weeklyNBA});
+   res.status(outcome.status).json({state:body.state,nba,nfl,weeklyNBA});
+   return;
+  }
   res.status(outcome.status).json(outcome.body);
  };
 }

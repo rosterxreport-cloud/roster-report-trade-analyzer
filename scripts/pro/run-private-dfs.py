@@ -39,7 +39,15 @@ def execute():
    capture=work/sport.lower()
    try:
     result=subprocess.run(['node',str(REPO/'scripts/pro/capture-current-salaries.mjs'),sport,str(capture)],capture_output=True,text=True,timeout=100)
-    if result.returncode:report['salaries'][sport]={'state':'failed','reason':'Current official salary capture did not pass'}
+    if result.returncode:
+     reason=result.stderr.strip().splitlines()[-1] if result.stderr.strip() else ''
+     if reason.startswith('Official salary retrieval failed:'):
+      code='provider-http'
+     elif reason=='No upcoming supported Classic slate is listed.':
+      code='no-classic-slate'
+     else:
+      code='salary-verification'
+     report['salaries'][sport]={'state':'failed','code':code,'reason':'Current official salary capture did not pass'}
     else:
      pool=json.loads((capture/'salary-pool.json').read_text())
      report['salaries'][sport]={'state':'validated','players':len(pool['players']),'draftGroupId':pool['draftGroupId'],'locksAt':pool['locksAt']}
@@ -111,6 +119,7 @@ def execute():
    weekly=importlib.import_module('run-weekly-nba')
    week_start=weekly.release_week(today)
    if week_start is not None:
+    stage='previous-release'
     try:
      try:
       stored=publish(weekly.WEEKLY_PATH,inspect=True)
@@ -120,13 +129,15 @@ def execute():
      if stored and stored.get('weekStart')==week_start.isoformat():
       report['weeklyNBA']={'state':'already-published','receipt':stored}
      else:
+      stage='build-week'
       release=weekly.build_release(run_forward,data,manifest,REPO,work,week_start)
+      stage='publish-week'
       published=publish(weekly.WEEKLY_PATH,release)
       stored=publish(weekly.WEEKLY_PATH,inspect=True)
       if published['sha256']!=stored['sha256']:raise ValueError('Stored weekly NBA release checksum differs')
       report['weeklyNBA']={'state':'published','weekStart':release['weekStart'],'players':len(release['coverage']),'forecasts':len(release['players']),'validUntil':release['validUntil'],'receipt':stored}
     except Exception as error:
-     report['weeklyNBA']={'state':'blocked','errorType':type(error).__name__,'reason':str(error)[:200] if type(error) is ValueError else 'Weekly NBA generation or publication did not pass'}
+     report['weeklyNBA']={'state':'blocked','weekStart':week_start.isoformat(),'stage':stage,'errorType':type(error).__name__,'reason':str(error)[:200] if type(error) is ValueError else 'Weekly NBA generation or publication did not pass'}
   if all(isinstance(report['slates'].get(s),dict) and report['slates'][s].get('state')=='published' for s in ['NBA','NFL']):report['state']='published'
   (ROOT/'forward/latest-runtime-receipt.json').write_text(json.dumps(report,indent=2))
  return report

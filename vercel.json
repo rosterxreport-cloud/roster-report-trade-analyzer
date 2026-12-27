@@ -47,6 +47,10 @@
     {
       "path": "/api/pro/?action=reconcile",
       "schedule": "*/15 * * * *"
+    },
+    {
+      "path": "/api/dfs-refresh/",
+      "schedule": "*/30 * * * *"
     }
   ],
   "schedules": {
