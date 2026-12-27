@@ -1,7 +1,8 @@
 """Run the established private NBA producer and publish authorized outputs.
 No training, research variants or timestamp-only refreshes are invoked.
 """
-import contextlib,datetime,hashlib,importlib.util,io,json,os,pathlib,shutil,subprocess,sys,tempfile,urllib.request
+import contextlib,datetime,hashlib,importlib.util,io,json,os,pathlib,re,shutil,subprocess,sys,tempfile,urllib.request
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(os.environ.get('DFS_MODEL_ROOT','/vercel/private-recovery/Roster_Report_Basketball_Private_Research_v0_5/roster-basketball-model'))
 REPO=pathlib.Path(__file__).resolve().parents[2]
@@ -41,13 +42,17 @@ def execute():
     result=subprocess.run(['node',str(REPO/'scripts/pro/capture-current-salaries.mjs'),sport,str(capture)],capture_output=True,text=True,timeout=100)
     if result.returncode:
      reason=result.stderr.strip().splitlines()[-1] if result.stderr.strip() else ''
-     if reason.startswith('Official salary retrieval failed:'):
+     match=re.fullmatch(r'Official salary retrieval failed: (nba|nfl)-(lobby|rules|\d+(?:-csv)?) HTTP (\d{3})',reason)
+     details={}
+     if match:
       code='provider-http'
+      source=match[2]
+      details={'source':'salary-csv' if source.endswith('-csv') else 'draftables' if source.isdecimal() else source,'httpStatus':int(match[3])}
      elif reason=='No upcoming supported Classic slate is listed.':
       code='no-classic-slate'
      else:
       code='salary-verification'
-     report['salaries'][sport]={'state':'failed','code':code,'reason':'Current official salary capture did not pass'}
+     report['salaries'][sport]={'state':'failed','code':code,'reason':'Current official salary capture did not pass',**details}
     else:
      pool=json.loads((capture/'salary-pool.json').read_text())
      report['salaries'][sport]={'state':'validated','players':len(pool['players']),'draftGroupId':pool['draftGroupId'],'locksAt':pool['locksAt']}
@@ -137,7 +142,12 @@ def execute():
       if published['sha256']!=stored['sha256']:raise ValueError('Stored weekly NBA release checksum differs')
       report['weeklyNBA']={'state':'published','weekStart':release['weekStart'],'players':len(release['coverage']),'forecasts':len(release['players']),'validUntil':release['validUntil'],'receipt':stored}
     except Exception as error:
-     report['weeklyNBA']={'state':'blocked','weekStart':week_start.isoformat(),'stage':stage,'errorType':type(error).__name__,'reason':str(error)[:200] if type(error) is ValueError else 'Weekly NBA generation or publication did not pass'}
+     details={}
+     if isinstance(error,urllib.error.HTTPError):
+      url=urlsplit(error.geturl())
+      source='scoreboard' if url.path.endswith('/scoreboard') else 'roster' if url.path.endswith('/roster') else 'injuries' if url.hostname and url.hostname.endswith('.nba.com') else 'other'
+      details={'source':source,'httpStatus':error.code}
+     report['weeklyNBA']={'state':'blocked','weekStart':week_start.isoformat(),'stage':stage,'errorType':type(error).__name__,'reason':str(error)[:200] if type(error) is ValueError else 'Weekly NBA generation or publication did not pass',**details}
   if all(isinstance(report['slates'].get(s),dict) and report['slates'][s].get('state')=='published' for s in ['NBA','NFL']):report['state']='published'
   (ROOT/'forward/latest-runtime-receipt.json').write_text(json.dumps(report,indent=2))
  return report

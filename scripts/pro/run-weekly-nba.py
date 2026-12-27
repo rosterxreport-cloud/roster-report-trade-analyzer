@@ -5,12 +5,20 @@ import hashlib
 import json
 import pathlib
 import subprocess
+from urllib.error import HTTPError
 
 from nba_release import authorize
 
 TEAMS = dict(enumerate('ATL BOS NOP CHI CLE DAL DEN DET GSW HOU IND LAC LAL MIA MIL MIN BKN NYK ORL PHI PHX POR SAC SAS OKC UTA WAS TOR MEM CHA'.split(), 1))
 ESPN = 'https://site.api.espn.com/apis/site/v2/sports/basketball/nba/'
 WEEKLY_PATH = 'nba/roster-weekly.json'
+# The dated ESPN scoreboards were reconciled to the published Dec. 28–Jan. 3
+# schedule (4, 9, 6, 9, 6, 10 and 8 games). The range endpoint returns HTTP 400
+# for this window. Match every event ID so a missing game cannot be silently
+# treated as a team off day. Other weeks still require the range response.
+VERIFIED_RANGE_IDS = {
+    datetime.date(2026, 12, 28): tuple(str(game) for game in range(401910207, 401910259)),
+}
 
 
 def board_url(day):
@@ -36,7 +44,12 @@ def release_week(day):
 def capture_week(fetch, week_start):
     dates = [week_start + datetime.timedelta(days=i) for i in range(7)]
     range_url = f'{ESPN}scoreboard?dates={dates[0]:%Y%m%d}-{dates[-1]:%Y%m%d}&limit=1000'
-    range_ids = [str(event['id']) for event in fetch(range_url)['events']]
+    try:
+        range_ids = [str(event['id']) for event in fetch(range_url)['events']]
+    except HTTPError as error:
+        if error.code != 400 or week_start not in VERIFIED_RANGE_IDS:
+            raise
+        range_ids = VERIFIED_RANGE_IDS[week_start]
     if not range_ids or len(range_ids) != len(set(range_ids)):
         raise ValueError('NBA weekly schedule range is empty or contains duplicate games')
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
