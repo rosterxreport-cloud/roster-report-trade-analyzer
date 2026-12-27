@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26T19:10:40.723524+00:00",
+  "as_of": "2026-12-27T17:14:48.451213+00:00",
   "forecast_week": 16,
   "input_weeks": [
     1,
@@ -10,9 +10,9 @@
     15
   ],
   "counts": {
-    "WR": 141,
+    "WR": 139,
     "RB": 86,
-    "TE": 77,
+    "TE": 75,
     "QB": 32
   },
   "model_base": "Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.",
@@ -36,10 +36,8 @@
     "player_stats.parquet": "0ed58837230bad0fa7b692f7c037c1e8d2d556d1aec66d50b10c815c82e2080b",
     "games.csv": "0c3e0cea45c987f9213564f86680a7c51c11c9f55bbe232e12600c06f6996efc"
   },
-  "conditional_starters": {
-    "NE": "Tommy DeVito"
-  },
-  "update_note": "Saturday injury refresh. Updated for confirmed outs, Trevor Lawrence clearing concussion protocol, and Jeremiyah Love’s activation. Games already started retain their pregame forecasts. Questionable players remain subject to inactives.",
+  "conditional_starters": {},
+  "update_note": "Sunday morning refresh with official early-game inactives and the latest late-game and Monday injury designations. Games already underway retain their pregame forecasts. Check game-day inactives for the late windows.",
   "baseline_as_of": "2026-12-22T15:34:19.770157+00:00",
   "matchup_rushing_adjustment": {
     "offense": "LA",
@@ -58,7 +56,7 @@
     "stats_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
     "stats_sha256": "74bed36e0600318e48b2f6a4216e6deb900fd6ca4d403c73ae9454792c87e246"
   },
-  "injury_refresh_previous_as_of": "2026-12-24T02:53:07.107243+00:00",
+  "injury_refresh_previous_as_of": "2026-12-26T19:10:40.723524+00:00",
   "confirmed_starters": {
     "PHI": "Tanner McKee",
     "PIT": "Will Howard",
@@ -130,12 +128,16 @@
   "locked_teams": [
     "BUF",
     "CHI",
+    "CIN",
     "DEN",
     "GB",
     "HOU",
+    "IND",
     "LA",
+    "MIN",
     "PHI",
-    "SEA"
+    "SEA",
+    "WAS"
   ],
   "late_week_refresh": {
     "official_report": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
@@ -267,5 +269,338 @@
       "player_stats.parquet": "645de803d1833e0687bc27e9235a065645635be8453dd7cff2720e2d35c4b21f",
       "games.csv": "63f97f1e929abc3683438cb9e7c9a5faf9393bdc68fb85f5b7a721d0c226ac0e"
     }
+  },
+  "sunday_refresh": {
+    "recomputed_teams": [
+      "ATL",
+      "NYG",
+      "NYJ",
+      "PIT"
+    ],
+    "source_stats_through_week": 15,
+    "official_early_inactives": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
+    "official_injury_report": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+    "confirmed_inactive": [
+      [
+        "ARI",
+        "Evan Hull"
+      ],
+      [
+        "ARI",
+        "Joey Agiuilar"
+      ],
+      [
+        "ARI",
+        "Kedon Slovis"
+      ],
+      [
+        "ARI",
+        "Lake McRee"
+      ],
+      [
+        "ATL",
+        "Austin Hooper"
+      ],
+      [
+        "ATL",
+        "Bijan Robinson"
+      ],
+      [
+        "ATL",
+        "Drake London"
+      ],
+      [
+        "ATL",
+        "Jack Strand"
+      ],
+      [
+        "BAL",
+        "Adam Randall"
+      ],
+      [
+        "CAR",
+        "Darren Waller"
+      ],
+      [
+        "CAR",
+        "Haynes King"
+      ],
+      [
+        "CLE",
+        "Isaiah Bond"
+      ],
+      [
+        "CLE",
+        "Taylen Green"
+      ],
+      [
+        "LAC",
+        "Gregory Desrosiers"
+      ],
+      [
+        "LAC",
+        "Jake Browning"
+      ],
+      [
+        "LAC",
+        "Tre’ Harris"
+      ],
+      [
+        "MIA",
+        "Brady Cook"
+      ],
+      [
+        "MIA",
+        "Carlos Washington Jr."
+      ],
+      [
+        "MIA",
+        "Jalen Reagor"
+      ],
+      [
+        "NE",
+        "Drake Maye"
+      ],
+      [
+        "NO",
+        "Barion Brown"
+      ],
+      [
+        "NO",
+        "Bryce Lance"
+      ],
+      [
+        "NO",
+        "Tyler Shough"
+      ],
+      [
+        "NYJ",
+        "Jelani Woods"
+      ],
+      [
+        "NYJ",
+        "Tim Patrick"
+      ],
+      [
+        "PIT",
+        "Cooper Rush"
+      ],
+      [
+        "PIT",
+        "Eli Heidenreich"
+      ],
+      [
+        "PIT",
+        "Kaden Wetjen"
+      ],
+      [
+        "PIT",
+        "Mason Rudolph"
+      ],
+      [
+        "PIT",
+        "Pat Freiermuth"
+      ],
+      [
+        "TB",
+        "Bucky Irving"
+      ],
+      [
+        "TB",
+        "Easton Stick"
+      ]
+    ],
+    "ruled_out_or_doubtful": [
+      [
+        "ARI",
+        "Evan Hull"
+      ],
+      [
+        "ARI",
+        "Joey Agiuilar"
+      ],
+      [
+        "ARI",
+        "Kedon Slovis"
+      ],
+      [
+        "ARI",
+        "Lake McRee"
+      ],
+      [
+        "ATL",
+        "Austin Hooper"
+      ],
+      [
+        "ATL",
+        "Bijan Robinson"
+      ],
+      [
+        "ATL",
+        "Drake London"
+      ],
+      [
+        "ATL",
+        "Jack Strand"
+      ],
+      [
+        "BAL",
+        "Adam Randall"
+      ],
+      [
+        "CAR",
+        "Darren Waller"
+      ],
+      [
+        "CAR",
+        "Haynes King"
+      ],
+      [
+        "CLE",
+        "Isaiah Bond"
+      ],
+      [
+        "CLE",
+        "Taylen Green"
+      ],
+      [
+        "DAL",
+        "Camden Brown"
+      ],
+      [
+        "DAL",
+        "Jake Ferguson"
+      ],
+      [
+        "JAX",
+        "LeQuint Allen"
+      ],
+      [
+        "JAX",
+        "LeQuint Allen Jr."
+      ],
+      [
+        "LAC",
+        "Gregory Desrosiers"
+      ],
+      [
+        "LAC",
+        "Jake Browning"
+      ],
+      [
+        "LAC",
+        "Tre Harris"
+      ],
+      [
+        "LAC",
+        "Tre’ Harris"
+      ],
+      [
+        "LV",
+        "Michael Mayer"
+      ],
+      [
+        "MIA",
+        "Brady Cook"
+      ],
+      [
+        "MIA",
+        "Carlos Washington Jr."
+      ],
+      [
+        "MIA",
+        "Jalen Reagor"
+      ],
+      [
+        "NE",
+        "Drake Maye"
+      ],
+      [
+        "NE",
+        "TreVeyon Henderson"
+      ],
+      [
+        "NO",
+        "Barion Brown"
+      ],
+      [
+        "NO",
+        "Bryce Lance"
+      ],
+      [
+        "NO",
+        "Tyler Shough"
+      ],
+      [
+        "NYG",
+        "Darnell Mooney"
+      ],
+      [
+        "NYJ",
+        "Jelani Woods"
+      ],
+      [
+        "NYJ",
+        "Tim Patrick"
+      ],
+      [
+        "PIT",
+        "Cooper Rush"
+      ],
+      [
+        "PIT",
+        "Eli Heidenreich"
+      ],
+      [
+        "PIT",
+        "Kaden Wetjen"
+      ],
+      [
+        "PIT",
+        "Mason Rudolph"
+      ],
+      [
+        "PIT",
+        "Pat Freiermuth"
+      ],
+      [
+        "SF",
+        "Deebo Samuel"
+      ],
+      [
+        "SF",
+        "Deebo Samuel Sr."
+      ],
+      [
+        "SF",
+        "Isaac Guerendo"
+      ],
+      [
+        "SF",
+        "Mike Evans"
+      ],
+      [
+        "TB",
+        "Bucky Irving"
+      ],
+      [
+        "TB",
+        "Easton Stick"
+      ],
+      [
+        "TEN",
+        "Carnell Tate"
+      ]
+    ],
+    "input_sha256": {
+      "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "gameday_availability.json": "ffda6743f89dfd3f65c2102e1a8f0432f024be44b22c73658e94a33c51011c72",
+      "injuries.parquet": "d31b6219429ed2f3ddb8210ff11f3ef6ac6f9791deb396d522c069f8b6dd3951",
+      "roster.parquet": "f2f6b1d83a643fb300311e5632ca20cb86f5ae7c8192f7d658f2d3f20ecfb31c",
+      "snaps.parquet": "2d777787cd9a9cb59015e3d20cceed03947a6f7cffff2aaa99f5f0af055b102e",
+      "player_stats.parquet": "7b6e1f9166cae8e78f55513520cb5b3279975ed61cf2f6911f9bca6225a0e485",
+      "games.csv": "beaef69f89b2f325000570285c952434884412596d24ea7b54f90c536e0632af"
+    },
+    "model_sha256": "089b3e7bb678ecdb572a17a3d74e08e9040c9a060ef47e05daf0ca7f02c007c4"
   }
 }
