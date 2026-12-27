@@ -8,10 +8,6 @@ import subprocess
 
 from nba_release import authorize
 
-WEEK_START = datetime.date(2026, 12, 7)
-# Full schedule counts, including the two Cup semifinals and the championship.
-# A game with placeholder teams never satisfies fixture validation.
-GAME_COUNTS = (4, 2, 0, 11, 1, 8, 6)
 TEAMS = dict(enumerate('ATL BOS NOP CHI CLE DAL DEN DET GSW HOU IND LAC LAL MIA MIL MIN BKN NYK ORL PHI PHX POR SAC SAS OKC UTA WAS TOR MEM CHA'.split(), 1))
 ESPN = 'https://site.api.espn.com/apis/site/v2/sports/basketball/nba/'
 WEEKLY_PATH = 'nba/roster-weekly.json'
@@ -29,12 +25,24 @@ def fingerprint(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
 
 
-def capture_week(fetch):
-    dates = [WEEK_START + datetime.timedelta(days=i) for i in range(7)]
+def release_week(day):
+    if day.weekday() == 0:
+        return day
+    if day.weekday() >= 5:
+        return day + datetime.timedelta(days=7 - day.weekday())
+    return None
+
+
+def capture_week(fetch, week_start):
+    dates = [week_start + datetime.timedelta(days=i) for i in range(7)]
+    range_url = f'{ESPN}scoreboard?dates={dates[0]:%Y%m%d}-{dates[-1]:%Y%m%d}&limit=1000'
+    range_ids = [str(event['id']) for event in fetch(range_url)['events']]
+    if not range_ids or len(range_ids) != len(set(range_ids)):
+        raise ValueError('NBA weekly schedule range is empty or contains duplicate games')
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         boards = dict(zip((board_url(day) for day in dates), pool.map(fetch, (board_url(day) for day in dates))))
         games, schedule_days, team_ids = [], [], set()
-        for day, count in zip(dates, GAME_COUNTS):
+        for day in dates:
             board = boards[board_url(day)]
             day_games = []
             for event in board['events']:
@@ -47,10 +55,10 @@ def capture_week(fetch):
                     raise ValueError(f'Unverified NBA matchup on {day}')
                 team_ids.update(team.values())
                 day_games.append(dict(id=str(event['id']), startsAt=event['date'], home=TEAMS[team['home']], away=TEAMS[team['away']]))
-            if len(day_games) != count:
-                raise ValueError(f'Updated NBA schedule does not match the verified slate on {day}')
             games.extend(day_games)
             schedule_days.append(dict(day=day.isoformat(), gameIds=[g['id'] for g in day_games], sourceHash=fingerprint(board)))
+        if sorted(game['id'] for game in games) != sorted(range_ids):
+            raise ValueError('NBA daily schedules do not match the full-week schedule')
         urls = [roster_url(team) for team in sorted(team_ids)]
         rosters = dict(zip(urls, pool.map(fetch, urls)))
     identities = []
@@ -59,11 +67,11 @@ def capture_week(fetch):
         if not roster:
             raise ValueError(f'Team roster is empty: {TEAMS[team]}')
         identities.extend(dict(id=str(athlete['id']), team=TEAMS[team]) for athlete in roster)
-    return [day for day, count in zip(dates, GAME_COUNTS) if count], {**boards, **rosters}, dict(weekStart=WEEK_START.isoformat(), games=games, scheduleDays=schedule_days, roster=identities)
+    return [day for day, receipt in zip(dates, schedule_days) if receipt['gameIds']], {**boards, **rosters}, dict(weekStart=week_start.isoformat(), games=games, scheduleDays=schedule_days, roster=identities)
 
 
-def build_release(producer, data, frozen_manifest, repo, work):
-    dates, captures, manifest = capture_week(producer.fetch)
+def build_release(producer, data, frozen_manifest, repo, work, week_start):
+    dates, captures, manifest = capture_week(producer.fetch, week_start)
     with concurrent.futures.ThreadPoolExecutor(max_workers=7) as pool:
         list(pool.map(producer.injury, (day.isoformat() for day in dates)))
     original_fetch = producer.fetch

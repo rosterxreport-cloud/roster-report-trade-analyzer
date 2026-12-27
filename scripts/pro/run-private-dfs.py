@@ -109,17 +109,18 @@ def execute():
   except Exception as error:report['slates']['NFL']={'state':'blocked','reason':'Matching established weekly NFL source is unavailable','errorType':type(error).__name__}
   if nba_ready:
    weekly=importlib.import_module('run-weekly-nba')
-   if weekly.WEEK_START-datetime.timedelta(days=2)<=today<=weekly.WEEK_START:
+   week_start=weekly.release_week(today)
+   if week_start is not None:
     try:
      try:
       stored=publish(weekly.WEEKLY_PATH,inspect=True)
      except urllib.error.HTTPError as error:
       if error.code!=404:raise
       stored=None
-     if stored and stored.get('weekStart')==weekly.WEEK_START.isoformat():
+     if stored and stored.get('weekStart')==week_start.isoformat():
       report['weeklyNBA']={'state':'already-published','receipt':stored}
      else:
-      release=weekly.build_release(run_forward,data,manifest,REPO,work)
+      release=weekly.build_release(run_forward,data,manifest,REPO,work,week_start)
       published=publish(weekly.WEEKLY_PATH,release)
       stored=publish(weekly.WEEKLY_PATH,inspect=True)
       if published['sha256']!=stored['sha256']:raise ValueError('Stored weekly NBA release checksum differs')
