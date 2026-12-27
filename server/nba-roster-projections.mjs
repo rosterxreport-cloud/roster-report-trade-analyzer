@@ -1,4 +1,4 @@
-import {fail} from './domain.mjs';
+import {fail, validateArtifact} from './domain.mjs';
 
 export function rosterProjectionRelease(artifact, {historical = false, now = Date.now()} = {}) {
   const fields = ['MIN','PTS','FG3M','REB','AST','STL','BLK','TOV','FGM','FGA','FTM','FTA'];
@@ -53,4 +53,25 @@ export function weeklyRosterRelease(artifact, now = Date.now()) {
   }
   if (!Object.keys(coverage).length) fail(503, 'No players have all seven days verified.');
   return {...forecasts, days, coverage, validUntil: new Date(Math.min(firstGame, Date.parse(artifact.validUntil))).toISOString()};
+}
+
+// The roster comparison may review the original pregame forecast throughout its
+// week. Publication and the daily projections keep their existing tipoff cutoff.
+export function weeklyRosterComparison(artifact, now = Date.now()) {
+  validateArtifact(artifact, {kind: 'weekly-roster-projections', sport: 'NBA', current: false});
+  const captured = Date.parse(artifact.capturedAt);
+  const monday = Date.parse(artifact.weekStart + 'T00:00:00Z');
+  const nextMonday = new Date(monday + 7 * 86400000);
+  if (!Number.isFinite(monday) || captured > now || captured < monday - 3 * 86400000 ||
+      !(Date.parse(artifact.validUntil) > captured)) {
+    fail(503, 'A verified pregame weekly forecast is unavailable.');
+  }
+  const offset = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Los_Angeles', timeZoneName: 'longOffset',
+  }).formatToParts(nextMonday.getTime() + 12 * 3600000)
+    .find(part => part.type === 'timeZoneName').value.slice(3);
+  const end = Date.parse(nextMonday.toISOString().slice(0, 10) + 'T00:00:00' + offset);
+  if (now >= end) fail(503, 'The NBA weekly forecast has expired.');
+  const release = weeklyRosterRelease(artifact, captured);
+  return {...release, pregameSnapshot: true, validUntil: new Date(end).toISOString()};
 }

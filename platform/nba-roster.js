@@ -35,7 +35,8 @@ async function loadModel(weekly) {
       ...days.map(day => new Option((weekly ? model.days[0] + ' through ' + model.days[6] : day) + (model.historical ? ' · historical preview' : ''), day)));
     field('modelDay').value = days[0];
     document.querySelector('#nba-model-date').hidden = false;
-    modelStatus.textContent = (model.historical ? 'Historical model snapshot' : 'Release-approved model forecast') +
+    modelStatus.textContent = (model.pregameSnapshot ? 'Pregame weekly snapshot' :
+      model.historical ? 'Historical model snapshot' : 'Release-approved model forecast') +
       ' · captured ' + new Date(model.capturedAt).toLocaleDateString('en-US', {timeZone: 'America/Los_Angeles'}) +
       '. Select Analyze roster to compare.';
   } catch (error) {
@@ -103,7 +104,7 @@ function showWeekly(roster, afterRoster, slots, mode, metrics) {
   const missing = [...new Set([...before.missing, ...(after?.missing || [])])];
   note.textContent = model.days[0] + ' through ' + model.days[6] + ' Pacific. Daily lineups are selected by ' +
     (mode === 'points' ? 'projected Yahoo points' : 'the observed 9-cat ranks for your selected stats period') +
-    '. Weekly totals combine all covered starts and weight shooting by attempts. ' +
+    '. Totals use the original pregame projections for the full week and weight shooting by attempts. ' +
     (missing.length ? 'Incomplete roster coverage for ' + missing.join(', ') + '. Trade differences are withheld.' : '');
   results.append(table('Projected weekly starter production', ['Stat', 'Current', ...(after ? ['After trade', 'Change'] : [])],
     metrics.map(([key, label]) => {
