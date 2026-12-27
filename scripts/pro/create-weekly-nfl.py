@@ -6,12 +6,12 @@ ROOT=pathlib.Path(__file__).resolve().parents[2]
 TEMPLATE_HASH='c95ac28e53c2c9550827391269dcaff95127ee8397730b33072bc81d00441d6d'
 BASE='https://github.com/nflverse/nflverse-data/releases/download/'
 def publication_allowed(event,now=None,recovery=False):
- # Hosted schedules can arrive hours late. Keep Tuesday intent, not a narrow deadline.
+ # Allow Tuesday jobs queued into Wednesday. The generator also checks kickoff.
  now=(now or datetime.datetime.now(datetime.timezone.utc)).astimezone(ZoneInfo('America/Los_Angeles'))
  if event=='workflow_dispatch' or (event=='push' and recovery):return True
  if event!='schedule':return False
- if now.weekday()!=1:raise ValueError('Scheduled NFL publication missed Tuesday; use an explicit recovery run')
- return now.hour>=8
+ if now.weekday() not in (1,2):raise ValueError('Scheduled NFL publication missed the Tuesday–Wednesday window; use an explicit recovery run')
+ return now.weekday()==2 or now.hour>=8
 def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def bind_calendar(source,season,week,games):
  if hashlib.sha256(source.encode()).hexdigest()!=TEMPLATE_HASH:raise ValueError('Established model template changed; review required')
@@ -36,6 +36,21 @@ def bind_calendar(source,season,week,games):
  'profile["input_season"]==2026':f'profile["input_season"]=={season}',
  }
  for old,new in replacements.items():source=source.replace(old,new)
+ if week!=10:
+  # Choose the latest observed starter among QBs still eligible on that team.
+  # Explicit game-day starter overrides still take precedence in the template.
+  source=source.replace(
+   'starters=qhist.drop_duplicates("recent_team")',
+   'eligible_qbs=last.loc[last.position.eq("QB"),["recent_team","player_id"]]\n'
+   'qhist=qhist.merge(eligible_qbs,on=["recent_team","player_id"],how="inner",validate="many_to_one",sort=False)\n'
+   'starters=qhist.drop_duplicates("recent_team")')
+  source=source.replace('"Missing starting QB"',
+   '("Missing starting QB", sorted(set(opponents)-set(full.loc[full.Position.eq("QB"),"Team"])))')
+  # Validate the same player IDs used by the availability filter. Different
+  # players can share a display name, even across active and reserve rosters.
+  source=source.replace('assert not full.Player.isin(inactive_players).any()',
+   'assert not last.player_id.isin(excluded_ids).any()')
+
  return source
 def download(url,path):
  with urllib.request.urlopen(url,timeout=90) as r:raw=r.read()
@@ -118,7 +133,7 @@ def create(output,season=None,week=None,now=None,*,remaining_games_evidence=None
   result=subprocess.run([sys.executable,str(runner)],cwd=work,capture_output=True,text=True,timeout=300)
   if result.returncode:
    (output/'failed-model-run.log').write_text(result.stdout+result.stderr)
-   raise RuntimeError('Established weekly model failed; no release written')
+   raise RuntimeError('Established weekly model failed; no release written\n' + (result.stdout+result.stderr)[-5000:])
   master=work/f'data/projections/{season}_week{week}_league_v4_full.csv'
   rows=pd.read_csv(master)
   if set(rows.Team)!=set(teams) or rows.Player.duplicated().any():raise ValueError('Incomplete or ambiguous forecast pool')
@@ -126,7 +141,7 @@ def create(output,season=None,week=None,now=None,*,remaining_games_evidence=None
    qb=group[group.Position.eq('QB')];receivers=group[~group.Position.eq('QB')]
    if len(qb)!=1 or receivers.Targets.sum()>qb.Pass_Att.iloc[0]+.2 or abs(receivers.Rec_Yds.sum()-qb.Pass_Yds.iloc[0])>.2:raise ValueError('Team-volume validation failed')
   if remaining_games_evidence and len(upcoming_games(selected,datetime.datetime.now(datetime.timezone.utc)))!=len(selected):raise ValueError('A recovered game kicked off during execution')
-  manifest={'as_of':now.isoformat(),'forecast_week':week,'input_weeks':[1,week-1],'snap_weeks':[max(1,week-3),week-1],'counts':{k:int(v) for k,v in rows.Position.value_counts().items()},'model_base':'Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.','model_sha256':digest(pathlib.Path(__file__)),'generator_path':'scripts/pro/create-weekly-nfl.py','template_sha256':TEMPLATE_HASH,'bound_script_sha256':digest(runner),'sources':sources,'sha256':{p.name:digest(p) for p in inputs.iterdir()},'conditional_starters':{},'update_note':'Tuesday preliminary forecast using completed prior-week stats and current roster/injury data. No previous-week game-day overrides inherited; final availability remains subject to updates.'}
+  manifest={'as_of':now.isoformat(),'forecast_week':week,'input_weeks':[1,week-1],'snap_weeks':[max(1,week-3),week-1],'counts':{k:int(v) for k,v in rows.Position.value_counts().items()},'model_base':'Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.','model_sha256':digest(pathlib.Path(__file__)),'generator_path':'scripts/pro/create-weekly-nfl.py','template_sha256':TEMPLATE_HASH,'bound_script_sha256':digest(runner),'sources':sources,'sha256':{p.name:digest(p) for p in inputs.iterdir()},'conditional_starters':{},'update_note':'Preliminary weekly forecast using completed prior-week stats and current roster/injury data. No previous-week game-day overrides inherited; final availability remains subject to updates.'}
   if evidence:
    manifest.update(
     scope='remaining-unplayed-games',

@@ -1,0 +1,271 @@
+{
+  "as_of": "2026-12-26T19:10:40.723524+00:00",
+  "forecast_week": 16,
+  "input_weeks": [
+    1,
+    15
+  ],
+  "snap_weeks": [
+    13,
+    15
+  ],
+  "counts": {
+    "WR": 141,
+    "RB": 86,
+    "TE": 77,
+    "QB": 32
+  },
+  "model_base": "Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.",
+  "model_sha256": "a96a75abb9acb9f190453b455a09db608f86a94473123bea7b26974694b04a63",
+  "generator_path": "scripts/pro/create-weekly-nfl.py",
+  "template_sha256": "c95ac28e53c2c9550827391269dcaff95127ee8397730b33072bc81d00441d6d",
+  "bound_script_sha256": "ffdd70c1b1956d51684a72402168aa9aa5e85788973e8a99e9cce05666a9c12f",
+  "sources": {
+    "games.csv": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+    "player_stats.parquet": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
+    "snaps.parquet": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.parquet",
+    "roster.parquet": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.parquet",
+    "injuries.parquet": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
+  },
+  "sha256": {
+    "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "gameday_availability.json": "ed4dbfd6d96b2d167df18aa7a42d2337f9ab5f8f5aec011c9d2ae75f3a365ff8",
+    "injuries.parquet": "0bd033933ffd4edf2127c8d65cd1c81a0a039b9e83e7588ef114b5133965c8cd",
+    "roster.parquet": "5e028af91ca563823b89c1444e3fcec62e5205f5790ae4e1d2b8f2456ca59ea9",
+    "snaps.parquet": "5f8ae7e45f107184b0da2b4f44e5d563ce18952c92f19f3286bbc7fce6c0daff",
+    "player_stats.parquet": "0ed58837230bad0fa7b692f7c037c1e8d2d556d1aec66d50b10c815c82e2080b",
+    "games.csv": "0c3e0cea45c987f9213564f86680a7c51c11c9f55bbe232e12600c06f6996efc"
+  },
+  "conditional_starters": {
+    "NE": "Tommy DeVito"
+  },
+  "update_note": "Saturday injury refresh. Updated for confirmed outs, Trevor Lawrence clearing concussion protocol, and Jeremiyah Love’s activation. Games already started retain their pregame forecasts. Questionable players remain subject to inactives.",
+  "baseline_as_of": "2026-12-22T15:34:19.770157+00:00",
+  "matchup_rushing_adjustment": {
+    "offense": "LA",
+    "defense": "SEA",
+    "position": "RB",
+    "through_week": 15,
+    "opposing_rb_games": 14,
+    "opposing_rb_carries": 290,
+    "opposing_rb_rushing_yards": 915,
+    "opposing_rb_max_individual_rushing_yards": 69,
+    "blend_weights": {
+      "established_model": 0.5,
+      "defense_allowed": 0.5
+    },
+    "method": "Blend team RB carries with opposing RB carries allowed per game; preserve the individual carry split. Blend each RB’s model yards per carry with yards per carry allowed to RBs. Scale rushing touchdown expectations with carries.",
+    "stats_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+    "stats_sha256": "74bed36e0600318e48b2f6a4216e6deb900fd6ca4d403c73ae9454792c87e246"
+  },
+  "injury_refresh_previous_as_of": "2026-12-24T02:53:07.107243+00:00",
+  "confirmed_starters": {
+    "PHI": "Tanner McKee",
+    "PIT": "Will Howard",
+    "ATL": "Daniel Jones",
+    "ARI": "Carson Beck",
+    "JAX": "Trevor Lawrence"
+  },
+  "confirmed_out": {
+    "PHI": [
+      "Saquon Barkley",
+      "Joe Milton III",
+      "Will Shipley",
+      "Darius Cooper"
+    ],
+    "HOU": [
+      "Marlin Klein",
+      "David Montgomery"
+    ],
+    "PIT": [
+      "Mason Rudolph"
+    ],
+    "DAL": [
+      "Jake Ferguson"
+    ],
+    "LA": [
+      "Davante Adams"
+    ],
+    "NO": [
+      "Tyler Shough"
+    ],
+    "NE": [
+      "Drake Maye"
+    ]
+  },
+  "injury_refresh": {
+    "teams_recomputed": [
+      "ATL",
+      "DAL",
+      "HOU",
+      "PHI",
+      "PIT"
+    ],
+    "model_sha256": "6a940c5b9180c792dbf101704dd6e91df5ae91ea39b1d38d2a4440677d207ca0",
+    "source_sha256": {
+      "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "gameday_availability.json": "764e789fec1bf77a237685805bbb3e8831e83251b9d314efd19ebfd112f6e962",
+      "injuries.parquet": "0efbf2e2f770f0e70dfcd1a48c84a3a1a779fcc102bb28b1fd2d4f805d00d0d5",
+      "roster.parquet": "bb000903f4a8133e029829299fcba5c4c39be71db5aa847383638a9151bbacc6",
+      "snaps.parquet": "5f8ae7e45f107184b0da2b4f44e5d563ce18952c92f19f3286bbc7fce6c0daff",
+      "player_stats.parquet": "a92da4152446ed97ad1c1348d14900401137cbbaa3523b284df41a43e0480bce",
+      "games.csv": "c76a132ed956b003d31e8bcd188dda9b1d8c1583cecc145415f0f4ded72ef0dc"
+    },
+    "philadelphia_backfield": {
+      "projected_team_rb_carries": 18.419999999999998,
+      "Tank Bigsby": 0.8,
+      "AJ Dillon": 0.2
+    },
+    "sources": [
+      "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+      "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson",
+      "https://www.philadelphiaeagles.com/news/tanner-mckee-will-start-thursday-vs-texans-eagles-qb-jalen-hurts-joe-milton-cole-payton",
+      "https://www.steelers.com/news/steelers-to-start-will-howard-at-qb-vs-carolina",
+      "https://www.atlantafalcons.com/news/atlanta-falcons-name-daniel-jones-the-starting-quarterback-for-week-16",
+      "https://www.dallascowboys.com/news/jake-ferguson-to-miss-remainder-of-2026-season-with-knee-injury",
+      "https://www.therams.com/news/rams-wide-receiver-davante-adams-ruled-out-against-the-seahawks-on-christmas-night",
+      "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    ]
+  },
+  "locked_teams": [
+    "BUF",
+    "CHI",
+    "DEN",
+    "GB",
+    "HOU",
+    "LA",
+    "PHI",
+    "SEA"
+  ],
+  "late_week_refresh": {
+    "official_report": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+    "official_report_sha256": "8fdd73716722326d1211aa8bdffbb2c6661823a0e4c794cecf77f76c6d2c344d",
+    "roster_cutoff_stats_through_week": 15,
+    "last_forecast_for_started_teams": "2026-12-24T02:53:07.107243+00:00",
+    "team_rb_carry_splits": {
+      "TB": {
+        "Sean Tucker": 0.8,
+        "Josh Williams": 0.2
+      },
+      "ATL": {
+        "Brian Robinson": 0.75,
+        "Khalil Herbert": 0.2,
+        "Jam Miller": 0.05
+      },
+      "ARI": {
+        "Tyler Allgeier": 0.63,
+        "Jeremiyah Love": 0.25,
+        "Bam Knight": 0.08,
+        "Jerome Ford": 0.04
+      }
+    },
+    "rerun_teams": [
+      "ARI",
+      "ATL",
+      "CAR",
+      "JAX",
+      "LAC",
+      "LV",
+      "SF",
+      "TB",
+      "TEN",
+      "WAS"
+    ],
+    "confirmed_out_or_doubtful": [
+      [
+        "ARI",
+        "Kedon Slovis"
+      ],
+      [
+        "ATL",
+        "Bijan Robinson"
+      ],
+      [
+        "ATL",
+        "Drake London"
+      ],
+      [
+        "CAR",
+        "Darren Waller"
+      ],
+      [
+        "DAL",
+        "Camden Brown"
+      ],
+      [
+        "DAL",
+        "Jake Ferguson"
+      ],
+      [
+        "JAX",
+        "LeQuint Allen Jr."
+      ],
+      [
+        "LAC",
+        "Tre Harris"
+      ],
+      [
+        "LV",
+        "Michael Mayer"
+      ],
+      [
+        "MIA",
+        "Jalen Reagor"
+      ],
+      [
+        "MIN",
+        "Josh Oliver"
+      ],
+      [
+        "NE",
+        "Drake Maye"
+      ],
+      [
+        "NE",
+        "TreVeyon Henderson"
+      ],
+      [
+        "NO",
+        "Barion Brown"
+      ],
+      [
+        "NO",
+        "Tyler Shough"
+      ],
+      [
+        "PIT",
+        "Mason Rudolph"
+      ],
+      [
+        "SF",
+        "Deebo Samuel Sr."
+      ],
+      [
+        "SF",
+        "Mike Evans"
+      ],
+      [
+        "TB",
+        "Bucky Irving"
+      ],
+      [
+        "TEN",
+        "Carnell Tate"
+      ],
+      [
+        "WAS",
+        "Treylon Burks"
+      ]
+    ],
+    "bound_model_sha256": "f821278fa6744175bdf56e041765cd31d50859c718267e0bc818caeb719824dd",
+    "input_sha256": {
+      "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "gameday_availability.json": "c4dae2dfb2278916c631902712b68225956f68864c869e7c08a210027f789470",
+      "injuries.parquet": "8b292fe9ca91d9ea0d1c7303d1ccb82d7c15a8900d63c3b6de102633dbc4a64a",
+      "roster.parquet": "3bab9b684c9f24e5f6f141b5399184e4f746b04bdca03f570aada4b0759af4a9",
+      "snaps.parquet": "0a03bf854d3011a808c01ef3bd2b6ffcea2dce19b3f731af76b13a9db998860d",
+      "player_stats.parquet": "645de803d1833e0687bc27e9235a065645635be8453dd7cff2720e2d35c4b21f",
+      "games.csv": "63f97f1e929abc3683438cb9e7c9a5faf9393bdc68fb85f5b7a721d0c226ac0e"
+    }
+  }
+}

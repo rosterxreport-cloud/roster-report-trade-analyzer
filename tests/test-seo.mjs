@@ -34,6 +34,18 @@ test('published rows exist without JavaScript and every projected player is disc
  assert.equal((read('index.html').match(/<th scope="row">/g)||[]).length,JSON.parse(fs.readFileSync(path.join(root,'players.json'))).half.length);
  assert.equal((read('projections/index.html').match(/<th scope="row">/g)||[]).length,30);
 });
+test('projection player names link to their published profiles',()=>{
+ const interactive=read('projections/index.html');
+ const slugs=JSON.parse(interactive.match(/id="playerProfileSlugs">(.*?)<\/script>/s)[1]);
+ const projections=JSON.parse(read('data/weekly-projections.json'));
+ for(const pos of ['QB','RB','WR','TE']){
+  const page=read(`projections/${pos.toLowerCase()}/index.html`);
+  const expected=projections.players.filter(p=>p.Position===pos&&Object.hasOwn(slugs,p.Player));
+  assert.ok(expected.length>0,pos);
+  for(const player of expected)assert.ok(page.includes(`href="/players/${slugs[player.Player]}/"`),player.Player);
+ }
+ assert.match(interactive,/<th scope="row"><a href="\/players\//);
+});
 test('build is deterministic and neither rewrites published inputs nor runs models',()=>{
  const before=new Map(walk(out).map(p=>[path.relative(out,p),fs.readFileSync(p)]));execFileSync(process.execPath,['scripts/build-seo.mjs'],{cwd:root});for(const [p,b]of before)assert.deepEqual(fs.readFileSync(path.join(out,p)),b,p);
 });
