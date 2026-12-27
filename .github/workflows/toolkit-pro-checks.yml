@@ -14,6 +14,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
+      - run: python3 -m pip install -r scripts/pro/requirements-validation.txt
       - run: python3 scripts/pro/test-audit-shooting.py
       - run: python3 scripts/pro/test-nba-release.py
       - run: python3 scripts/pro/test-nba-availability.py
