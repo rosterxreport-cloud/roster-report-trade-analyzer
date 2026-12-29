@@ -1,44 +1,44 @@
 {
   "overall": {
-    "players": 277,
-    "mae": 4.5802,
-    "bias": 0.0896,
-    "within_1": 16.25,
-    "within_3": 47.65,
-    "within_5": 65.7
+    "players": 293,
+    "mae": 4.5065,
+    "bias": 0.0708,
+    "within_1": 17.06,
+    "within_3": 48.81,
+    "within_5": 66.21
   },
   "by_position": {
     "QB": {
-      "players": 26,
-      "mae": 5.9388,
-      "bias": 4.1588,
-      "within_1": 23.08,
-      "within_3": 46.15,
-      "within_5": 46.15
+      "players": 28,
+      "mae": 5.5632,
+      "bias": 3.8861,
+      "within_1": 25.0,
+      "within_3": 50.0,
+      "within_5": 50.0
     },
     "RB": {
-      "players": 64,
-      "mae": 4.9172,
-      "bias": -0.6675,
-      "within_1": 23.44,
-      "within_3": 45.31,
-      "within_5": 64.06
+      "players": 69,
+      "mae": 4.7891,
+      "bias": -0.5859,
+      "within_1": 24.64,
+      "within_3": 46.38,
+      "within_5": 65.22
     },
     "WR": {
-      "players": 119,
-      "mae": 4.6162,
-      "bias": -0.3974,
-      "within_1": 11.76,
-      "within_3": 45.38,
-      "within_5": 66.39
+      "players": 123,
+      "mae": 4.592,
+      "bias": -0.3613,
+      "within_1": 11.38,
+      "within_3": 45.53,
+      "within_5": 65.85
     },
     "TE": {
-      "players": 68,
-      "mae": 3.6806,
-      "bias": 0.0985,
-      "within_1": 14.71,
-      "within_3": 54.41,
-      "within_5": 73.53
+      "players": 73,
+      "mae": 3.69,
+      "bias": -0.044,
+      "within_1": 16.44,
+      "within_3": 56.16,
+      "within_5": 73.97
     }
   },
   "matched": [
@@ -149,6 +149,15 @@
       "actual": 21.3,
       "absolute_error": 14.3,
       "signed_error": -14.3
+    },
+    {
+      "player": "Isaiah Likely",
+      "team": "NYG",
+      "position": "TE",
+      "projected": 8.48,
+      "actual": 22.6,
+      "absolute_error": 14.12,
+      "signed_error": -14.12
     },
     {
       "player": "Emeka Egbuka",
@@ -547,6 +556,15 @@
       "signed_error": 7.14
     },
     {
+      "player": "Malik Nabers",
+      "team": "NYG",
+      "position": "WR",
+      "projected": 13.7,
+      "actual": 6.6,
+      "absolute_error": 7.1,
+      "signed_error": 7.1
+    },
+    {
       "player": "Jack Bech",
       "team": "LV",
       "position": "WR",
@@ -653,6 +671,15 @@
       "actual": 8.5,
       "absolute_error": 6.38,
       "signed_error": -6.38
+    },
+    {
+      "player": "Cam Skattebo",
+      "team": "NYG",
+      "position": "RB",
+      "projected": 10.67,
+      "actual": 4.3,
+      "absolute_error": 6.37,
+      "signed_error": 6.37
     },
     {
       "player": "Javonte Williams",
@@ -880,6 +907,15 @@
       "signed_error": -5.09
     },
     {
+      "player": "Jameson Williams",
+      "team": "DET",
+      "position": "WR",
+      "projected": 10.93,
+      "actual": 16.0,
+      "absolute_error": 5.07,
+      "signed_error": -5.07
+    },
+    {
       "player": "Evan Engram",
       "team": "DEN",
       "position": "TE",
@@ -896,6 +932,15 @@
       "actual": 2.5,
       "absolute_error": 5.02,
       "signed_error": 5.02
+    },
+    {
+      "player": "Jahmyr Gibbs",
+      "team": "DET",
+      "position": "RB",
+      "projected": 19.43,
+      "actual": 24.4,
+      "absolute_error": 4.97,
+      "signed_error": -4.97
     },
     {
       "player": "DeVonta Smith",
@@ -1501,6 +1546,15 @@
       "signed_error": -2.66
     },
     {
+      "player": "Devin Singletary",
+      "team": "NYG",
+      "position": "RB",
+      "projected": 3.65,
+      "actual": 1.0,
+      "absolute_error": 2.65,
+      "signed_error": 2.65
+    },
+    {
       "player": "Mike Washington Jr.",
       "team": "LV",
       "position": "RB",
@@ -1609,6 +1663,15 @@
       "signed_error": -2.18
     },
     {
+      "player": "Theo Johnson",
+      "team": "NYG",
+      "position": "TE",
+      "projected": 2.14,
+      "actual": 0.0,
+      "absolute_error": 2.14,
+      "signed_error": 2.14
+    },
+    {
       "player": "Drew Sample",
       "team": "CIN",
       "position": "TE",
@@ -1616,6 +1679,15 @@
       "actual": 4.0,
       "absolute_error": 2.14,
       "signed_error": -2.14
+    },
+    {
+      "player": "Malachi Fields",
+      "team": "NYG",
+      "position": "WR",
+      "projected": 3.97,
+      "actual": 1.9,
+      "absolute_error": 2.07,
+      "signed_error": 2.07
     },
     {
       "player": "Tyrell Shavers",
@@ -1652,6 +1724,15 @@
       "actual": 0.0,
       "absolute_error": 2.02,
       "signed_error": 2.02
+    },
+    {
+      "player": "Tyler Conklin",
+      "team": "DET",
+      "position": "TE",
+      "projected": 1.98,
+      "actual": 0.0,
+      "absolute_error": 1.98,
+      "signed_error": 1.98
     },
     {
       "player": "Patrick Mahomes",
@@ -1978,6 +2059,15 @@
       "signed_error": 1.26
     },
     {
+      "player": "Amon-Ra St. Brown",
+      "team": "DET",
+      "position": "WR",
+      "projected": 14.15,
+      "actual": 15.4,
+      "absolute_error": 1.25,
+      "signed_error": -1.25
+    },
+    {
       "player": "Johnny Mundt",
       "team": "PHI",
       "position": "TE",
@@ -2104,6 +2194,15 @@
       "signed_error": 1.05
     },
     {
+      "player": "Jared Goff",
+      "team": "DET",
+      "position": "QB",
+      "projected": 14.02,
+      "actual": 13.0,
+      "absolute_error": 1.02,
+      "signed_error": 1.02
+    },
+    {
       "player": "Andrew Ogletree",
       "team": "IND",
       "position": "TE",
@@ -2136,6 +2235,15 @@
       "position": "RB",
       "projected": 9.8,
       "actual": 10.8,
+      "absolute_error": 1.0,
+      "signed_error": -1.0
+    },
+    {
+      "player": "Tyrone Tracy Jr.",
+      "team": "NYG",
+      "position": "RB",
+      "projected": 5.8,
+      "actual": 6.8,
       "absolute_error": 1.0,
       "signed_error": -1.0
     },
@@ -2237,6 +2345,15 @@
       "actual": 9.9,
       "absolute_error": 0.78,
       "signed_error": -0.78
+    },
+    {
+      "player": "Sione Vaki",
+      "team": "DET",
+      "position": "RB",
+      "projected": 4.94,
+      "actual": 5.7,
+      "absolute_error": 0.76,
+      "signed_error": -0.76
     },
     {
       "player": "Bo Nix",
@@ -2390,6 +2507,33 @@
       "actual": 0.0,
       "absolute_error": 0.5,
       "signed_error": 0.5
+    },
+    {
+      "player": "Brock Wright",
+      "team": "DET",
+      "position": "TE",
+      "projected": 1.77,
+      "actual": 1.3,
+      "absolute_error": 0.47,
+      "signed_error": 0.47
+    },
+    {
+      "player": "Sam LaPorta",
+      "team": "DET",
+      "position": "TE",
+      "projected": 5.12,
+      "actual": 5.5,
+      "absolute_error": 0.38,
+      "signed_error": -0.38
+    },
+    {
+      "player": "J.J. McCarthy",
+      "team": "NYG",
+      "position": "QB",
+      "projected": 11.44,
+      "actual": 11.78,
+      "absolute_error": 0.34,
+      "signed_error": -0.34
     },
     {
       "player": "Quinshon Judkins",
@@ -2608,6 +2752,13 @@
       "snap_count_rows": 0
     },
     {
+      "player": "Isiah Pacheco",
+      "team": "DET",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
       "player": "MarShawn Lloyd",
       "team": "GB",
       "position": "RB",
@@ -2645,6 +2796,13 @@
     {
       "player": "DJ Giddens",
       "team": "IND",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Phil Mafah",
+      "team": "NYG",
       "position": "RB",
       "reason": "No offensive stats; participation unverified",
       "snap_count_rows": 0
@@ -2741,6 +2899,13 @@
       "snap_count_rows": 1
     },
     {
+      "player": "Jackson Meeks",
+      "team": "DET",
+      "position": "TE",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
       "player": "Austin Hooper",
       "team": "ATL",
       "position": "TE",
@@ -2804,8 +2969,22 @@
       "snap_count_rows": 0
     },
     {
+      "player": "Darnell Mooney",
+      "team": "NYG",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
       "player": "Brandon Smith",
       "team": "PIT",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Isaac TeSlaa",
+      "team": "DET",
       "position": "WR",
       "reason": "No offensive stats; participation unverified",
       "snap_count_rows": 0
@@ -2972,6 +3151,16 @@
       "signed_error": 3.04
     },
     {
+      "player": "Theo Johnson",
+      "team": "NYG",
+      "position": "TE",
+      "offense_snaps": 11,
+      "projected": 2.14,
+      "actual": 0.0,
+      "absolute_error": 2.14,
+      "signed_error": 2.14
+    },
+    {
       "player": "Dawson Knox",
       "team": "BUF",
       "position": "TE",
@@ -2980,6 +3169,16 @@
       "actual": 0.0,
       "absolute_error": 2.02,
       "signed_error": 2.02
+    },
+    {
+      "player": "Tyler Conklin",
+      "team": "DET",
+      "position": "TE",
+      "offense_snaps": 17,
+      "projected": 1.98,
+      "actual": 0.0,
+      "absolute_error": 1.98,
+      "signed_error": 1.98
     },
     {
       "player": "Nate Adkins",
@@ -3153,6 +3352,7 @@
     "CLE",
     "DAL",
     "DEN",
+    "DET",
     "GB",
     "HOU",
     "IND",
@@ -3165,6 +3365,7 @@
     "MIN",
     "NE",
     "NO",
+    "NYG",
     "NYJ",
     "PHI",
     "PIT",
@@ -3178,14 +3379,11 @@
   "week": 16,
   "projection_source": "data/audits/snapshots/2026_week16.json",
   "actuals_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-  "source_rows": 1034,
-  "snap_rows": 1402,
-  "eligible_projections": 330,
-  "coverage_pct": 83.94,
-  "generated_at": "2026-12-28T23:27:42.833928+00:00",
-  "missing_team_results": [
-    "DET",
-    "NYG"
-  ],
-  "status": "partial"
+  "source_rows": 1102,
+  "snap_rows": 1496,
+  "eligible_projections": 351,
+  "coverage_pct": 83.48,
+  "generated_at": "2026-12-29T20:54:35.740886+00:00",
+  "missing_team_results": [],
+  "status": "all projected teams have game stats"
 }
