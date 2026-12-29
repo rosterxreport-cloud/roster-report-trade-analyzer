@@ -100,17 +100,20 @@ def execute():
    nba_ready=True
   except StopIteration:pass
   except Exception as error:report['nba']={'state':'failed','errorType':type(error).__name__,'reason':'Established NBA refresh did not pass; prior artifacts retained'}
+  nba_slate_stage='model'
   try:
    if not nba_ready:raise ValueError('NBA model stage is not ready')
    spec=importlib.util.spec_from_file_location('nba_availability',REPO/'scripts/pro/nba-availability.py');availability_module=importlib.util.module_from_spec(spec);spec.loader.exec_module(availability_module)
+   nba_slate_stage='salary-pool'
    pool_path=work/'nba/salary-pool.json'
    if not pool_path.exists():raise ValueError('Verified salary pool unavailable')
    pool=json.loads(pool_path.read_text())
    args=['node',str(REPO/'scripts/pro/assemble-nba-slate.mjs'),str(pool_path),str(work/'nba'/('nba-'+pool['draftGroupId']+'-csv.response')),str(output/'basic.json'),str(output/'joint.json'),str(work/'availability/availability.json'),str(output/'distributions.json')]
+   nba_slate_stage='slate-worker'
    result=subprocess.run(args,capture_output=True,text=True,timeout=100)
    lines=(result.stdout if result.returncode==0 else result.stderr).strip().splitlines()
    report['slates']['NBA']=json.loads(lines[-1]) if lines else {'state':'blocked','reason':'NBA slate assembly unavailable'}
-  except Exception as error:report['slates']['NBA']={'state':'blocked','reason':'Current NBA eligibility and source verification did not pass','errorType':type(error).__name__}
+  except Exception as error:report['slates']['NBA']={'state':'blocked','stage':nba_slate_stage,'reason':'Current NBA eligibility and source verification did not pass','errorType':type(error).__name__}
   try:
    pool_path=work/'nfl/salary-pool.json'
    if not pool_path.exists():raise ValueError('Verified NFL salary pool unavailable')

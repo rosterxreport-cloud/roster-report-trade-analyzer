@@ -50,12 +50,15 @@ export function assembleNBA({pool,salaryCsv,basic,joint,availability},now=Date.n
  return {sports:['NBA'],slates:[{salaryCsv,manifest,model,joint}],nba:{basic,distributions:null}};
 }
 if(process.argv[1]?.endsWith('/assemble-nba-slate.mjs')){
+ let stage='read-inputs';
  try{
   const [poolPath,csvPath,basicPath,jointPath,availabilityPath,distributionsPath]=process.argv.slice(2);
   const values=await Promise.all([poolPath,basicPath,jointPath,availabilityPath,distributionsPath].map(async p=>JSON.parse(await fs.readFile(p,'utf8'))));
   const [pool,basic,joint,availability,distributions]=values;
+  stage='slate-assembly';
   const bundle=assembleNBA({pool,basic,joint,availability,salaryCsv:await fs.readFile(csvPath,'utf8')});bundle.nba.distributions=distributions;
+  stage='slate-validation-or-publication';
   const result=await refreshBundle(bundle);
   console.log(JSON.stringify({state:'published',...result,salaryPlayers:pool.players.length,identityJoins:bundle.slates[0].manifest.identityJoins.length}));
- }catch(error){console.error(JSON.stringify({state:'blocked',reason:error.message,...(error.validation?{validation:error.validation}:{})}));process.exitCode=1;}
+ }catch(error){console.error(JSON.stringify({state:'blocked',stage,reason:error.message,...(error.validation?{validation:error.validation}:{})}));process.exitCode=1;}
 }
