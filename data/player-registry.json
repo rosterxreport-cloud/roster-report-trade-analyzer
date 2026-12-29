@@ -1648,5 +1648,25 @@
     "id": "00-0037805",
     "name": "Jeremy Ruckert",
     "slug": "jeremy-ruckert"
+  },
+  "00-0033858": {
+    "id": "00-0033858",
+    "name": "Jonnu Smith",
+    "slug": "jonnu-smith"
+  },
+  "00-0039164": {
+    "id": "00-0039164",
+    "name": "Anthony Richardson",
+    "slug": "anthony-richardson"
+  },
+  "00-0039912": {
+    "id": "00-0039912",
+    "name": "Ben Sinnott",
+    "slug": "ben-sinnott"
+  },
+  "00-0039816": {
+    "id": "00-0039816",
+    "name": "Anthony Gould",
+    "slug": "anthony-gould"
   }
 }

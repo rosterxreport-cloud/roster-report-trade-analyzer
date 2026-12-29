@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-29T21:38:27.471896+00:00",
+  "forecast_week": 17,
+  "input_weeks": [
+    1,
+    16
+  ],
+  "snap_weeks": [
+    14,
+    16
+  ],
+  "counts": {
+    "WR": 149,
+    "RB": 95,
+    "TE": 76,
+    "QB": 32
+  },
+  "model_base": "Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.",
+  "model_sha256": "a96a75abb9acb9f190453b455a09db608f86a94473123bea7b26974694b04a63",
+  "generator_path": "scripts/pro/create-weekly-nfl.py",
+  "template_sha256": "c95ac28e53c2c9550827391269dcaff95127ee8397730b33072bc81d00441d6d",
+  "bound_script_sha256": "086f7fe03b4fb3ac1d47c97c3695438d5250af5e8abaa18b1ac0e3924f13ae4e",
+  "sources": {
+    "games.csv": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+    "player_stats.parquet": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
+    "snaps.parquet": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.parquet",
+    "roster.parquet": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.parquet",
+    "injuries.parquet": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
+  },
+  "sha256": {
+    "player_stats.parquet": "ac959ebf0ccfe923397e53a80ed9e428c1b68f28fd3d42625e4c244a66a1edd2",
+    "roster.parquet": "092a6cb7ed23485ee0b418b00aa8cef53d52acf764a9acfb28052146c7955993",
+    "snaps.parquet": "4449548f67c62283521f8116e7dce9c2a845f4e0082eb57d54ee04c879d394f0",
+    "injuries.parquet": "9f7b1acece5a4e686639bca16786ab21fa6cf8012ef48ca610044e758778b9de",
+    "gameday_availability.json": "ed4dbfd6d96b2d167df18aa7a42d2337f9ab5f8f5aec011c9d2ae75f3a365ff8",
+    "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "games.csv": "69d7c1759ee74f10528e63d8ab666943370f76d23e61ca9d575a17f5fcefe926"
+  },
+  "conditional_starters": {},
+  "update_note": "Preliminary weekly forecast using completed prior-week stats and current roster/injury data. No previous-week game-day overrides inherited; final availability remains subject to updates."
+}
