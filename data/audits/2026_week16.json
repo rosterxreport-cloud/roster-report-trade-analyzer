@@ -1,0 +1,3389 @@
+{
+  "overall": {
+    "players": 293,
+    "mae": 4.5065,
+    "bias": 0.0708,
+    "within_1": 17.06,
+    "within_3": 48.81,
+    "within_5": 66.21
+  },
+  "by_position": {
+    "QB": {
+      "players": 28,
+      "mae": 5.5632,
+      "bias": 3.8861,
+      "within_1": 25.0,
+      "within_3": 50.0,
+      "within_5": 50.0
+    },
+    "RB": {
+      "players": 69,
+      "mae": 4.7891,
+      "bias": -0.5859,
+      "within_1": 24.64,
+      "within_3": 46.38,
+      "within_5": 65.22
+    },
+    "WR": {
+      "players": 123,
+      "mae": 4.592,
+      "bias": -0.3613,
+      "within_1": 11.38,
+      "within_3": 45.53,
+      "within_5": 65.85
+    },
+    "TE": {
+      "players": 73,
+      "mae": 3.69,
+      "bias": -0.044,
+      "within_1": 16.44,
+      "within_3": 56.16,
+      "within_5": 73.97
+    }
+  },
+  "matched": [
+    {
+      "player": "Samaje Perine",
+      "team": "CIN",
+      "position": "RB",
+      "projected": 4.6,
+      "actual": 31.6,
+      "absolute_error": 27.0,
+      "signed_error": -27.0
+    },
+    {
+      "player": "George Pickens",
+      "team": "DAL",
+      "position": "WR",
+      "projected": 9.27,
+      "actual": 31.3,
+      "absolute_error": 22.03,
+      "signed_error": -22.03
+    },
+    {
+      "player": "Brock Purdy",
+      "team": "SF",
+      "position": "QB",
+      "projected": 24.32,
+      "actual": 2.64,
+      "absolute_error": 21.68,
+      "signed_error": 21.68
+    },
+    {
+      "player": "Brevyn Spann-Ford",
+      "team": "DAL",
+      "position": "TE",
+      "projected": 3.27,
+      "actual": 21.3,
+      "absolute_error": 18.03,
+      "signed_error": -18.03
+    },
+    {
+      "player": "Caleb Douglas",
+      "team": "MIA",
+      "position": "WR",
+      "projected": 8.11,
+      "actual": 26.0,
+      "absolute_error": 17.89,
+      "signed_error": -17.89
+    },
+    {
+      "player": "Savion Williams",
+      "team": "GB",
+      "position": "WR",
+      "projected": 6.33,
+      "actual": 22.5,
+      "absolute_error": 16.17,
+      "signed_error": -16.17
+    },
+    {
+      "player": "Sean Tucker",
+      "team": "TB",
+      "position": "RB",
+      "projected": 6.07,
+      "actual": 21.9,
+      "absolute_error": 15.83,
+      "signed_error": -15.83
+    },
+    {
+      "player": "Denzel Boston",
+      "team": "CLE",
+      "position": "WR",
+      "projected": 3.53,
+      "actual": 18.9,
+      "absolute_error": 15.37,
+      "signed_error": -15.37
+    },
+    {
+      "player": "Garrett Wilson",
+      "team": "NYJ",
+      "position": "WR",
+      "projected": 10.3,
+      "actual": 25.6,
+      "absolute_error": 15.3,
+      "signed_error": -15.3
+    },
+    {
+      "player": "Caleb Williams",
+      "team": "CHI",
+      "position": "QB",
+      "projected": 22.61,
+      "actual": 7.4,
+      "absolute_error": 15.21,
+      "signed_error": 15.21
+    },
+    {
+      "player": "Audric Estime",
+      "team": "NO",
+      "position": "RB",
+      "projected": 9.0,
+      "actual": 23.7,
+      "absolute_error": 14.7,
+      "signed_error": -14.7
+    },
+    {
+      "player": "Antonio Williams",
+      "team": "WAS",
+      "position": "WR",
+      "projected": 7.0,
+      "actual": 21.3,
+      "absolute_error": 14.3,
+      "signed_error": -14.3
+    },
+    {
+      "player": "Isaiah Likely",
+      "team": "NYG",
+      "position": "TE",
+      "projected": 8.48,
+      "actual": 22.6,
+      "absolute_error": 14.12,
+      "signed_error": -14.12
+    },
+    {
+      "player": "Emeka Egbuka",
+      "team": "TB",
+      "position": "WR",
+      "projected": 9.0,
+      "actual": 22.9,
+      "absolute_error": 13.9,
+      "signed_error": -13.9
+    },
+    {
+      "player": "Rashee Rice",
+      "team": "KC",
+      "position": "WR",
+      "projected": 5.81,
+      "actual": 19.6,
+      "absolute_error": 13.79,
+      "signed_error": -13.79
+    },
+    {
+      "player": "Cam Ward",
+      "team": "TEN",
+      "position": "QB",
+      "projected": 21.6,
+      "actual": 8.5,
+      "absolute_error": 13.1,
+      "signed_error": 13.1
+    },
+    {
+      "player": "Tyler Warren",
+      "team": "IND",
+      "position": "TE",
+      "projected": 8.59,
+      "actual": 21.3,
+      "absolute_error": 12.71,
+      "signed_error": -12.71
+    },
+    {
+      "player": "D'Andre Swift",
+      "team": "CHI",
+      "position": "RB",
+      "projected": 9.48,
+      "actual": 22.0,
+      "absolute_error": 12.52,
+      "signed_error": -12.52
+    },
+    {
+      "player": "Ian Thomas",
+      "team": "LV",
+      "position": "TE",
+      "projected": 2.09,
+      "actual": 14.5,
+      "absolute_error": 12.41,
+      "signed_error": -12.41
+    },
+    {
+      "player": "Tank Bigsby",
+      "team": "PHI",
+      "position": "RB",
+      "projected": 1.32,
+      "actual": 13.7,
+      "absolute_error": 12.38,
+      "signed_error": -12.38
+    },
+    {
+      "player": "Dalton Kincaid",
+      "team": "BUF",
+      "position": "TE",
+      "projected": 5.74,
+      "actual": 18.1,
+      "absolute_error": 12.36,
+      "signed_error": -12.36
+    },
+    {
+      "player": "Calvin Ridley",
+      "team": "TEN",
+      "position": "WR",
+      "projected": 3.74,
+      "actual": 16.1,
+      "absolute_error": 12.36,
+      "signed_error": -12.36
+    },
+    {
+      "player": "Pat Bryant",
+      "team": "DEN",
+      "position": "WR",
+      "projected": 14.8,
+      "actual": 27.1,
+      "absolute_error": 12.3,
+      "signed_error": -12.3
+    },
+    {
+      "player": "Tommy DeVito",
+      "team": "NE",
+      "position": "QB",
+      "projected": 13.84,
+      "actual": 1.96,
+      "absolute_error": 11.88,
+      "signed_error": 11.88
+    },
+    {
+      "player": "Ollie Gordon II",
+      "team": "MIA",
+      "position": "RB",
+      "projected": 3.92,
+      "actual": 15.8,
+      "absolute_error": 11.88,
+      "signed_error": -11.88
+    },
+    {
+      "player": "Jakobi Meyers",
+      "team": "JAX",
+      "position": "WR",
+      "projected": 3.76,
+      "actual": 15.6,
+      "absolute_error": 11.84,
+      "signed_error": -11.84
+    },
+    {
+      "player": "Josh Jacobs",
+      "team": "GB",
+      "position": "RB",
+      "projected": 17.25,
+      "actual": 5.6,
+      "absolute_error": 11.65,
+      "signed_error": 11.65
+    },
+    {
+      "player": "Jacory Croskey-Merritt",
+      "team": "WAS",
+      "position": "RB",
+      "projected": 9.69,
+      "actual": 21.2,
+      "absolute_error": 11.51,
+      "signed_error": -11.51
+    },
+    {
+      "player": "Christian McCaffrey",
+      "team": "SF",
+      "position": "RB",
+      "projected": 21.15,
+      "actual": 9.7,
+      "absolute_error": 11.45,
+      "signed_error": 11.45
+    },
+    {
+      "player": "Bryce Young",
+      "team": "CAR",
+      "position": "QB",
+      "projected": 24.13,
+      "actual": 13.28,
+      "absolute_error": 10.85,
+      "signed_error": 10.85
+    },
+    {
+      "player": "Spencer Rattler",
+      "team": "NO",
+      "position": "QB",
+      "projected": 14.24,
+      "actual": 24.52,
+      "absolute_error": 10.28,
+      "signed_error": -10.28
+    },
+    {
+      "player": "Omar Cooper Jr.",
+      "team": "NYJ",
+      "position": "WR",
+      "projected": 6.0,
+      "actual": 16.2,
+      "absolute_error": 10.2,
+      "signed_error": -10.2
+    },
+    {
+      "player": "Ashton Jeanty",
+      "team": "LV",
+      "position": "RB",
+      "projected": 15.63,
+      "actual": 25.7,
+      "absolute_error": 10.07,
+      "signed_error": -10.07
+    },
+    {
+      "player": "Tommy Tremble",
+      "team": "CAR",
+      "position": "TE",
+      "projected": 9.8,
+      "actual": -0.1,
+      "absolute_error": 9.9,
+      "signed_error": 9.9
+    },
+    {
+      "player": "Geno Smith",
+      "team": "NYJ",
+      "position": "QB",
+      "projected": 15.12,
+      "actual": 5.4,
+      "absolute_error": 9.72,
+      "signed_error": 9.72
+    },
+    {
+      "player": "Eli Raridon",
+      "team": "NE",
+      "position": "TE",
+      "projected": 9.68,
+      "actual": 0.0,
+      "absolute_error": 9.68,
+      "signed_error": 9.68
+    },
+    {
+      "player": "Derrick Henry",
+      "team": "BAL",
+      "position": "RB",
+      "projected": 9.91,
+      "actual": 0.4,
+      "absolute_error": 9.51,
+      "signed_error": 9.51
+    },
+    {
+      "player": "Kayshon Boutte",
+      "team": "HOU",
+      "position": "WR",
+      "projected": 9.41,
+      "actual": 0.0,
+      "absolute_error": 9.41,
+      "signed_error": 9.41
+    },
+    {
+      "player": "Rhamondre Stevenson",
+      "team": "NE",
+      "position": "RB",
+      "projected": 17.74,
+      "actual": 8.4,
+      "absolute_error": 9.34,
+      "signed_error": 9.34
+    },
+    {
+      "player": "Demarcus Robinson",
+      "team": "SF",
+      "position": "WR",
+      "projected": 3.16,
+      "actual": 12.4,
+      "absolute_error": 9.24,
+      "signed_error": -9.24
+    },
+    {
+      "player": "Marvin Harrison Jr.",
+      "team": "HOU",
+      "position": "WR",
+      "projected": 9.62,
+      "actual": 18.6,
+      "absolute_error": 8.98,
+      "signed_error": -8.98
+    },
+    {
+      "player": "Luther Burden III",
+      "team": "CHI",
+      "position": "WR",
+      "projected": 14.0,
+      "actual": 5.2,
+      "absolute_error": 8.8,
+      "signed_error": 8.8
+    },
+    {
+      "player": "Chris Brooks",
+      "team": "GB",
+      "position": "RB",
+      "projected": 8.62,
+      "actual": 0.0,
+      "absolute_error": 8.62,
+      "signed_error": 8.62
+    },
+    {
+      "player": "Quentin Johnston",
+      "team": "LAC",
+      "position": "WR",
+      "projected": 7.16,
+      "actual": 15.4,
+      "absolute_error": 8.24,
+      "signed_error": -8.24
+    },
+    {
+      "player": "Keenan Allen",
+      "team": "SF",
+      "position": "WR",
+      "projected": 6.68,
+      "actual": 14.9,
+      "absolute_error": 8.22,
+      "signed_error": -8.22
+    },
+    {
+      "player": "Justin Jefferson",
+      "team": "MIN",
+      "position": "WR",
+      "projected": 20.1,
+      "actual": 11.9,
+      "absolute_error": 8.2,
+      "signed_error": 8.2
+    },
+    {
+      "player": "Jordan Love",
+      "team": "GB",
+      "position": "QB",
+      "projected": 23.26,
+      "actual": 15.2,
+      "absolute_error": 8.06,
+      "signed_error": 8.06
+    },
+    {
+      "player": "Isaiah Williams",
+      "team": "NYJ",
+      "position": "WR",
+      "projected": 1.15,
+      "actual": 9.2,
+      "absolute_error": 8.05,
+      "signed_error": -8.05
+    },
+    {
+      "player": "Matthew Stafford",
+      "team": "LA",
+      "position": "QB",
+      "projected": 11.67,
+      "actual": 3.64,
+      "absolute_error": 8.03,
+      "signed_error": 8.03
+    },
+    {
+      "player": "Brock Bowers",
+      "team": "LV",
+      "position": "TE",
+      "projected": 11.05,
+      "actual": 19.0,
+      "absolute_error": 7.95,
+      "signed_error": -7.95
+    },
+    {
+      "player": "Adonai Mitchell",
+      "team": "NYJ",
+      "position": "WR",
+      "projected": 7.62,
+      "actual": 0.0,
+      "absolute_error": 7.62,
+      "signed_error": 7.62
+    },
+    {
+      "player": "Raheim Sanders",
+      "team": "CLE",
+      "position": "RB",
+      "projected": 8.84,
+      "actual": 1.4,
+      "absolute_error": 7.44,
+      "signed_error": 7.44
+    },
+    {
+      "player": "Jordyn Tyson",
+      "team": "NO",
+      "position": "WR",
+      "projected": 7.16,
+      "actual": 14.6,
+      "absolute_error": 7.44,
+      "signed_error": -7.44
+    },
+    {
+      "player": "Braelon Allen",
+      "team": "NYJ",
+      "position": "RB",
+      "projected": 12.65,
+      "actual": 20.0,
+      "absolute_error": 7.35,
+      "signed_error": -7.35
+    },
+    {
+      "player": "John Metchie III",
+      "team": "CAR",
+      "position": "WR",
+      "projected": 7.27,
+      "actual": 0.0,
+      "absolute_error": 7.27,
+      "signed_error": 7.27
+    },
+    {
+      "player": "Alvin Kamara",
+      "team": "NO",
+      "position": "RB",
+      "projected": 3.07,
+      "actual": 10.3,
+      "absolute_error": 7.23,
+      "signed_error": -7.23
+    },
+    {
+      "player": "Malik Willis",
+      "team": "MIA",
+      "position": "QB",
+      "projected": 12.46,
+      "actual": 5.32,
+      "absolute_error": 7.14,
+      "signed_error": 7.14
+    },
+    {
+      "player": "Malik Nabers",
+      "team": "NYG",
+      "position": "WR",
+      "projected": 13.7,
+      "actual": 6.6,
+      "absolute_error": 7.1,
+      "signed_error": 7.1
+    },
+    {
+      "player": "Jack Bech",
+      "team": "LV",
+      "position": "WR",
+      "projected": 6.92,
+      "actual": 0.0,
+      "absolute_error": 6.92,
+      "signed_error": 6.92
+    },
+    {
+      "player": "Carson Beck",
+      "team": "ARI",
+      "position": "QB",
+      "projected": 6.91,
+      "actual": 0.04,
+      "absolute_error": 6.87,
+      "signed_error": 6.87
+    },
+    {
+      "player": "Jonah Coleman",
+      "team": "DEN",
+      "position": "RB",
+      "projected": 15.04,
+      "actual": 8.2,
+      "absolute_error": 6.84,
+      "signed_error": 6.84
+    },
+    {
+      "player": "Tee Higgins",
+      "team": "CIN",
+      "position": "WR",
+      "projected": 14.12,
+      "actual": 7.3,
+      "absolute_error": 6.82,
+      "signed_error": 6.82
+    },
+    {
+      "player": "Tre Tucker",
+      "team": "LV",
+      "position": "WR",
+      "projected": 8.62,
+      "actual": 1.8,
+      "absolute_error": 6.82,
+      "signed_error": 6.82
+    },
+    {
+      "player": "DeMario Douglas",
+      "team": "NE",
+      "position": "WR",
+      "projected": 8.12,
+      "actual": 1.3,
+      "absolute_error": 6.82,
+      "signed_error": 6.82
+    },
+    {
+      "player": "Chris Bell",
+      "team": "MIA",
+      "position": "WR",
+      "projected": 3.87,
+      "actual": 10.6,
+      "absolute_error": 6.73,
+      "signed_error": -6.73
+    },
+    {
+      "player": "George Kittle",
+      "team": "SF",
+      "position": "TE",
+      "projected": 11.38,
+      "actual": 4.7,
+      "absolute_error": 6.68,
+      "signed_error": 6.68
+    },
+    {
+      "player": "Gunnar Helm",
+      "team": "TEN",
+      "position": "TE",
+      "projected": 8.38,
+      "actual": 1.7,
+      "absolute_error": 6.68,
+      "signed_error": 6.68
+    },
+    {
+      "player": "Juwan Johnson",
+      "team": "NO",
+      "position": "TE",
+      "projected": 4.67,
+      "actual": 11.2,
+      "absolute_error": 6.53,
+      "signed_error": -6.53
+    },
+    {
+      "player": "Jordan Addison",
+      "team": "MIN",
+      "position": "WR",
+      "projected": 13.71,
+      "actual": 7.2,
+      "absolute_error": 6.51,
+      "signed_error": 6.51
+    },
+    {
+      "player": "Jonnu Smith",
+      "team": "GB",
+      "position": "TE",
+      "projected": 2.12,
+      "actual": 8.5,
+      "absolute_error": 6.38,
+      "signed_error": -6.38
+    },
+    {
+      "player": "Cam Skattebo",
+      "team": "NYG",
+      "position": "RB",
+      "projected": 10.67,
+      "actual": 4.3,
+      "absolute_error": 6.37,
+      "signed_error": 6.37
+    },
+    {
+      "player": "Javonte Williams",
+      "team": "DAL",
+      "position": "RB",
+      "projected": 12.23,
+      "actual": 5.9,
+      "absolute_error": 6.33,
+      "signed_error": 6.33
+    },
+    {
+      "player": "Mack Hollins",
+      "team": "NE",
+      "position": "WR",
+      "projected": 6.14,
+      "actual": 0.0,
+      "absolute_error": 6.14,
+      "signed_error": 6.14
+    },
+    {
+      "player": "Justice Hill",
+      "team": "BAL",
+      "position": "RB",
+      "projected": 11.19,
+      "actual": 17.3,
+      "absolute_error": 6.11,
+      "signed_error": -6.11
+    },
+    {
+      "player": "AJ Dillon",
+      "team": "PHI",
+      "position": "RB",
+      "projected": 1.74,
+      "actual": 7.8,
+      "absolute_error": 6.06,
+      "signed_error": -6.06
+    },
+    {
+      "player": "Jaylen Warren",
+      "team": "PIT",
+      "position": "RB",
+      "projected": 10.15,
+      "actual": 4.1,
+      "absolute_error": 6.05,
+      "signed_error": 6.05
+    },
+    {
+      "player": "Nico Collins",
+      "team": "HOU",
+      "position": "WR",
+      "projected": 10.21,
+      "actual": 4.3,
+      "absolute_error": 5.91,
+      "signed_error": 5.91
+    },
+    {
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "position": "QB",
+      "projected": 17.11,
+      "actual": 11.22,
+      "absolute_error": 5.89,
+      "signed_error": 5.89
+    },
+    {
+      "player": "Zavion Thomas",
+      "team": "CHI",
+      "position": "WR",
+      "projected": 5.85,
+      "actual": 0.0,
+      "absolute_error": 5.85,
+      "signed_error": 5.85
+    },
+    {
+      "player": "Fernando Mendoza",
+      "team": "LV",
+      "position": "QB",
+      "projected": 17.04,
+      "actual": 11.24,
+      "absolute_error": 5.8,
+      "signed_error": 5.8
+    },
+    {
+      "player": "Ja'Kobi Lane",
+      "team": "BAL",
+      "position": "WR",
+      "projected": 7.04,
+      "actual": 12.8,
+      "absolute_error": 5.76,
+      "signed_error": -5.76
+    },
+    {
+      "player": "Jalen Coker",
+      "team": "CAR",
+      "position": "WR",
+      "projected": 9.05,
+      "actual": 14.8,
+      "absolute_error": 5.75,
+      "signed_error": -5.75
+    },
+    {
+      "player": "Ryan Flournoy",
+      "team": "DAL",
+      "position": "WR",
+      "projected": 5.54,
+      "actual": 0.0,
+      "absolute_error": 5.54,
+      "signed_error": 5.54
+    },
+    {
+      "player": "Hunter Henry",
+      "team": "NE",
+      "position": "TE",
+      "projected": 9.15,
+      "actual": 3.7,
+      "absolute_error": 5.45,
+      "signed_error": 5.45
+    },
+    {
+      "player": "Elic Ayomanor",
+      "team": "TEN",
+      "position": "WR",
+      "projected": 12.63,
+      "actual": 7.2,
+      "absolute_error": 5.43,
+      "signed_error": 5.43
+    },
+    {
+      "player": "Kaelon Black",
+      "team": "SF",
+      "position": "RB",
+      "projected": 6.41,
+      "actual": 1.0,
+      "absolute_error": 5.41,
+      "signed_error": 5.41
+    },
+    {
+      "player": "DJ Moore",
+      "team": "BUF",
+      "position": "WR",
+      "projected": 19.38,
+      "actual": 14.0,
+      "absolute_error": 5.38,
+      "signed_error": 5.38
+    },
+    {
+      "player": "Jahan Dotson",
+      "team": "ATL",
+      "position": "WR",
+      "projected": 7.33,
+      "actual": 12.7,
+      "absolute_error": 5.37,
+      "signed_error": -5.37
+    },
+    {
+      "player": "Mike Gesicki",
+      "team": "CIN",
+      "position": "TE",
+      "projected": 2.74,
+      "actual": 8.1,
+      "absolute_error": 5.36,
+      "signed_error": -5.36
+    },
+    {
+      "player": "Josh Cuevas",
+      "team": "BAL",
+      "position": "TE",
+      "projected": 5.31,
+      "actual": 0.0,
+      "absolute_error": 5.31,
+      "signed_error": 5.31
+    },
+    {
+      "player": "Stefon Diggs",
+      "team": "WAS",
+      "position": "WR",
+      "projected": 6.91,
+      "actual": 1.7,
+      "absolute_error": 5.21,
+      "signed_error": 5.21
+    },
+    {
+      "player": "Joe Burrow",
+      "team": "CIN",
+      "position": "QB",
+      "projected": 16.29,
+      "actual": 21.48,
+      "absolute_error": 5.19,
+      "signed_error": -5.19
+    },
+    {
+      "player": "Cade Otton",
+      "team": "TB",
+      "position": "TE",
+      "projected": 9.73,
+      "actual": 4.6,
+      "absolute_error": 5.13,
+      "signed_error": 5.13
+    },
+    {
+      "player": "Anthony Gould",
+      "team": "IND",
+      "position": "WR",
+      "projected": 5.18,
+      "actual": 10.3,
+      "absolute_error": 5.12,
+      "signed_error": -5.12
+    },
+    {
+      "player": "Colston Loveland",
+      "team": "CHI",
+      "position": "TE",
+      "projected": 10.3,
+      "actual": 5.2,
+      "absolute_error": 5.1,
+      "signed_error": 5.1
+    },
+    {
+      "player": "Foster Moreau",
+      "team": "HOU",
+      "position": "TE",
+      "projected": 3.51,
+      "actual": 8.6,
+      "absolute_error": 5.09,
+      "signed_error": -5.09
+    },
+    {
+      "player": "Jameson Williams",
+      "team": "DET",
+      "position": "WR",
+      "projected": 10.93,
+      "actual": 16.0,
+      "absolute_error": 5.07,
+      "signed_error": -5.07
+    },
+    {
+      "player": "Evan Engram",
+      "team": "DEN",
+      "position": "TE",
+      "projected": 5.04,
+      "actual": 0.0,
+      "absolute_error": 5.04,
+      "signed_error": 5.04
+    },
+    {
+      "player": "Jonathon Brooks",
+      "team": "CAR",
+      "position": "RB",
+      "projected": 7.52,
+      "actual": 2.5,
+      "absolute_error": 5.02,
+      "signed_error": 5.02
+    },
+    {
+      "player": "Jahmyr Gibbs",
+      "team": "DET",
+      "position": "RB",
+      "projected": 19.43,
+      "actual": 24.4,
+      "absolute_error": 4.97,
+      "signed_error": -4.97
+    },
+    {
+      "player": "DeVonta Smith",
+      "team": "PHI",
+      "position": "WR",
+      "projected": 12.37,
+      "actual": 7.4,
+      "absolute_error": 4.97,
+      "signed_error": 4.97
+    },
+    {
+      "player": "Rome Odunze",
+      "team": "CHI",
+      "position": "WR",
+      "projected": 14.54,
+      "actual": 9.6,
+      "absolute_error": 4.94,
+      "signed_error": 4.94
+    },
+    {
+      "player": "Dalton Schultz",
+      "team": "HOU",
+      "position": "TE",
+      "projected": 4.76,
+      "actual": 0.0,
+      "absolute_error": 4.76,
+      "signed_error": 4.76
+    },
+    {
+      "player": "Cooper Kupp",
+      "team": "SEA",
+      "position": "WR",
+      "projected": 6.93,
+      "actual": 2.2,
+      "absolute_error": 4.73,
+      "signed_error": 4.73
+    },
+    {
+      "player": "J.K. Dobbins",
+      "team": "JAX",
+      "position": "RB",
+      "projected": 5.24,
+      "actual": 9.9,
+      "absolute_error": 4.66,
+      "signed_error": -4.66
+    },
+    {
+      "player": "Kaytron Allen",
+      "team": "MIA",
+      "position": "RB",
+      "projected": 3.84,
+      "actual": 8.5,
+      "absolute_error": 4.66,
+      "signed_error": -4.66
+    },
+    {
+      "player": "Brenton Strange",
+      "team": "JAX",
+      "position": "TE",
+      "projected": 2.98,
+      "actual": 7.5,
+      "absolute_error": 4.52,
+      "signed_error": -4.52
+    },
+    {
+      "player": "Romeo Doubs",
+      "team": "NE",
+      "position": "WR",
+      "projected": 6.18,
+      "actual": 1.7,
+      "absolute_error": 4.48,
+      "signed_error": 4.48
+    },
+    {
+      "player": "Chuba Hubbard",
+      "team": "CAR",
+      "position": "RB",
+      "projected": 22.16,
+      "actual": 17.7,
+      "absolute_error": 4.46,
+      "signed_error": 4.46
+    },
+    {
+      "player": "Ameer Abdullah",
+      "team": "JAX",
+      "position": "RB",
+      "projected": 3.26,
+      "actual": 7.7,
+      "absolute_error": 4.44,
+      "signed_error": -4.44
+    },
+    {
+      "player": "Adam Trautman",
+      "team": "DEN",
+      "position": "TE",
+      "projected": 4.44,
+      "actual": 0.0,
+      "absolute_error": 4.44,
+      "signed_error": 4.44
+    },
+    {
+      "player": "Blake Corum",
+      "team": "LA",
+      "position": "RB",
+      "projected": 19.93,
+      "actual": 15.5,
+      "absolute_error": 4.43,
+      "signed_error": 4.43
+    },
+    {
+      "player": "Mason Taylor",
+      "team": "NYJ",
+      "position": "TE",
+      "projected": 7.91,
+      "actual": 3.5,
+      "absolute_error": 4.41,
+      "signed_error": 4.41
+    },
+    {
+      "player": "Khalil Shakir",
+      "team": "BUF",
+      "position": "WR",
+      "projected": 18.91,
+      "actual": 23.3,
+      "absolute_error": 4.39,
+      "signed_error": -4.39
+    },
+    {
+      "player": "Xavier Hutchinson",
+      "team": "HOU",
+      "position": "WR",
+      "projected": 7.85,
+      "actual": 3.5,
+      "absolute_error": 4.35,
+      "signed_error": 4.35
+    },
+    {
+      "player": "Andrei Iosivas",
+      "team": "CIN",
+      "position": "WR",
+      "projected": 4.33,
+      "actual": 0.0,
+      "absolute_error": 4.33,
+      "signed_error": 4.33
+    },
+    {
+      "player": "Emanuel Wilson",
+      "team": "SEA",
+      "position": "RB",
+      "projected": 9.61,
+      "actual": 13.9,
+      "absolute_error": 4.29,
+      "signed_error": -4.29
+    },
+    {
+      "player": "James Cook",
+      "team": "BUF",
+      "position": "RB",
+      "projected": 17.86,
+      "actual": 13.6,
+      "absolute_error": 4.26,
+      "signed_error": 4.26
+    },
+    {
+      "player": "Jalen McMillan",
+      "team": "TB",
+      "position": "WR",
+      "projected": 4.24,
+      "actual": 0.0,
+      "absolute_error": 4.24,
+      "signed_error": 4.24
+    },
+    {
+      "player": "Josh Williams",
+      "team": "TB",
+      "position": "RB",
+      "projected": 4.67,
+      "actual": 0.5,
+      "absolute_error": 4.17,
+      "signed_error": 4.17
+    },
+    {
+      "player": "Kevin Coleman Jr.",
+      "team": "MIA",
+      "position": "WR",
+      "projected": 6.74,
+      "actual": 2.6,
+      "absolute_error": 4.14,
+      "signed_error": 4.14
+    },
+    {
+      "player": "Christian Watson",
+      "team": "GB",
+      "position": "WR",
+      "projected": 14.17,
+      "actual": 10.06,
+      "absolute_error": 4.11,
+      "signed_error": 4.11
+    },
+    {
+      "player": "Jaxon Smith-Njigba",
+      "team": "SEA",
+      "position": "WR",
+      "projected": 23.1,
+      "actual": 27.2,
+      "absolute_error": 4.1,
+      "signed_error": -4.1
+    },
+    {
+      "player": "Trey McBride",
+      "team": "ARI",
+      "position": "TE",
+      "projected": 8.21,
+      "actual": 4.2,
+      "absolute_error": 4.01,
+      "signed_error": 4.01
+    },
+    {
+      "player": "Mitchell Evans",
+      "team": "CAR",
+      "position": "TE",
+      "projected": 4.01,
+      "actual": 0.0,
+      "absolute_error": 4.01,
+      "signed_error": 4.01
+    },
+    {
+      "player": "Kalif Raymond",
+      "team": "CHI",
+      "position": "WR",
+      "projected": 6.62,
+      "actual": 2.7,
+      "absolute_error": 3.92,
+      "signed_error": 3.92
+    },
+    {
+      "player": "Parker Washington",
+      "team": "JAX",
+      "position": "WR",
+      "projected": 5.26,
+      "actual": 1.4,
+      "absolute_error": 3.86,
+      "signed_error": 3.86
+    },
+    {
+      "player": "Xavier Worthy",
+      "team": "KC",
+      "position": "WR",
+      "projected": 4.04,
+      "actual": 0.2,
+      "absolute_error": 3.84,
+      "signed_error": 3.84
+    },
+    {
+      "player": "Greg Dulcich",
+      "team": "MIA",
+      "position": "TE",
+      "projected": 5.34,
+      "actual": 1.6,
+      "absolute_error": 3.74,
+      "signed_error": 3.74
+    },
+    {
+      "player": "Ben Yurosek",
+      "team": "MIN",
+      "position": "TE",
+      "projected": 3.68,
+      "actual": 0.0,
+      "absolute_error": 3.68,
+      "signed_error": 3.68
+    },
+    {
+      "player": "Bo Melton",
+      "team": "GB",
+      "position": "WR",
+      "projected": 3.65,
+      "actual": 0.0,
+      "absolute_error": 3.65,
+      "signed_error": 3.65
+    },
+    {
+      "player": "Keon Coleman",
+      "team": "BUF",
+      "position": "WR",
+      "projected": 5.83,
+      "actual": 2.2,
+      "absolute_error": 3.63,
+      "signed_error": 3.63
+    },
+    {
+      "player": "Kimani Vidal",
+      "team": "LAC",
+      "position": "RB",
+      "projected": 3.61,
+      "actual": 0.0,
+      "absolute_error": 3.61,
+      "signed_error": 3.61
+    },
+    {
+      "player": "Travis Etienne",
+      "team": "NO",
+      "position": "RB",
+      "projected": 10.28,
+      "actual": 6.7,
+      "absolute_error": 3.58,
+      "signed_error": 3.58
+    },
+    {
+      "player": "Jeremy Ruckert",
+      "team": "NYJ",
+      "position": "TE",
+      "projected": 3.5,
+      "actual": 0.0,
+      "absolute_error": 3.5,
+      "signed_error": 3.5
+    },
+    {
+      "player": "Jaylen Wright",
+      "team": "MIA",
+      "position": "RB",
+      "projected": 4.72,
+      "actual": 1.3,
+      "absolute_error": 3.42,
+      "signed_error": 3.42
+    },
+    {
+      "player": "Daniel Bellinger",
+      "team": "TEN",
+      "position": "TE",
+      "projected": 2.52,
+      "actual": -0.9,
+      "absolute_error": 3.42,
+      "signed_error": 3.42
+    },
+    {
+      "player": "Matthew Golden",
+      "team": "GB",
+      "position": "WR",
+      "projected": 19.87,
+      "actual": 16.5,
+      "absolute_error": 3.37,
+      "signed_error": 3.37
+    },
+    {
+      "player": "Derius Davis",
+      "team": "LAC",
+      "position": "WR",
+      "projected": 3.32,
+      "actual": 0.0,
+      "absolute_error": 3.32,
+      "signed_error": 3.32
+    },
+    {
+      "player": "Konata Mumpfield",
+      "team": "LA",
+      "position": "WR",
+      "projected": 10.08,
+      "actual": 13.3,
+      "absolute_error": 3.22,
+      "signed_error": -3.22
+    },
+    {
+      "player": "AJ Barner",
+      "team": "SEA",
+      "position": "TE",
+      "projected": 7.11,
+      "actual": 10.3,
+      "absolute_error": 3.19,
+      "signed_error": -3.19
+    },
+    {
+      "player": "Jerry Jeudy",
+      "team": "CLE",
+      "position": "WR",
+      "projected": 5.38,
+      "actual": 2.2,
+      "absolute_error": 3.18,
+      "signed_error": 3.18
+    },
+    {
+      "player": "KC Concepcion",
+      "team": "CLE",
+      "position": "WR",
+      "projected": 8.63,
+      "actual": 5.5,
+      "absolute_error": 3.13,
+      "signed_error": 3.13
+    },
+    {
+      "player": "Kyle Monangai",
+      "team": "CHI",
+      "position": "RB",
+      "projected": 11.39,
+      "actual": 8.3,
+      "absolute_error": 3.09,
+      "signed_error": 3.09
+    },
+    {
+      "player": "Mark Andrews",
+      "team": "BAL",
+      "position": "TE",
+      "projected": 5.82,
+      "actual": 8.9,
+      "absolute_error": 3.08,
+      "signed_error": -3.08
+    },
+    {
+      "player": "Zach Ertz",
+      "team": "PHI",
+      "position": "TE",
+      "projected": 3.04,
+      "actual": 0.0,
+      "absolute_error": 3.04,
+      "signed_error": 3.04
+    },
+    {
+      "player": "Jordan Watkins",
+      "team": "SF",
+      "position": "WR",
+      "projected": 3.04,
+      "actual": 0.0,
+      "absolute_error": 3.04,
+      "signed_error": 3.04
+    },
+    {
+      "player": "Zay Flowers",
+      "team": "BAL",
+      "position": "WR",
+      "projected": 13.93,
+      "actual": 10.9,
+      "absolute_error": 3.03,
+      "signed_error": 3.03
+    },
+    {
+      "player": "Ashton Dulin",
+      "team": "IND",
+      "position": "WR",
+      "projected": 1.98,
+      "actual": 5.0,
+      "absolute_error": 3.02,
+      "signed_error": -3.02
+    },
+    {
+      "player": "Devaughn Vele",
+      "team": "NO",
+      "position": "WR",
+      "projected": 6.61,
+      "actual": 3.6,
+      "absolute_error": 3.01,
+      "signed_error": 3.01
+    },
+    {
+      "player": "Tai Felton",
+      "team": "MIN",
+      "position": "WR",
+      "projected": 4.18,
+      "actual": 1.2,
+      "absolute_error": 2.98,
+      "signed_error": 2.98
+    },
+    {
+      "player": "Cody White",
+      "team": "MIN",
+      "position": "WR",
+      "projected": 1.35,
+      "actual": 4.3,
+      "absolute_error": 2.95,
+      "signed_error": -2.95
+    },
+    {
+      "player": "Dallas Goedert",
+      "team": "PHI",
+      "position": "TE",
+      "projected": 3.96,
+      "actual": 6.9,
+      "absolute_error": 2.94,
+      "signed_error": -2.94
+    },
+    {
+      "player": "Shedeur Sanders",
+      "team": "CLE",
+      "position": "QB",
+      "projected": 11.75,
+      "actual": 14.68,
+      "absolute_error": 2.93,
+      "signed_error": -2.93
+    },
+    {
+      "player": "Aaron Jones",
+      "team": "MIN",
+      "position": "RB",
+      "projected": 9.58,
+      "actual": 12.5,
+      "absolute_error": 2.92,
+      "signed_error": -2.92
+    },
+    {
+      "player": "Brandin Cooks",
+      "team": "SF",
+      "position": "WR",
+      "projected": 2.86,
+      "actual": 0.0,
+      "absolute_error": 2.86,
+      "signed_error": 2.86
+    },
+    {
+      "player": "Courtland Sutton",
+      "team": "DEN",
+      "position": "WR",
+      "projected": 4.65,
+      "actual": 1.8,
+      "absolute_error": 2.85,
+      "signed_error": 2.85
+    },
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "position": "WR",
+      "projected": 14.03,
+      "actual": 11.2,
+      "absolute_error": 2.83,
+      "signed_error": 2.83
+    },
+    {
+      "player": "Chris Godwin Jr.",
+      "team": "TB",
+      "position": "WR",
+      "projected": 5.97,
+      "actual": 8.8,
+      "absolute_error": 2.83,
+      "signed_error": -2.83
+    },
+    {
+      "player": "T.J. Hockenson",
+      "team": "MIN",
+      "position": "TE",
+      "projected": 12.22,
+      "actual": 9.4,
+      "absolute_error": 2.82,
+      "signed_error": 2.82
+    },
+    {
+      "player": "Bam Knight",
+      "team": "ARI",
+      "position": "RB",
+      "projected": 2.8,
+      "actual": 0.0,
+      "absolute_error": 2.8,
+      "signed_error": 2.8
+    },
+    {
+      "player": "Tez Johnson",
+      "team": "TB",
+      "position": "WR",
+      "projected": 3.4,
+      "actual": 0.6,
+      "absolute_error": 2.8,
+      "signed_error": 2.8
+    },
+    {
+      "player": "Ben Sinnott",
+      "team": "WAS",
+      "position": "TE",
+      "projected": 2.25,
+      "actual": 5.0,
+      "absolute_error": 2.75,
+      "signed_error": -2.75
+    },
+    {
+      "player": "Germie Bernard",
+      "team": "PIT",
+      "position": "WR",
+      "projected": 5.56,
+      "actual": 8.3,
+      "absolute_error": 2.74,
+      "signed_error": -2.74
+    },
+    {
+      "player": "Josh Cameron",
+      "team": "JAX",
+      "position": "WR",
+      "projected": 2.68,
+      "actual": 0.0,
+      "absolute_error": 2.68,
+      "signed_error": 2.68
+    },
+    {
+      "player": "Jonathan Taylor",
+      "team": "IND",
+      "position": "RB",
+      "projected": 16.16,
+      "actual": 13.5,
+      "absolute_error": 2.66,
+      "signed_error": 2.66
+    },
+    {
+      "player": "Woody Marks",
+      "team": "HOU",
+      "position": "RB",
+      "projected": 7.24,
+      "actual": 9.9,
+      "absolute_error": 2.66,
+      "signed_error": -2.66
+    },
+    {
+      "player": "Devin Singletary",
+      "team": "NYG",
+      "position": "RB",
+      "projected": 3.65,
+      "actual": 1.0,
+      "absolute_error": 2.65,
+      "signed_error": 2.65
+    },
+    {
+      "player": "Mike Washington Jr.",
+      "team": "LV",
+      "position": "RB",
+      "projected": 6.34,
+      "actual": 3.7,
+      "absolute_error": 2.64,
+      "signed_error": 2.64
+    },
+    {
+      "player": "Darnell Washington",
+      "team": "PIT",
+      "position": "TE",
+      "projected": 3.26,
+      "actual": 5.9,
+      "absolute_error": 2.64,
+      "signed_error": -2.64
+    },
+    {
+      "player": "Luke Farrell",
+      "team": "SF",
+      "position": "TE",
+      "projected": 2.58,
+      "actual": 0.0,
+      "absolute_error": 2.58,
+      "signed_error": 2.58
+    },
+    {
+      "player": "Reggie Virgil",
+      "team": "ARI",
+      "position": "WR",
+      "projected": 7.08,
+      "actual": 4.5,
+      "absolute_error": 2.58,
+      "signed_error": 2.58
+    },
+    {
+      "player": "Olamide Zaccheaus",
+      "team": "ATL",
+      "position": "WR",
+      "projected": 1.36,
+      "actual": 3.9,
+      "absolute_error": 2.54,
+      "signed_error": -2.54
+    },
+    {
+      "player": "Efton Chism III",
+      "team": "NE",
+      "position": "WR",
+      "projected": 3.79,
+      "actual": 1.3,
+      "absolute_error": 2.49,
+      "signed_error": 2.49
+    },
+    {
+      "player": "Eli Stowers",
+      "team": "PHI",
+      "position": "TE",
+      "projected": 2.4,
+      "actual": 0.0,
+      "absolute_error": 2.4,
+      "signed_error": 2.4
+    },
+    {
+      "player": "Elijah Moore",
+      "team": "PHI",
+      "position": "WR",
+      "projected": 2.2,
+      "actual": -0.2,
+      "absolute_error": 2.4,
+      "signed_error": 2.4
+    },
+    {
+      "player": "Kirk Cousins",
+      "team": "MIN",
+      "position": "QB",
+      "projected": 15.73,
+      "actual": 13.34,
+      "absolute_error": 2.39,
+      "signed_error": 2.39
+    },
+    {
+      "player": "Brian Thomas Jr.",
+      "team": "JAX",
+      "position": "WR",
+      "projected": 1.16,
+      "actual": 3.5,
+      "absolute_error": 2.34,
+      "signed_error": -2.34
+    },
+    {
+      "player": "Chris Rodriguez Jr.",
+      "team": "JAX",
+      "position": "RB",
+      "projected": 2.61,
+      "actual": 0.3,
+      "absolute_error": 2.31,
+      "signed_error": 2.31
+    },
+    {
+      "player": "Laquon Treadwell",
+      "team": "IND",
+      "position": "WR",
+      "projected": 3.12,
+      "actual": 5.3,
+      "absolute_error": 2.18,
+      "signed_error": -2.18
+    },
+    {
+      "player": "Theo Johnson",
+      "team": "NYG",
+      "position": "TE",
+      "projected": 2.14,
+      "actual": 0.0,
+      "absolute_error": 2.14,
+      "signed_error": 2.14
+    },
+    {
+      "player": "Drew Sample",
+      "team": "CIN",
+      "position": "TE",
+      "projected": 1.86,
+      "actual": 4.0,
+      "absolute_error": 2.14,
+      "signed_error": -2.14
+    },
+    {
+      "player": "Malachi Fields",
+      "team": "NYG",
+      "position": "WR",
+      "projected": 3.97,
+      "actual": 1.9,
+      "absolute_error": 2.07,
+      "signed_error": 2.07
+    },
+    {
+      "player": "Tyrell Shavers",
+      "team": "BUF",
+      "position": "WR",
+      "projected": 2.06,
+      "actual": 0.0,
+      "absolute_error": 2.06,
+      "signed_error": 2.06
+    },
+    {
+      "player": "Tory Horton",
+      "team": "SEA",
+      "position": "WR",
+      "projected": 2.05,
+      "actual": 0.0,
+      "absolute_error": 2.05,
+      "signed_error": 2.05
+    },
+    {
+      "player": "Noah Gray",
+      "team": "KC",
+      "position": "TE",
+      "projected": 3.64,
+      "actual": 1.6,
+      "absolute_error": 2.04,
+      "signed_error": 2.04
+    },
+    {
+      "player": "Dawson Knox",
+      "team": "BUF",
+      "position": "TE",
+      "projected": 2.02,
+      "actual": 0.0,
+      "absolute_error": 2.02,
+      "signed_error": 2.02
+    },
+    {
+      "player": "Tyler Conklin",
+      "team": "DET",
+      "position": "TE",
+      "projected": 1.98,
+      "actual": 0.0,
+      "absolute_error": 1.98,
+      "signed_error": 1.98
+    },
+    {
+      "player": "Patrick Mahomes",
+      "team": "KC",
+      "position": "QB",
+      "projected": 11.87,
+      "actual": 13.84,
+      "absolute_error": 1.97,
+      "signed_error": -1.97
+    },
+    {
+      "player": "Seth McGowan",
+      "team": "IND",
+      "position": "RB",
+      "projected": 2.15,
+      "actual": 4.1,
+      "absolute_error": 1.95,
+      "signed_error": -1.95
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "team": "JAX",
+      "position": "RB",
+      "projected": 9.58,
+      "actual": 11.5,
+      "absolute_error": 1.92,
+      "signed_error": -1.92
+    },
+    {
+      "player": "Matthew Hibner",
+      "team": "BAL",
+      "position": "TE",
+      "projected": 3.93,
+      "actual": 5.8,
+      "absolute_error": 1.87,
+      "signed_error": -1.87
+    },
+    {
+      "player": "Rico Dowdle",
+      "team": "PIT",
+      "position": "RB",
+      "projected": 5.93,
+      "actual": 4.1,
+      "absolute_error": 1.83,
+      "signed_error": 1.83
+    },
+    {
+      "player": "Josh Allen",
+      "team": "BUF",
+      "position": "QB",
+      "projected": 27.95,
+      "actual": 26.14,
+      "absolute_error": 1.81,
+      "signed_error": 1.81
+    },
+    {
+      "player": "Nate Adkins",
+      "team": "DEN",
+      "position": "TE",
+      "projected": 1.81,
+      "actual": 0.0,
+      "absolute_error": 1.81,
+      "signed_error": 1.81
+    },
+    {
+      "player": "CJ Daniels",
+      "team": "LA",
+      "position": "WR",
+      "projected": 3.11,
+      "actual": 1.3,
+      "absolute_error": 1.81,
+      "signed_error": 1.81
+    },
+    {
+      "player": "Jalen Tolbert",
+      "team": "MIA",
+      "position": "WR",
+      "projected": 1.79,
+      "actual": 0.0,
+      "absolute_error": 1.79,
+      "signed_error": 1.79
+    },
+    {
+      "player": "Xavier Smith",
+      "team": "LA",
+      "position": "WR",
+      "projected": 3.26,
+      "actual": 1.5,
+      "absolute_error": 1.76,
+      "signed_error": 1.76
+    },
+    {
+      "player": "Travis Kelce",
+      "team": "KC",
+      "position": "TE",
+      "projected": 10.25,
+      "actual": 12.0,
+      "absolute_error": 1.75,
+      "signed_error": -1.75
+    },
+    {
+      "player": "Dak Prescott",
+      "team": "DAL",
+      "position": "QB",
+      "projected": 18.15,
+      "actual": 19.88,
+      "absolute_error": 1.73,
+      "signed_error": -1.73
+    },
+    {
+      "player": "Jonathan Mingo",
+      "team": "DAL",
+      "position": "WR",
+      "projected": 1.71,
+      "actual": 0.0,
+      "absolute_error": 1.71,
+      "signed_error": 1.71
+    },
+    {
+      "player": "Makai Lemon",
+      "team": "PHI",
+      "position": "WR",
+      "projected": 5.7,
+      "actual": 7.4,
+      "absolute_error": 1.7,
+      "signed_error": -1.7
+    },
+    {
+      "player": "Noah Fant",
+      "team": "NO",
+      "position": "TE",
+      "projected": 2.91,
+      "actual": 4.6,
+      "absolute_error": 1.69,
+      "signed_error": -1.69
+    },
+    {
+      "player": "Chig Okonkwo",
+      "team": "WAS",
+      "position": "TE",
+      "projected": 2.95,
+      "actual": 4.6,
+      "absolute_error": 1.65,
+      "signed_error": -1.65
+    },
+    {
+      "player": "Elijah Higgins",
+      "team": "ARI",
+      "position": "TE",
+      "projected": 1.6,
+      "actual": 0.0,
+      "absolute_error": 1.6,
+      "signed_error": 1.6
+    },
+    {
+      "player": "Jaden Bradley",
+      "team": "WAS",
+      "position": "WR",
+      "projected": 1.59,
+      "actual": 0.0,
+      "absolute_error": 1.59,
+      "signed_error": 1.59
+    },
+    {
+      "player": "Charlie Woerner",
+      "team": "ATL",
+      "position": "TE",
+      "projected": 1.58,
+      "actual": 0.0,
+      "absolute_error": 1.58,
+      "signed_error": 1.58
+    },
+    {
+      "player": "Keaton Mitchell",
+      "team": "LAC",
+      "position": "RB",
+      "projected": 2.27,
+      "actual": 0.7,
+      "absolute_error": 1.57,
+      "signed_error": 1.57
+    },
+    {
+      "player": "Brycen Tremayne",
+      "team": "CAR",
+      "position": "WR",
+      "projected": 0.97,
+      "actual": -0.6,
+      "absolute_error": 1.57,
+      "signed_error": 1.57
+    },
+    {
+      "player": "Charlie Kolar",
+      "team": "LAC",
+      "position": "TE",
+      "projected": 5.87,
+      "actual": 7.4,
+      "absolute_error": 1.53,
+      "signed_error": -1.53
+    },
+    {
+      "player": "Myles Price",
+      "team": "MIN",
+      "position": "WR",
+      "projected": 5.01,
+      "actual": 3.5,
+      "absolute_error": 1.51,
+      "signed_error": 1.51
+    },
+    {
+      "player": "Jordan Mason",
+      "team": "MIN",
+      "position": "RB",
+      "projected": 7.0,
+      "actual": 8.5,
+      "absolute_error": 1.5,
+      "signed_error": -1.5
+    },
+    {
+      "player": "Kyle Williams",
+      "team": "NE",
+      "position": "WR",
+      "projected": 1.47,
+      "actual": 0.0,
+      "absolute_error": 1.47,
+      "signed_error": 1.47
+    },
+    {
+      "player": "Ja'Marr Chase",
+      "team": "CIN",
+      "position": "WR",
+      "projected": 15.45,
+      "actual": 14.0,
+      "absolute_error": 1.45,
+      "signed_error": 1.45
+    },
+    {
+      "player": "Nate Boerkircher",
+      "team": "JAX",
+      "position": "TE",
+      "projected": 0.98,
+      "actual": 2.4,
+      "absolute_error": 1.42,
+      "signed_error": -1.42
+    },
+    {
+      "player": "Bauer Sharp",
+      "team": "TB",
+      "position": "TE",
+      "projected": 2.41,
+      "actual": 1.0,
+      "absolute_error": 1.41,
+      "signed_error": 1.41
+    },
+    {
+      "player": "Oronde Gadsden II",
+      "team": "LAC",
+      "position": "TE",
+      "projected": 3.4,
+      "actual": 4.8,
+      "absolute_error": 1.4,
+      "signed_error": -1.4
+    },
+    {
+      "player": "Van Jefferson",
+      "team": "WAS",
+      "position": "WR",
+      "projected": 1.36,
+      "actual": 0.0,
+      "absolute_error": 1.36,
+      "signed_error": 1.36
+    },
+    {
+      "player": "DK Metcalf",
+      "team": "PIT",
+      "position": "WR",
+      "projected": 10.05,
+      "actual": 8.7,
+      "absolute_error": 1.35,
+      "signed_error": 1.35
+    },
+    {
+      "player": "Tyler Allgeier",
+      "team": "ARI",
+      "position": "RB",
+      "projected": 14.16,
+      "actual": 15.5,
+      "absolute_error": 1.34,
+      "signed_error": -1.34
+    },
+    {
+      "player": "Zachariah Branch",
+      "team": "ATL",
+      "position": "WR",
+      "projected": 6.56,
+      "actual": 7.9,
+      "absolute_error": 1.34,
+      "signed_error": -1.34
+    },
+    {
+      "player": "Oscar Delp",
+      "team": "NO",
+      "position": "TE",
+      "projected": 1.33,
+      "actual": 0.0,
+      "absolute_error": 1.33,
+      "signed_error": 1.33
+    },
+    {
+      "player": "Brian Robinson",
+      "team": "ATL",
+      "position": "RB",
+      "projected": 3.93,
+      "actual": 5.2,
+      "absolute_error": 1.27,
+      "signed_error": -1.27
+    },
+    {
+      "player": "Tanner Koziol",
+      "team": "JAX",
+      "position": "TE",
+      "projected": 1.26,
+      "actual": 0.0,
+      "absolute_error": 1.26,
+      "signed_error": 1.26
+    },
+    {
+      "player": "Amon-Ra St. Brown",
+      "team": "DET",
+      "position": "WR",
+      "projected": 14.15,
+      "actual": 15.4,
+      "absolute_error": 1.25,
+      "signed_error": -1.25
+    },
+    {
+      "player": "Johnny Mundt",
+      "team": "PHI",
+      "position": "TE",
+      "projected": 1.24,
+      "actual": 0.0,
+      "absolute_error": 1.24,
+      "signed_error": 1.24
+    },
+    {
+      "player": "Will Kacmarek",
+      "team": "MIA",
+      "position": "TE",
+      "projected": 1.24,
+      "actual": 0.0,
+      "absolute_error": 1.24,
+      "signed_error": 1.24
+    },
+    {
+      "player": "Ted Hurst III",
+      "team": "TB",
+      "position": "WR",
+      "projected": 8.86,
+      "actual": 10.1,
+      "absolute_error": 1.24,
+      "signed_error": -1.24
+    },
+    {
+      "player": "Kyle Pitts",
+      "team": "ATL",
+      "position": "TE",
+      "projected": 7.82,
+      "actual": 6.6,
+      "absolute_error": 1.22,
+      "signed_error": 1.22
+    },
+    {
+      "player": "Cyrus Allen",
+      "team": "KC",
+      "position": "WR",
+      "projected": 4.22,
+      "actual": 3.0,
+      "absolute_error": 1.22,
+      "signed_error": 1.22
+    },
+    {
+      "player": "KaVontae Turpin",
+      "team": "DAL",
+      "position": "WR",
+      "projected": 3.01,
+      "actual": 1.8,
+      "absolute_error": 1.21,
+      "signed_error": 1.21
+    },
+    {
+      "player": "David Njoku",
+      "team": "LAC",
+      "position": "TE",
+      "projected": 5.29,
+      "actual": 4.1,
+      "absolute_error": 1.19,
+      "signed_error": 1.19
+    },
+    {
+      "player": "Josh Downs",
+      "team": "KC",
+      "position": "WR",
+      "projected": 5.05,
+      "actual": 6.2,
+      "absolute_error": 1.15,
+      "signed_error": -1.15
+    },
+    {
+      "player": "Roman Wilson",
+      "team": "PIT",
+      "position": "WR",
+      "projected": 2.65,
+      "actual": 3.8,
+      "absolute_error": 1.15,
+      "signed_error": -1.15
+    },
+    {
+      "player": "Harrison Wallace III",
+      "team": "ARI",
+      "position": "WR",
+      "projected": 7.9,
+      "actual": 9.0,
+      "absolute_error": 1.1,
+      "signed_error": -1.1
+    },
+    {
+      "player": "Jacoby Brissett",
+      "team": "BAL",
+      "position": "QB",
+      "projected": 13.04,
+      "actual": 11.98,
+      "absolute_error": 1.06,
+      "signed_error": 1.06
+    },
+    {
+      "player": "Marvin Mims Jr.",
+      "team": "DEN",
+      "position": "WR",
+      "projected": 2.45,
+      "actual": 3.5,
+      "absolute_error": 1.05,
+      "signed_error": -1.05
+    },
+    {
+      "player": "Chris Blair",
+      "team": "ATL",
+      "position": "WR",
+      "projected": 1.95,
+      "actual": 3.0,
+      "absolute_error": 1.05,
+      "signed_error": -1.05
+    },
+    {
+      "player": "Tylan Wallace",
+      "team": "CLE",
+      "position": "WR",
+      "projected": 1.05,
+      "actual": 0.0,
+      "absolute_error": 1.05,
+      "signed_error": 1.05
+    },
+    {
+      "player": "Jared Goff",
+      "team": "DET",
+      "position": "QB",
+      "projected": 14.02,
+      "actual": 13.0,
+      "absolute_error": 1.02,
+      "signed_error": 1.02
+    },
+    {
+      "player": "Andrew Ogletree",
+      "team": "IND",
+      "position": "TE",
+      "projected": 1.02,
+      "actual": 0.0,
+      "absolute_error": 1.02,
+      "signed_error": 1.02
+    },
+    {
+      "player": "Kenneth Walker III",
+      "team": "KC",
+      "position": "RB",
+      "projected": 18.11,
+      "actual": 17.1,
+      "absolute_error": 1.01,
+      "signed_error": 1.01
+    },
+    {
+      "player": "Tutu Atwell",
+      "team": "LA",
+      "position": "WR",
+      "projected": 3.51,
+      "actual": 2.5,
+      "absolute_error": 1.01,
+      "signed_error": 1.01
+    },
+    {
+      "player": "Omarion Hampton",
+      "team": "LAC",
+      "position": "RB",
+      "projected": 9.8,
+      "actual": 10.8,
+      "absolute_error": 1.0,
+      "signed_error": -1.0
+    },
+    {
+      "player": "Tyrone Tracy Jr.",
+      "team": "NYG",
+      "position": "RB",
+      "projected": 5.8,
+      "actual": 6.8,
+      "absolute_error": 1.0,
+      "signed_error": -1.0
+    },
+    {
+      "player": "Luke Schoonmaker",
+      "team": "DAL",
+      "position": "TE",
+      "projected": 1.6,
+      "actual": 2.6,
+      "absolute_error": 1.0,
+      "signed_error": -1.0
+    },
+    {
+      "player": "Tetairoa McMillan",
+      "team": "CAR",
+      "position": "WR",
+      "projected": 20.71,
+      "actual": 21.7,
+      "absolute_error": 0.99,
+      "signed_error": -0.99
+    },
+    {
+      "player": "Eric Saubert",
+      "team": "SEA",
+      "position": "TE",
+      "projected": 0.98,
+      "actual": 0.0,
+      "absolute_error": 0.98,
+      "signed_error": 0.98
+    },
+    {
+      "player": "Chris Olave",
+      "team": "NO",
+      "position": "WR",
+      "projected": 15.98,
+      "actual": 16.9,
+      "absolute_error": 0.92,
+      "signed_error": -0.92
+    },
+    {
+      "player": "Simi Fehoko",
+      "team": "ARI",
+      "position": "WR",
+      "projected": 2.2,
+      "actual": 3.1,
+      "absolute_error": 0.9,
+      "signed_error": -0.9
+    },
+    {
+      "player": "Dohnte Meyers",
+      "team": "CIN",
+      "position": "WR",
+      "projected": 2.39,
+      "actual": 1.5,
+      "absolute_error": 0.89,
+      "signed_error": 0.89
+    },
+    {
+      "player": "Anthony Richardson",
+      "team": "IND",
+      "position": "QB",
+      "projected": 15.54,
+      "actual": 16.42,
+      "absolute_error": 0.88,
+      "signed_error": -0.88
+    },
+    {
+      "player": "RJ Harvey",
+      "team": "DEN",
+      "position": "RB",
+      "projected": 12.32,
+      "actual": 13.2,
+      "absolute_error": 0.88,
+      "signed_error": -0.88
+    },
+    {
+      "player": "KeAndre Lambert-Smith",
+      "team": "LAC",
+      "position": "WR",
+      "projected": 2.38,
+      "actual": 1.5,
+      "absolute_error": 0.88,
+      "signed_error": 0.88
+    },
+    {
+      "player": "Xavier Restrepo",
+      "team": "TEN",
+      "position": "WR",
+      "projected": 7.81,
+      "actual": 7.0,
+      "absolute_error": 0.81,
+      "signed_error": 0.81
+    },
+    {
+      "player": "Jaylen Waddle",
+      "team": "DEN",
+      "position": "WR",
+      "projected": 9.12,
+      "actual": 9.9,
+      "absolute_error": 0.78,
+      "signed_error": -0.78
+    },
+    {
+      "player": "Sione Vaki",
+      "team": "DET",
+      "position": "RB",
+      "projected": 4.94,
+      "actual": 5.7,
+      "absolute_error": 0.76,
+      "signed_error": -0.76
+    },
+    {
+      "player": "Bo Nix",
+      "team": "DEN",
+      "position": "QB",
+      "projected": 19.19,
+      "actual": 18.44,
+      "absolute_error": 0.75,
+      "signed_error": 0.75
+    },
+    {
+      "player": "Colby Parkinson",
+      "team": "LA",
+      "position": "TE",
+      "projected": 7.73,
+      "actual": 7.0,
+      "absolute_error": 0.73,
+      "signed_error": 0.73
+    },
+    {
+      "player": "Jack Endries",
+      "team": "CIN",
+      "position": "TE",
+      "projected": 2.49,
+      "actual": 3.2,
+      "absolute_error": 0.71,
+      "signed_error": -0.71
+    },
+    {
+      "player": "Ja'Tavion Sanders",
+      "team": "CAR",
+      "position": "TE",
+      "projected": 0.71,
+      "actual": 0.0,
+      "absolute_error": 0.71,
+      "signed_error": 0.71
+    },
+    {
+      "player": "Austin Ekeler",
+      "team": "WAS",
+      "position": "RB",
+      "projected": 4.2,
+      "actual": 3.5,
+      "absolute_error": 0.7,
+      "signed_error": 0.7
+    },
+    {
+      "player": "Qadir Ismail",
+      "team": "CHI",
+      "position": "TE",
+      "projected": 0.7,
+      "actual": 0.0,
+      "absolute_error": 0.7,
+      "signed_error": 0.7
+    },
+    {
+      "player": "Michael Pittman",
+      "team": "PIT",
+      "position": "WR",
+      "projected": 2.09,
+      "actual": 1.4,
+      "absolute_error": 0.69,
+      "signed_error": 0.69
+    },
+    {
+      "player": "Tony Pollard",
+      "team": "TEN",
+      "position": "RB",
+      "projected": 19.82,
+      "actual": 20.5,
+      "absolute_error": 0.68,
+      "signed_error": -0.68
+    },
+    {
+      "player": "Khalil Herbert",
+      "team": "ATL",
+      "position": "RB",
+      "projected": 2.52,
+      "actual": 3.2,
+      "absolute_error": 0.68,
+      "signed_error": -0.68
+    },
+    {
+      "player": "Baker Mayfield",
+      "team": "TB",
+      "position": "QB",
+      "projected": 14.73,
+      "actual": 14.08,
+      "absolute_error": 0.65,
+      "signed_error": 0.65
+    },
+    {
+      "player": "Harold Fannin Jr.",
+      "team": "CLE",
+      "position": "TE",
+      "projected": 11.53,
+      "actual": 10.9,
+      "absolute_error": 0.63,
+      "signed_error": 0.63
+    },
+    {
+      "player": "Kenyon Sadiq",
+      "team": "NYJ",
+      "position": "TE",
+      "projected": 6.39,
+      "actual": 7.0,
+      "absolute_error": 0.61,
+      "signed_error": -0.61
+    },
+    {
+      "player": "Dylan Sampson",
+      "team": "CLE",
+      "position": "RB",
+      "projected": 9.19,
+      "actual": 8.6,
+      "absolute_error": 0.59,
+      "signed_error": 0.59
+    },
+    {
+      "player": "Jalen Nailor",
+      "team": "LV",
+      "position": "WR",
+      "projected": 2.09,
+      "actual": 1.5,
+      "absolute_error": 0.59,
+      "signed_error": 0.59
+    },
+    {
+      "player": "Emmett Johnson",
+      "team": "KC",
+      "position": "RB",
+      "projected": 4.76,
+      "actual": 5.3,
+      "absolute_error": 0.54,
+      "signed_error": -0.54
+    },
+    {
+      "player": "Ladd McConkey",
+      "team": "LAC",
+      "position": "WR",
+      "projected": 10.73,
+      "actual": 10.2,
+      "absolute_error": 0.53,
+      "signed_error": 0.53
+    },
+    {
+      "player": "DJ Herman",
+      "team": "MIA",
+      "position": "RB",
+      "projected": 0.5,
+      "actual": 0.0,
+      "absolute_error": 0.5,
+      "signed_error": 0.5
+    },
+    {
+      "player": "Brock Wright",
+      "team": "DET",
+      "position": "TE",
+      "projected": 1.77,
+      "actual": 1.3,
+      "absolute_error": 0.47,
+      "signed_error": 0.47
+    },
+    {
+      "player": "Sam LaPorta",
+      "team": "DET",
+      "position": "TE",
+      "projected": 5.12,
+      "actual": 5.5,
+      "absolute_error": 0.38,
+      "signed_error": -0.38
+    },
+    {
+      "player": "J.J. McCarthy",
+      "team": "NYG",
+      "position": "QB",
+      "projected": 11.44,
+      "actual": 11.78,
+      "absolute_error": 0.34,
+      "signed_error": -0.34
+    },
+    {
+      "player": "Quinshon Judkins",
+      "team": "CLE",
+      "position": "RB",
+      "projected": 5.3,
+      "actual": 5.0,
+      "absolute_error": 0.3,
+      "signed_error": 0.3
+    },
+    {
+      "player": "Breece Hall",
+      "team": "NYJ",
+      "position": "RB",
+      "projected": 7.72,
+      "actual": 8.0,
+      "absolute_error": 0.28,
+      "signed_error": -0.28
+    },
+    {
+      "player": "Ty Johnson",
+      "team": "BUF",
+      "position": "RB",
+      "projected": 5.02,
+      "actual": 5.3,
+      "absolute_error": 0.28,
+      "signed_error": -0.28
+    },
+    {
+      "player": "Kyren Williams",
+      "team": "LA",
+      "position": "RB",
+      "projected": 10.87,
+      "actual": 10.6,
+      "absolute_error": 0.27,
+      "signed_error": 0.27
+    },
+    {
+      "player": "Troy Franklin",
+      "team": "DEN",
+      "position": "WR",
+      "projected": 5.97,
+      "actual": 5.7,
+      "absolute_error": 0.27,
+      "signed_error": 0.27
+    },
+    {
+      "player": "C.J. Stroud",
+      "team": "HOU",
+      "position": "QB",
+      "projected": 14.26,
+      "actual": 14.06,
+      "absolute_error": 0.2,
+      "signed_error": 0.2
+    },
+    {
+      "player": "Justin Herbert",
+      "team": "LAC",
+      "position": "QB",
+      "projected": 20.1,
+      "actual": 19.92,
+      "absolute_error": 0.18,
+      "signed_error": 0.18
+    },
+    {
+      "player": "Jayden Daniels",
+      "team": "WAS",
+      "position": "QB",
+      "projected": 13.26,
+      "actual": 13.42,
+      "absolute_error": 0.16,
+      "signed_error": -0.16
+    },
+    {
+      "player": "Rashid Shaheed",
+      "team": "SEA",
+      "position": "WR",
+      "projected": 3.85,
+      "actual": 4.0,
+      "absolute_error": 0.15,
+      "signed_error": -0.15
+    },
+    {
+      "player": "Rachaad White",
+      "team": "WAS",
+      "position": "RB",
+      "projected": 3.33,
+      "actual": 3.2,
+      "absolute_error": 0.13,
+      "signed_error": 0.13
+    },
+    {
+      "player": "Jam Miller",
+      "team": "ATL",
+      "position": "RB",
+      "projected": 0.28,
+      "actual": 0.4,
+      "absolute_error": 0.12,
+      "signed_error": -0.12
+    },
+    {
+      "player": "Mitchell Tinsley",
+      "team": "CIN",
+      "position": "WR",
+      "projected": 1.32,
+      "actual": 1.4,
+      "absolute_error": 0.08,
+      "signed_error": -0.08
+    },
+    {
+      "player": "Sam Roush",
+      "team": "CHI",
+      "position": "TE",
+      "projected": 3.44,
+      "actual": 3.5,
+      "absolute_error": 0.06,
+      "signed_error": -0.06
+    },
+    {
+      "player": "Deion Burks",
+      "team": "IND",
+      "position": "WR",
+      "projected": 1.95,
+      "actual": 2.0,
+      "absolute_error": 0.05,
+      "signed_error": -0.05
+    },
+    {
+      "player": "Tyler Higbee",
+      "team": "LA",
+      "position": "TE",
+      "projected": 4.38,
+      "actual": 4.4,
+      "absolute_error": 0.02,
+      "signed_error": -0.02
+    },
+    {
+      "player": "Kalel Mullings",
+      "team": "TEN",
+      "position": "RB",
+      "projected": 0.0,
+      "actual": 0.0,
+      "absolute_error": 0.0,
+      "signed_error": 0.0
+    }
+  ],
+  "unmatched": [
+    {
+      "player": "Andy Dalton",
+      "team": "ATL",
+      "position": "QB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Joe Milton III",
+      "team": "PHI",
+      "position": "QB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Mason Rudolph",
+      "team": "PIT",
+      "position": "QB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Quinn Ewers",
+      "team": "JAX",
+      "position": "QB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Chase Brown",
+      "team": "CIN",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Zach Charbonnet",
+      "team": "SEA",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Bucky Irving",
+      "team": "TB",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Saquon Barkley",
+      "team": "PHI",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Jawhar Jordan",
+      "team": "HOU",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Isiah Pacheco",
+      "team": "DET",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "MarShawn Lloyd",
+      "team": "GB",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Will Shipley",
+      "team": "PHI",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Davon Booth",
+      "team": "IND",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Michael Carter",
+      "team": "TEN",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Kendre Miller",
+      "team": "DAL",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "DJ Giddens",
+      "team": "IND",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Phil Mafah",
+      "team": "NYG",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "LeQuint Allen Jr.",
+      "team": "JAX",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Jerome Ford",
+      "team": "ARI",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Israel Abanikanda",
+      "team": "DAL",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Jashaun Corbin",
+      "team": "DAL",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Cody Schrader",
+      "team": "DEN",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Robert Henry Jr.",
+      "team": "WAS",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Frank Gore Jr.",
+      "team": "BUF",
+      "position": "RB",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Darren Waller",
+      "team": "CAR",
+      "position": "TE",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Pat Freiermuth",
+      "team": "PIT",
+      "position": "TE",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Marlin Klein",
+      "team": "HOU",
+      "position": "TE",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Michael Mayer",
+      "team": "LV",
+      "position": "TE",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Jake Ferguson",
+      "team": "DAL",
+      "position": "TE",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Hayden Large",
+      "team": "CHI",
+      "position": "TE",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 1
+    },
+    {
+      "player": "Jackson Meeks",
+      "team": "DET",
+      "position": "TE",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Austin Hooper",
+      "team": "ATL",
+      "position": "TE",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Carnell Tate",
+      "team": "TEN",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Drake London",
+      "team": "ATL",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Mike Evans",
+      "team": "SF",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Deebo Samuel Sr.",
+      "team": "SF",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Tank Dell",
+      "team": "HOU",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Tre Harris",
+      "team": "LAC",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Treylon Burks",
+      "team": "WAS",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Rashod Bateman",
+      "team": "BAL",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Darnell Mooney",
+      "team": "NYG",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Brandon Smith",
+      "team": "PIT",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Isaac TeSlaa",
+      "team": "DET",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Darius Cooper",
+      "team": "PHI",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Colbie Young",
+      "team": "CIN",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Chris Moore",
+      "team": "BAL",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Brandon Johnson",
+      "team": "PIT",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Tim Patrick",
+      "team": "NYJ",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Theo Wease Jr.",
+      "team": "LAC",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Justin Watson",
+      "team": "KC",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Josh Kelly",
+      "team": "HOU",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Kevin Austin Jr.",
+      "team": "NO",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Zay Jones",
+      "team": "ARI",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Lewis Bond",
+      "team": "HOU",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Marquise Brown",
+      "team": "PHI",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Ja'Seem Reed",
+      "team": "CAR",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    },
+    {
+      "player": "Jordan Hudson",
+      "team": "DAL",
+      "position": "WR",
+      "reason": "No offensive stats; participation unverified",
+      "snap_count_rows": 0
+    }
+  ],
+  "ambiguous": [],
+  "verified_zero_point_players": [
+    {
+      "player": "Kimani Vidal",
+      "team": "LAC",
+      "position": "RB",
+      "offense_snaps": 12,
+      "projected": 3.61,
+      "actual": 0.0,
+      "absolute_error": 3.61,
+      "signed_error": 3.61
+    },
+    {
+      "player": "DJ Herman",
+      "team": "MIA",
+      "position": "RB",
+      "offense_snaps": 21,
+      "projected": 0.5,
+      "actual": 0.0,
+      "absolute_error": 0.5,
+      "signed_error": 0.5
+    },
+    {
+      "player": "Eli Raridon",
+      "team": "NE",
+      "position": "TE",
+      "offense_snaps": 21,
+      "projected": 9.68,
+      "actual": 0.0,
+      "absolute_error": 9.68,
+      "signed_error": 9.68
+    },
+    {
+      "player": "Mitchell Evans",
+      "team": "CAR",
+      "position": "TE",
+      "offense_snaps": 40,
+      "projected": 4.01,
+      "actual": 0.0,
+      "absolute_error": 4.01,
+      "signed_error": 4.01
+    },
+    {
+      "player": "Jeremy Ruckert",
+      "team": "NYJ",
+      "position": "TE",
+      "offense_snaps": 31,
+      "projected": 3.5,
+      "actual": 0.0,
+      "absolute_error": 3.5,
+      "signed_error": 3.5
+    },
+    {
+      "player": "Zach Ertz",
+      "team": "PHI",
+      "position": "TE",
+      "offense_snaps": 4,
+      "projected": 3.04,
+      "actual": 0.0,
+      "absolute_error": 3.04,
+      "signed_error": 3.04
+    },
+    {
+      "player": "Theo Johnson",
+      "team": "NYG",
+      "position": "TE",
+      "offense_snaps": 11,
+      "projected": 2.14,
+      "actual": 0.0,
+      "absolute_error": 2.14,
+      "signed_error": 2.14
+    },
+    {
+      "player": "Dawson Knox",
+      "team": "BUF",
+      "position": "TE",
+      "offense_snaps": 39,
+      "projected": 2.02,
+      "actual": 0.0,
+      "absolute_error": 2.02,
+      "signed_error": 2.02
+    },
+    {
+      "player": "Tyler Conklin",
+      "team": "DET",
+      "position": "TE",
+      "offense_snaps": 17,
+      "projected": 1.98,
+      "actual": 0.0,
+      "absolute_error": 1.98,
+      "signed_error": 1.98
+    },
+    {
+      "player": "Nate Adkins",
+      "team": "DEN",
+      "position": "TE",
+      "offense_snaps": 24,
+      "projected": 1.81,
+      "actual": 0.0,
+      "absolute_error": 1.81,
+      "signed_error": 1.81
+    },
+    {
+      "player": "Elijah Higgins",
+      "team": "ARI",
+      "position": "TE",
+      "offense_snaps": 16,
+      "projected": 1.6,
+      "actual": 0.0,
+      "absolute_error": 1.6,
+      "signed_error": 1.6
+    },
+    {
+      "player": "Tanner Koziol",
+      "team": "JAX",
+      "position": "TE",
+      "offense_snaps": 9,
+      "projected": 1.26,
+      "actual": 0.0,
+      "absolute_error": 1.26,
+      "signed_error": 1.26
+    },
+    {
+      "player": "Johnny Mundt",
+      "team": "PHI",
+      "position": "TE",
+      "offense_snaps": 3,
+      "projected": 1.24,
+      "actual": 0.0,
+      "absolute_error": 1.24,
+      "signed_error": 1.24
+    },
+    {
+      "player": "Will Kacmarek",
+      "team": "MIA",
+      "position": "TE",
+      "offense_snaps": 24,
+      "projected": 1.24,
+      "actual": 0.0,
+      "absolute_error": 1.24,
+      "signed_error": 1.24
+    },
+    {
+      "player": "Eric Saubert",
+      "team": "SEA",
+      "position": "TE",
+      "offense_snaps": 44,
+      "projected": 0.98,
+      "actual": 0.0,
+      "absolute_error": 0.98,
+      "signed_error": 0.98
+    },
+    {
+      "player": "Ja'Tavion Sanders",
+      "team": "CAR",
+      "position": "TE",
+      "offense_snaps": 6,
+      "projected": 0.71,
+      "actual": 0.0,
+      "absolute_error": 0.71,
+      "signed_error": 0.71
+    },
+    {
+      "player": "Kayshon Boutte",
+      "team": "HOU",
+      "position": "WR",
+      "offense_snaps": 21,
+      "projected": 9.41,
+      "actual": 0.0,
+      "absolute_error": 9.41,
+      "signed_error": 9.41
+    },
+    {
+      "player": "Jack Bech",
+      "team": "LV",
+      "position": "WR",
+      "offense_snaps": 26,
+      "projected": 6.92,
+      "actual": 0.0,
+      "absolute_error": 6.92,
+      "signed_error": 6.92
+    },
+    {
+      "player": "Mack Hollins",
+      "team": "NE",
+      "position": "WR",
+      "offense_snaps": 29,
+      "projected": 6.14,
+      "actual": 0.0,
+      "absolute_error": 6.14,
+      "signed_error": 6.14
+    },
+    {
+      "player": "Andrei Iosivas",
+      "team": "CIN",
+      "position": "WR",
+      "offense_snaps": 26,
+      "projected": 4.33,
+      "actual": 0.0,
+      "absolute_error": 4.33,
+      "signed_error": 4.33
+    },
+    {
+      "player": "Jalen McMillan",
+      "team": "TB",
+      "position": "WR",
+      "offense_snaps": 9,
+      "projected": 4.24,
+      "actual": 0.0,
+      "absolute_error": 4.24,
+      "signed_error": 4.24
+    },
+    {
+      "player": "Brandin Cooks",
+      "team": "SF",
+      "position": "WR",
+      "offense_snaps": 14,
+      "projected": 2.86,
+      "actual": 0.0,
+      "absolute_error": 2.86,
+      "signed_error": 2.86
+    },
+    {
+      "player": "Tory Horton",
+      "team": "SEA",
+      "position": "WR",
+      "offense_snaps": 19,
+      "projected": 2.05,
+      "actual": 0.0,
+      "absolute_error": 2.05,
+      "signed_error": 2.05
+    },
+    {
+      "player": "Jalen Tolbert",
+      "team": "MIA",
+      "position": "WR",
+      "offense_snaps": 15,
+      "projected": 1.79,
+      "actual": 0.0,
+      "absolute_error": 1.79,
+      "signed_error": 1.79
+    },
+    {
+      "player": "Van Jefferson",
+      "team": "WAS",
+      "position": "WR",
+      "offense_snaps": 15,
+      "projected": 1.36,
+      "actual": 0.0,
+      "absolute_error": 1.36,
+      "signed_error": 1.36
+    }
+  ],
+  "snap_teams": [
+    "ARI",
+    "ATL",
+    "BAL",
+    "BUF",
+    "CAR",
+    "CHI",
+    "CIN",
+    "CLE",
+    "DAL",
+    "DEN",
+    "DET",
+    "GB",
+    "HOU",
+    "IND",
+    "JAX",
+    "KC",
+    "LA",
+    "LAC",
+    "LV",
+    "MIA",
+    "MIN",
+    "NE",
+    "NO",
+    "NYG",
+    "NYJ",
+    "PHI",
+    "PIT",
+    "SEA",
+    "SF",
+    "TB",
+    "TEN",
+    "WAS"
+  ],
+  "season": 2026,
+  "week": 16,
+  "projection_source": "data/audits/snapshots/2026_week16.json",
+  "actuals_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+  "source_rows": 1102,
+  "snap_rows": 1496,
+  "eligible_projections": 351,
+  "coverage_pct": 83.48,
+  "generated_at": "2026-12-29T20:54:35.740886+00:00",
+  "missing_team_results": [],
+  "status": "all projected teams have game stats"
+}
