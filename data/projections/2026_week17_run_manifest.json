@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30T23:49:12.798241+00:00",
+  "as_of": "2026-12-31T18:36:09.057545+00:00",
   "forecast_week": 17,
   "input_weeks": [
     1,
@@ -10,9 +10,9 @@
     16
   ],
   "counts": {
-    "WR": 149,
+    "WR": 147,
     "RB": 94,
-    "TE": 76,
+    "TE": 75,
     "QB": 32
   },
   "model_base": "Established structural v4 model; original Week 10 template with calendar-only bindings. No model fitting or recalibration.",
@@ -37,7 +37,7 @@
     "games.csv": "69d7c1759ee74f10528e63d8ab666943370f76d23e61ca9d575a17f5fcefe926"
   },
   "conditional_starters": {},
-  "update_note": "Wednesday injury and roster refresh. Confirmed outs and new starters are reflected. Practice notes are preliminary pending final designations. The Cincinnati and Atlanta backfields account for their returning starters.",
+  "update_note": "Thursday pregame roster and practice refresh. Confirmed unavailable players were removed. Practice participation is provisional for games awaiting final designations or inactives.",
   "baseline_as_of": "2026-12-29T21:38:27.471896+00:00",
   "injury_refresh": {
     "recomputed_teams": [
@@ -103,5 +103,76 @@
       "player_stats.parquet": "cc72a4c3262349bbeab4c8780c488eb746fca71edb3f78b46388dad25be5b9cd",
       "games.csv": "e2c443548712710576a4849b68d90e67274924a72aa789ed26d2699a9f983173"
     }
+  },
+  "injury_refresh_previous_as_of": "2026-12-30T23:49:12.798241+00:00",
+  "thursday_refresh": {
+    "recomputed_teams": [
+      "CIN",
+      "LV",
+      "PIT"
+    ],
+    "confirmed_out": [
+      [
+        "MIA",
+        "Malik Willis",
+        "Injured reserve"
+      ],
+      [
+        "NYG",
+        "J.J. McCarthy",
+        "Out, fractured thumb"
+      ],
+      [
+        "ARI",
+        "Jerome Ford",
+        "Released"
+      ],
+      [
+        "NO",
+        "Tyler Shough",
+        "Injured reserve"
+      ],
+      [
+        "TEN",
+        "David Martin-Robinson",
+        "Injured reserve"
+      ],
+      [
+        "BAL",
+        "Lamar Jackson",
+        "Out for the season"
+      ],
+      [
+        "LV",
+        "Michael Mayer",
+        "Placed on injured reserve"
+      ],
+      [
+        "CIN",
+        "Mitchell Tinsley",
+        "Waived"
+      ],
+      [
+        "PIT",
+        "Brandon Johnson",
+        "Released from practice squad"
+      ],
+      [
+        "PIT",
+        "Mason Rudolph",
+        "Out with hamstring injury"
+      ]
+    ],
+    "official_report": "https://www.nfl.com/news/nfl-week-17-injury-report-2026-season",
+    "input_sha256": {
+      "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "gameday_availability.json": "f58497df6ead0ebc3318203078fa16082f786aefe40618bb32c080efc40f5515",
+      "injuries.parquet": "042f94262eafb935e11b23e9baa1afdd37a38eb7233debd5a89f5283d04bef35",
+      "roster.parquet": "84fb080bf52f8574273c6a73b368aec3bdc1fc4c45d2da24aea21451ae8e5a9f",
+      "snaps.parquet": "4449548f67c62283521f8116e7dce9c2a845f4e0082eb57d54ee04c879d394f0",
+      "player_stats.parquet": "ce607dc8c65592f8ca18a1c430fb76bb8ea6e8c161bd3ae8dee4e0d060b4e31d",
+      "games.csv": "722edcafc7a11e44097aec843d99bf65439d58bcfda8ee328fa45a989a2008d2"
+    },
+    "bound_model_sha256": "d9f1d88a5616060b12334c75b3a73a9c171d7f0fa6f6ef131f353a8a096dd9fc"
   }
 }
