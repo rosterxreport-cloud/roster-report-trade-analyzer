@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T21:38:27.471896+00:00",
+  "as_of": "2026-12-30T23:49:12.798241+00:00",
   "forecast_week": 17,
   "input_weeks": [
     1,
@@ -11,7 +11,7 @@
   ],
   "counts": {
     "WR": 149,
-    "RB": 95,
+    "RB": 94,
     "TE": 76,
     "QB": 32
   },
@@ -37,5 +37,71 @@
     "games.csv": "69d7c1759ee74f10528e63d8ab666943370f76d23e61ca9d575a17f5fcefe926"
   },
   "conditional_starters": {},
-  "update_note": "Preliminary weekly forecast using completed prior-week stats and current roster/injury data. No previous-week game-day overrides inherited; final availability remains subject to updates."
+  "update_note": "Wednesday injury and roster refresh. Confirmed outs and new starters are reflected. Practice notes are preliminary pending final designations. The Cincinnati and Atlanta backfields account for their returning starters.",
+  "baseline_as_of": "2026-12-29T21:38:27.471896+00:00",
+  "injury_refresh": {
+    "recomputed_teams": [
+      "ARI",
+      "ATL",
+      "CIN",
+      "MIA",
+      "NYG"
+    ],
+    "confirmed_out": [
+      [
+        "MIA",
+        "Malik Willis",
+        "Injured reserve"
+      ],
+      [
+        "NYG",
+        "J.J. McCarthy",
+        "Out, fractured thumb"
+      ],
+      [
+        "ARI",
+        "Jerome Ford",
+        "Released"
+      ],
+      [
+        "NO",
+        "Tyler Shough",
+        "Injured reserve"
+      ],
+      [
+        "TEN",
+        "David Martin-Robinson",
+        "Injured reserve"
+      ],
+      [
+        "BAL",
+        "Lamar Jackson",
+        "Out for the season"
+      ]
+    ],
+    "updated_qb_starters": {
+      "MIA": "Kyle McCord",
+      "NYG": "Jameis Winston"
+    },
+    "returning_backfield_recent_games": {
+      "CIN": [
+        "Chase Brown",
+        2
+      ],
+      "ATL": [
+        "Bijan Robinson",
+        3
+      ]
+    },
+    "bound_model_sha256": "77ad036f07611137bb7efd260075f7a8f6641c29bd8978cabb5953900028e646",
+    "input_sha256": {
+      "returning_player_profiles.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "gameday_availability.json": "f9c61b88de186e8a4adc0c28b841d2095ae6dbe6ff14a567319713e0d6cb6b32",
+      "injuries.parquet": "6663e172febd48f7d228fb1aeeda2343574e5c23f0908b20a88d8c2ce931a02a",
+      "roster.parquet": "2af2a9e5a4dc6217d982e5ef20bff434307b4213ece58d9b8ffcf3ad0ce49d5c",
+      "snaps.parquet": "4449548f67c62283521f8116e7dce9c2a845f4e0082eb57d54ee04c879d394f0",
+      "player_stats.parquet": "cc72a4c3262349bbeab4c8780c488eb746fca71edb3f78b46388dad25be5b9cd",
+      "games.csv": "e2c443548712710576a4849b68d90e67274924a72aa789ed26d2699a9f983173"
+    }
+  }
 }

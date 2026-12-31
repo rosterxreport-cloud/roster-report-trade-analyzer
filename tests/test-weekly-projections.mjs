@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {points,selectPlayers,pageRows,statline,conditionalNotes} from '../projections/model.mjs';
+import {points,selectPlayers,pageRows,statline} from '../projections/model.mjs';
 const data=JSON.parse(fs.readFileSync(new URL('../data/weekly-projections.json',import.meta.url)));
 test('source snapshot covers every position with unique finite rows',()=>{
  assert.equal(data.players.length,Object.values(data.counts).reduce((a,b)=>a+b,0));
@@ -28,6 +28,47 @@ test('numeric sorting and scoring reranking do not mutate source records',()=>{
 test('full statlines retain RB rushing and receiving, QB passing and rushing',()=>{
  assert.match(statline(data.players.find(p=>p.Position==='RB')),/carries.*rush yds.*rush TD\nt.*|carries.*rush yds.*rush TD\n.*targets.*catches.*rec yds/s);
  assert.match(statline(data.players.find(p=>p.Position==='QB')),/pass yds.*pass TD.*INT\n.*carries/);
+});
+
+test('the interactive position filter shows all matching players by default',async t=>{
+ const nodes=new Map();
+ const element=id=>{
+  if(!nodes.has(id))nodes.set(id,{
+   addEventListener(event,handler){this[event]=handler;},
+   add(){},
+  });
+  return nodes.get(id);
+ };
+ const mockDocument={getElementById:element};
+ const originalDocument=globalThis.document;
+ const originalOption=globalThis.Option;
+ globalThis.document=mockDocument;
+ globalThis.Option=class {};
+ t.after(()=>{
+  if(originalDocument===undefined)delete globalThis.document;
+  else globalThis.document=originalDocument;
+  if(originalOption===undefined)delete globalThis.Option;
+  else globalThis.Option=originalOption;
+ });
+ t.mock.method(globalThis,'fetch',async()=>({ok:true,json:async()=>data}));
+ await import('../projections/projections.mjs');
+ await new Promise(resolve=>setImmediate(resolve));
+
+ const rowCount=()=>[...element('rows').innerHTML.matchAll(/<tr>/g)].length;
+ assert.equal(rowCount(),30);
+ element('position').change({target:{value:'WR'}});
+ const wrs=selectPlayers(data.players,{position:'WR'});
+ assert.equal(rowCount(),wrs.length);
+ assert.equal(element('next').disabled,true);
+ assert.equal(element('resultCount').textContent,`Showing 1–${wrs.length} of ${wrs.length} WR players`);
+
+ element('pageSize').change({target:{value:'15'}});
+ assert.equal(rowCount(),15);
+ assert.equal(element('next').disabled,false);
+ element('next').click();
+ assert.equal(element('resultCount').textContent,`Showing 16–30 of ${wrs.length} WR players`);
+ element('pageSize').change({target:{value:'all'}});
+ assert.equal(rowCount(),wrs.length);
 });
 
 test('conditional notes support both published object and array formats without numeric labels',()=>{

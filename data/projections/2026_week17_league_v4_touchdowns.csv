@@ -11,6 +11,7 @@ George Pickens,DAL,NYG,WR,0.0,0.797,0.798
 Pat Bryant,DEN,NE,WR,0.0,0.748,0.748
 Rome Odunze,CHI,DET,WR,0.002,0.735,0.738
 Tony Pollard,TEN,PIT,RB,0.561,0.124,0.685
+Isaiah Likely,NYG,DAL,TE,0.0,0.651,0.651
 Josh Allen,BUF,MIA,QB,0.633,0.0,0.633
 Jonathan Taylor,IND,CLE,RB,0.478,0.155,0.632
 Tee Higgins,CIN,BAL,WR,0.002,0.625,0.627
@@ -26,18 +27,18 @@ Christian McCaffrey,SF,PHI,RB,0.273,0.268,0.541
 George Kittle,SF,PHI,TE,0.0,0.535,0.535
 Ja'Marr Chase,CIN,BAL,WR,0.002,0.532,0.534
 Josh Jacobs,GB,HOU,RB,0.475,0.05,0.525
-Isaiah Likely,NYG,DAL,TE,0.0,0.524,0.524
 Jakobi Meyers,JAX,WAS,WR,0.002,0.519,0.521
 Tetairoa McMillan,CAR,SEA,WR,0.003,0.51,0.514
 Zach Charbonnet,SEA,CAR,RB,0.274,0.237,0.511
-Samaje Perine,CIN,BAL,RB,0.312,0.191,0.504
 Marvin Harrison Jr.,HOU,GB,WR,0.002,0.492,0.494
 Audric Estime,NO,ATL,RB,0.487,0.005,0.491
 Jacory Croskey-Merritt,WAS,JAX,RB,0.478,0.005,0.483
 Darren Waller,CAR,SEA,TE,0.0,0.477,0.477
 Dalton Kincaid,BUF,MIA,TE,0.0,0.47,0.47
-Tyler Allgeier,ARI,LV,RB,0.403,0.065,0.468
+Chase Brown,CIN,BAL,RB,0.431,0.038,0.469
 Christian Watson,GB,HOU,WR,0.002,0.465,0.467
+Tyler Allgeier,ARI,LV,RB,0.402,0.065,0.467
+Bijan Robinson,ATL,NO,RB,0.284,0.17,0.455
 Omarion Hampton,LAC,KC,RB,0.446,0.008,0.454
 Tre Tucker,LV,ARI,WR,0.001,0.443,0.444
 D'Andre Swift,CHI,DET,RB,0.394,0.039,0.433
@@ -55,7 +56,6 @@ Eli Raridon,NE,DEN,TE,0.0,0.387,0.387
 Jalen Coker,CAR,SEA,WR,0.001,0.386,0.386
 Travis Etienne,NO,ATL,RB,0.374,0.01,0.384
 Chris Brooks,GB,HOU,RB,0.041,0.342,0.382
-Bijan Robinson,ATL,NO,RB,0.21,0.17,0.38
 Tank Bigsby,PHI,SF,RB,0.367,0.003,0.37
 Kayshon Boutte,HOU,GB,WR,0.002,0.367,0.369
 Javonte Williams,DAL,NYG,RB,0.233,0.129,0.362
@@ -63,28 +63,31 @@ Garrett Wilson,NYJ,MIN,WR,0.004,0.355,0.359
 Tyler Warren,IND,CLE,TE,0.0,0.356,0.357
 Justin Jefferson,MIN,NYJ,WR,0.0,0.355,0.355
 Bucky Irving,TB,LA,RB,0.152,0.203,0.355
-Drake London,ATL,NO,WR,0.0,0.348,0.348
+Samaje Perine,CIN,BAL,RB,0.163,0.191,0.354
 Rhamondre Stevenson,NE,DEN,RB,0.31,0.038,0.348
+Drake London,ATL,NO,WR,0.0,0.348,0.348
 Brevyn Spann-Ford,DAL,NYG,TE,0.0,0.346,0.346
 Justice Hill,BAL,CIN,RB,0.323,0.019,0.342
 Quentin Johnston,LAC,KC,WR,0.0,0.34,0.341
+Cam Skattebo,NYG,DAL,RB,0.328,0.012,0.341
 Dak Prescott,DAL,NYG,QB,0.337,0.0,0.337
+Kevin Coleman Jr.,MIA,BUF,WR,0.002,0.335,0.337
 Juwan Johnson,NO,ATL,TE,0.0,0.336,0.336
 Cooper Kupp,SEA,CAR,WR,0.002,0.333,0.336
-Cam Skattebo,NYG,DAL,RB,0.321,0.01,0.331
 Alvin Kamara,NO,ATL,RB,0.048,0.282,0.33
 Breece Hall,NYJ,MIN,RB,0.304,0.022,0.326
 Mike Gesicki,CIN,BAL,TE,0.0,0.325,0.325
+Malik Nabers,NYG,DAL,WR,0.002,0.322,0.324
 Emanuel Wilson,SEA,CAR,RB,0.313,0.008,0.321
-Kaytron Allen,MIA,BUF,RB,0.317,0.003,0.32
 Kyren Williams,LA,TB,RB,0.118,0.201,0.319
+Kaytron Allen,MIA,BUF,RB,0.313,0.004,0.317
+Tyrone Tracy Jr.,NYG,DAL,RB,0.281,0.035,0.316
 Savion Williams,GB,HOU,WR,0.002,0.31,0.313
 Cam Ward,TEN,PIT,QB,0.309,0.0,0.309
 Elic Ayomanor,TEN,PIT,WR,0.001,0.307,0.308
-Reggie Virgil,ARI,LV,WR,0.002,0.305,0.306
-Tyrone Tracy Jr.,NYG,DAL,RB,0.274,0.028,0.302
+Reggie Virgil,ARI,LV,WR,0.002,0.305,0.307
 Omar Cooper Jr.,NYJ,MIN,WR,0.004,0.299,0.302
-Chase Brown,CIN,BAL,RB,0.256,0.038,0.294
+Jameis Winston,NYG,DAL,QB,0.298,0.0,0.298
 Jaylen Warren,PIT,TEN,RB,0.281,0.011,0.292
 Aaron Jones,MIN,NYJ,RB,0.222,0.066,0.288
 Fernando Mendoza,LV,ARI,QB,0.288,0.0,0.288
@@ -98,7 +101,6 @@ Jordan Mason,MIN,NYJ,RB,0.262,0.008,0.269
 Jordan Love,GB,HOU,QB,0.267,0.0,0.267
 Keon Coleman,BUF,MIA,WR,0.002,0.265,0.267
 John Metchie III,CAR,SEA,WR,0.003,0.258,0.261
-Malik Nabers,NYG,DAL,WR,0.001,0.259,0.26
 Marlin Klein,HOU,GB,TE,0.0,0.254,0.254
 Woody Marks,HOU,GB,RB,0.239,0.013,0.252
 J.K. Dobbins,JAX,WAS,RB,0.246,0.004,0.25
@@ -108,7 +110,6 @@ Jordan Addison,MIN,NYJ,WR,0.003,0.241,0.244
 Jaylen Waddle,DEN,NE,WR,0.001,0.239,0.24
 Justin Herbert,LAC,KC,QB,0.236,0.0,0.236
 RJ Harvey,DEN,NE,RB,0.121,0.114,0.234
-Kevin Coleman Jr.,MIA,BUF,WR,0.002,0.229,0.231
 Foster Moreau,HOU,GB,TE,0.0,0.228,0.228
 Kaelon Black,SF,PHI,RB,0.223,0.003,0.227
 Zavion Thomas,CHI,DET,WR,0.0,0.223,0.223
@@ -127,34 +128,34 @@ Zay Flowers,BAL,CIN,WR,0.002,0.189,0.191
 Rico Dowdle,PIT,TEN,RB,0.18,0.009,0.189
 Jameson Williams,DET,CHI,WR,0.052,0.136,0.188
 Dylan Sampson,CLE,IND,RB,0.166,0.02,0.185
-Jaylen Wright,MIA,BUF,RB,0.178,0.004,0.182
 Jawhar Jordan,HOU,GB,RB,0.177,0.005,0.182
+Jaylen Wright,MIA,BUF,RB,0.176,0.006,0.182
 AJ Dillon,PHI,SF,RB,0.171,0.009,0.18
 Mike Washington Jr.,LV,ARI,RB,0.176,0.002,0.179
-Jeremiyah Love,ARI,LV,RB,0.15,0.029,0.178
 Amon-Ra St. Brown,DET,CHI,WR,0.0,0.178,0.178
+Jeremiyah Love,ARI,LV,RB,0.149,0.029,0.178
 Charlie Kolar,LAC,KC,TE,0.0,0.172,0.172
 Tyrell Shavers,BUF,MIA,WR,0.002,0.169,0.171
 Jerry Jeudy,CLE,IND,WR,0.002,0.168,0.17
 KaVontae Turpin,DAL,NYG,WR,0.035,0.136,0.17
 Devaughn Vele,NO,ATL,WR,0.002,0.168,0.17
 Konata Mumpfield,LA,TB,WR,0.001,0.167,0.168
+Kyle McCord,MIA,BUF,QB,0.168,0.0,0.168
 Jack Bech,LV,ARI,WR,0.002,0.165,0.167
 Harrison Wallace III,ARI,LV,WR,0.001,0.165,0.167
 Jayden Daniels,WAS,JAX,QB,0.165,0.0,0.165
 Ladd McConkey,LAC,KC,WR,0.002,0.162,0.164
 Rashod Bateman,BAL,CIN,WR,0.003,0.159,0.162
 Baker Mayfield,TB,LA,QB,0.16,0.0,0.16
-Ollie Gordon II,MIA,BUF,RB,0.145,0.012,0.157
+Ollie Gordon II,MIA,BUF,RB,0.143,0.017,0.16
 Trey McBride,ARI,LV,TE,0.0,0.156,0.156
 Oronde Gadsden II,LAC,KC,TE,0.0,0.155,0.155
 Kyle Pitts,ATL,NO,TE,0.0,0.152,0.152
-Brian Robinson,ATL,NO,RB,0.144,0.006,0.15
 Cade Otton,TB,LA,TE,0.0,0.149,0.149
 Derius Davis,LAC,KC,WR,0.001,0.146,0.147
 Cyrus Allen,KC,LAC,WR,0.003,0.144,0.146
+Caleb Douglas,MIA,BUF,WR,0.002,0.143,0.145
 Mason Taylor,NYJ,MIN,TE,0.0,0.142,0.142
-Malik Willis,MIA,BUF,QB,0.141,0.0,0.141
 Austin Ekeler,WAS,JAX,RB,0.133,0.007,0.139
 Bryce Young,CAR,SEA,QB,0.139,0.0,0.139
 Jahan Dotson,ATL,NO,WR,0.001,0.137,0.138
@@ -183,7 +184,6 @@ Pat Freiermuth,PIT,TEN,TE,0.009,0.096,0.105
 Seth McGowan,IND,CLE,RB,0.1,0.003,0.103
 Bo Nix,DEN,NE,QB,0.102,0.0,0.102
 Anthony Gould,IND,CLE,WR,0.001,0.099,0.1
-Caleb Douglas,MIA,BUF,WR,0.002,0.098,0.099
 Mitchell Evans,CAR,SEA,TE,0.0,0.096,0.096
 Shedeur Sanders,CLE,IND,QB,0.094,0.0,0.094
 AJ Barner,SEA,CAR,TE,0.079,0.015,0.094
@@ -191,11 +191,13 @@ Jordyn Tyson,NO,ATL,WR,0.0,0.093,0.093
 Colbie Young,CIN,BAL,WR,0.001,0.09,0.092
 Will Howard,PIT,TEN,QB,0.091,0.0,0.091
 Efton Chism III,NE,DEN,WR,0.0,0.091,0.091
-Carson Beck,ARI,LV,QB,0.09,0.0,0.09
 Tyler Goodson,DAL,NYG,RB,0.085,0.005,0.09
+Carson Beck,ARI,LV,QB,0.09,0.0,0.09
 Jared Goff,DET,CHI,QB,0.089,0.0,0.089
 Xavier Smith,LA,TB,WR,0.058,0.031,0.089
+Chris Bell,MIA,BUF,WR,0.002,0.085,0.087
 Noah Fant,NO,ATL,TE,0.0,0.085,0.085
+Brian Robinson,ATL,NO,RB,0.076,0.006,0.082
 Sione Vaki,DET,CHI,RB,0.073,0.007,0.081
 Deebo Samuel Sr.,SF,PHI,WR,0.031,0.047,0.078
 KC Concepcion,CLE,IND,WR,0.002,0.075,0.077
@@ -206,22 +208,20 @@ Ian Thomas,LV,ARI,TE,0.0,0.067,0.067
 Quinshon Judkins,CLE,IND,RB,0.055,0.011,0.066
 Will Shipley,PHI,SF,RB,0.061,0.003,0.064
 Brandin Cooks,SF,PHI,WR,0.002,0.058,0.06
-Chris Bell,MIA,BUF,WR,0.002,0.058,0.06
-J.J. McCarthy,NYG,DAL,QB,0.06,0.0,0.06
 Romeo Doubs,NE,DEN,WR,0.002,0.056,0.058
 Mack Hollins,NE,DEN,WR,0.002,0.056,0.058
+Malachi Fields,NYG,DAL,WR,0.002,0.056,0.058
 Chris Rodriguez Jr.,JAX,WAS,RB,0.054,0.003,0.057
 Cade Klubnik,NYJ,MIN,QB,0.057,0.0,0.057
 Myles Price,MIN,NYJ,WR,0.002,0.054,0.056
 Joe Mixon,SEA,CAR,RB,0.051,0.005,0.056
 Daniel Jones,ATL,NO,QB,0.055,0.0,0.055
 Josh Williams,TB,LA,RB,0.043,0.011,0.054
+Greg Dulcich,MIA,BUF,TE,0.0,0.054,0.054
 Keenan Allen,SF,PHI,WR,0.002,0.05,0.053
 Mike Evans,SF,PHI,WR,0.002,0.05,0.052
 Ben Sinnott,WAS,JAX,TE,0.0,0.05,0.05
-Malachi Fields,NYG,DAL,WR,0.002,0.045,0.047
 Tanner McKee,PHI,SF,QB,0.046,0.0,0.046
-Tahj Brooks,CIN,BAL,RB,0.043,0.001,0.044
 Dalton Schultz,HOU,GB,TE,0.0,0.043,0.043
 Nate Adkins,DEN,NE,TE,0.0,0.041,0.041
 Tommy DeVito,NE,DEN,QB,0.041,0.0,0.041
@@ -231,9 +231,7 @@ Sam LaPorta,DET,CHI,TE,0.0,0.04,0.04
 Max Hurleman,PIT,TEN,WR,0.003,0.036,0.039
 Xavier Worthy,KC,LAC,WR,0.003,0.035,0.038
 Sam Darnold,SEA,CAR,QB,0.038,0.0,0.038
-Greg Dulcich,MIA,BUF,TE,0.0,0.037,0.037
 Van Jefferson,WAS,JAX,WR,0.002,0.033,0.035
-Kendall Milton,CIN,BAL,RB,0.029,0.005,0.034
 Courtland Sutton,DEN,NE,WR,0.002,0.032,0.033
 Matthew Stafford,LA,TB,QB,0.032,0.0,0.032
 Xavier Restrepo,TEN,PIT,WR,0.002,0.029,0.032
@@ -242,14 +240,16 @@ Ty Johnson,BUF,MIA,RB,0.015,0.015,0.03
 DK Metcalf,PIT,TEN,WR,0.0,0.03,0.03
 Calvin Ridley,TEN,PIT,WR,0.002,0.028,0.03
 Demarcus Robinson,SF,PHI,WR,0.002,0.027,0.03
-Simi Fehoko,ARI,LV,WR,0.0,0.029,0.029
+Simi Fehoko,ARI,LV,WR,0.001,0.029,0.029
 Brian Thomas Jr.,JAX,WAS,WR,0.002,0.025,0.027
 Ja'Kobi Lane,BAL,CIN,WR,0.003,0.024,0.027
 Colby Parkinson,LA,TB,TE,0.0,0.026,0.026
 Tyler Higbee,LA,TB,TE,0.0,0.026,0.026
+Tahj Brooks,CIN,BAL,RB,0.024,0.001,0.026
 Jeremy Ruckert,NYJ,MIN,TE,0.0,0.025,0.025
 Chris Godwin Jr.,TB,LA,WR,0.001,0.023,0.025
 Tre Harris,LAC,KC,WR,0.002,0.023,0.025
+Jalen Tolbert,MIA,BUF,WR,0.002,0.023,0.025
 Drew Sample,CIN,BAL,TE,0.0,0.023,0.023
 Brenton Strange,JAX,WAS,TE,0.001,0.021,0.022
 Jalen Nailor,LV,ARI,WR,0.002,0.019,0.021
@@ -266,20 +266,17 @@ Tank Dell,HOU,GB,WR,0.001,0.018,0.019
 Germie Bernard,PIT,TEN,WR,0.001,0.017,0.018
 David Njoku,LAC,KC,TE,0.0,0.018,0.018
 Jordan Watkins,SF,PHI,WR,0.002,0.016,0.018
-Jalen Tolbert,MIA,BUF,WR,0.002,0.016,0.017
 Daniel Bellinger,TEN,PIT,TE,0.0,0.017,0.017
 DeMario Douglas,NE,DEN,WR,0.0,0.016,0.017
+Darnell Mooney,NYG,DAL,WR,0.001,0.017,0.017
 Chig Okonkwo,WAS,JAX,TE,0.0,0.015,0.015
-Dohnte Meyers,CIN,BAL,WR,0.002,0.013,0.015
 Tutu Atwell,LA,TB,WR,0.002,0.012,0.015
 Ashton Dulin,IND,CLE,WR,0.002,0.013,0.015
 Rashid Shaheed,SEA,CAR,WR,0.003,0.011,0.015
+Dohnte Meyers,CIN,BAL,WR,0.002,0.013,0.015
 Kyle Williams,NE,DEN,WR,0.001,0.013,0.014
-Andrei Iosivas,CIN,BAL,WR,0.002,0.012,0.014
-Darnell Mooney,NYG,DAL,WR,0.001,0.013,0.014
-Jam Miller,ATL,NO,RB,0.013,0.001,0.014
 Jashaun Corbin,DAL,NYG,RB,0.012,0.001,0.014
-Evan Hull,ARI,LV,RB,0.012,0.002,0.013
+Andrei Iosivas,CIN,BAL,WR,0.002,0.012,0.014
 Tory Horton,SEA,CAR,WR,0.002,0.011,0.013
 Matthew Hibner,BAL,CIN,TE,0.0,0.013,0.013
 Dawson Knox,BUF,MIA,TE,0.0,0.013,0.013
@@ -287,35 +284,36 @@ Kimani Vidal,LAC,KC,RB,0.0,0.013,0.013
 CJ Daniels,LA,TB,WR,0.002,0.01,0.013
 Nate Boerkircher,JAX,WAS,TE,0.0,0.013,0.013
 Jonnu Smith,GB,HOU,TE,0.0,0.013,0.013
+Evan Hull,ARI,LV,RB,0.011,0.002,0.013
 Noah Gray,KC,LAC,TE,0.0,0.012,0.012
 KeAndre Lambert-Smith,LAC,KC,WR,0.002,0.01,0.012
 Tez Johnson,TB,LA,WR,0.001,0.01,0.012
-Charlie Woerner,ATL,NO,TE,0.0,0.011,0.011
 Brandon Smith,PIT,TEN,WR,0.003,0.009,0.011
 Roman Wilson,PIT,TEN,WR,0.003,0.008,0.011
+Charlie Woerner,ATL,NO,TE,0.0,0.011,0.011
 Xavier Gipson,NYG,DAL,WR,0.008,0.003,0.011
 Sam Roush,CHI,DET,TE,0.0,0.01,0.01
-Olamide Zaccheaus,ATL,NO,WR,0.001,0.009,0.01
 Cody White,MIN,NYJ,WR,0.002,0.008,0.01
 Michael Pittman,PIT,TEN,WR,0.003,0.008,0.01
 Theo Wease Jr.,LAC,KC,WR,0.002,0.008,0.01
 MarShawn Lloyd,GB,HOU,RB,0.0,0.01,0.01
 Dallas Goedert,PHI,SF,TE,0.0,0.009,0.01
 Dylan Laube,LV,ARI,RB,0.007,0.003,0.01
-Chris Blair,ATL,NO,WR,0.001,0.009,0.01
 Zach Ertz,PHI,SF,TE,0.0,0.01,0.01
+Olamide Zaccheaus,ATL,NO,WR,0.001,0.009,0.01
+Will Kacmarek,MIA,BUF,TE,0.0,0.01,0.01
+Chris Blair,ATL,NO,WR,0.001,0.009,0.01
 Tim Patrick,NYJ,MIN,WR,0.004,0.006,0.009
 Darnell Washington,PIT,TEN,TE,0.0,0.009,0.009
 Brycen Tremayne,CAR,SEA,WR,0.003,0.005,0.008
 Tylan Wallace,CLE,IND,WR,0.002,0.007,0.008
 Khalil Herbert,ATL,NO,RB,0.0,0.008,0.008
-Jack Endries,CIN,BAL,TE,0.0,0.008,0.008
 Zay Jones,ARI,LV,WR,0.001,0.007,0.008
+Jack Endries,CIN,BAL,TE,0.0,0.008,0.008
 Mitchell Tinsley,CIN,BAL,WR,0.002,0.006,0.008
 Lewis Bond,HOU,GB,WR,0.002,0.005,0.007
 Justin Watson,KC,LAC,WR,0.003,0.005,0.007
 Brandon Johnson,PIT,TEN,WR,0.003,0.005,0.007
-Elijah Higgins,ARI,LV,TE,0.0,0.007,0.007
 Deion Burks,IND,CLE,WR,0.0,0.007,0.007
 Ben Yurosek,MIN,NYJ,TE,0.0,0.007,0.007
 Ja'Seem Reed,CAR,SEA,WR,0.003,0.004,0.007
@@ -323,7 +321,8 @@ Mark Redman,GB,HOU,TE,0.0,0.007,0.007
 Malachi Corley,CLE,IND,WR,0.002,0.005,0.007
 Eli Stowers,PHI,SF,TE,0.0,0.007,0.007
 Andrew Ogletree,IND,CLE,TE,0.0,0.007,0.007
-Will Kacmarek,MIA,BUF,TE,0.0,0.007,0.007
+Elijah Higgins,ARI,LV,TE,0.0,0.007,0.007
+DJ Herman,MIA,BUF,RB,0.0,0.007,0.007
 Bauer Sharp,TB,LA,TE,0.0,0.006,0.006
 Jaden Bradley,WAS,JAX,WR,0.002,0.004,0.006
 Elijah Moore,PHI,SF,WR,0.002,0.004,0.006
@@ -334,20 +333,20 @@ Michael Carter,TEN,PIT,RB,0.0,0.006,0.006
 Brock Wright,DET,CHI,TE,0.0,0.006,0.006
 Josh Kelly,HOU,GB,WR,0.002,0.004,0.006
 Davon Booth,IND,CLE,RB,0.0,0.005,0.005
-Austin Hooper,ATL,NO,TE,0.0,0.005,0.005
 Eric Saubert,SEA,CAR,TE,0.0,0.005,0.005
 Tyler Conklin,DET,CHI,TE,0.0,0.005,0.005
 Ja'Tavion Sanders,CAR,SEA,TE,0.0,0.005,0.005
+Kendall Milton,CIN,BAL,RB,0.0,0.005,0.005
+Austin Hooper,ATL,NO,TE,0.0,0.005,0.005
 Antwane Wells Jr.,ATL,NO,WR,0.001,0.004,0.005
-DJ Herman,MIA,BUF,RB,0.0,0.005,0.005
 Jackson Meeks,DET,CHI,TE,0.0,0.004,0.004
 Oscar Delp,NO,ATL,TE,0.0,0.004,0.004
 Johnny Mundt,PHI,SF,TE,0.0,0.004,0.004
 Israel Abanikanda,DAL,NYG,RB,0.0,0.003,0.003
 Marquise Brown,PHI,SF,WR,0.001,0.001,0.003
-Phil Mafah,NYG,DAL,RB,0.0,0.0,0.0
+Jam Miller,ATL,NO,RB,0.0,0.001,0.001
 Frank Gore Jr.,BUF,MIA,RB,0.0,0.0,0.0
 Kendre Miller,DAL,NYG,RB,0.0,0.0,0.0
 Cody Schrader,DEN,NE,RB,0.0,0.0,0.0
-Jerome Ford,ARI,LV,RB,0.0,0.0,0.0
 Robert Henry Jr.,WAS,JAX,RB,0.0,0.0,0.0
+Phil Mafah,NYG,DAL,RB,0.0,0.0,0.0
