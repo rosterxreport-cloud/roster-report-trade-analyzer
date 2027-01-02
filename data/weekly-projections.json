@@ -1,10 +1,10 @@
 {
   "season": 2026,
   "week": 17,
-  "updatedAt": "2027-01-02T05:42:19.159795+00:00",
+  "updatedAt": "2027-01-02T18:15:59.245390+00:00",
   "throughWeek": 16,
   "status": "Preliminary",
-  "updateNote": "Friday injury refresh for the remaining 15 games. Official outs and doubtful players were removed. Thursday forecasts are preserved. Check game-day inactives for questionable players.",
+  "updateNote": "Saturday morning injury update. Josh Jacobs and Geno Smith are game-time decisions. Woody Marks returned to practice, and Tank Dell missed the open portion of practice. Lines for questionable players assume they play unless marked conditional. Check official inactives before kickoff. Thursday forecasts are preserved.",
   "source": "data/projections/2026_week17_league_v4_full.csv",
   "conditionalStarters": {
     "NYJ": "Cade Klubnik (if Geno Smith does not start)",
@@ -611,7 +611,7 @@
       "Standard": 12.16,
       "Half_PPR": 12.16,
       "PPR": 12.16,
-      "note": "Projected starter only if Geno Smith (questionable) is inactive or does not start. Check before kickoff.",
+      "note": "Geno Smith (knee) is a game-time decision Sunday. Klubnik's projection applies only if Smith does not start.",
       "starterNote": "Cade Klubnik (if Geno Smith does not start)",
       "snapStatus": "matched"
     },
@@ -1209,7 +1209,7 @@
       "Standard": 10.08,
       "Half_PPR": 11.1,
       "PPR": 12.12,
-      "note": "",
+      "note": "Monday game-time decision (quad) after missing practice all week. This line assumes he plays. Chris Brooks is next in line if Jacobs sits.",
       "starterNote": "",
       "snapStatus": "matched"
     },
@@ -1462,7 +1462,7 @@
       "Standard": 8.65,
       "Half_PPR": 9.07,
       "PPR": 9.48,
-      "note": "",
+      "note": "Questionable (illness). Returned to limited practice Friday and is on track to play per coach Kellen Moore.",
       "starterNote": "",
       "snapStatus": "matched"
     },
@@ -1554,7 +1554,7 @@
       "Standard": 6.69,
       "Half_PPR": 7.57,
       "PPR": 8.46,
-      "note": "",
+      "note": "Returned to practice Saturday (ankle) after missing Thursday and Friday. This line assumes he plays Monday.",
       "starterNote": "",
       "snapStatus": "matched"
     },
@@ -1761,7 +1761,7 @@
       "Standard": 5.02,
       "Half_PPR": 6.05,
       "PPR": 7.08,
-      "note": "",
+      "note": "This line assumes Josh Jacobs plays. Brooks is next in line if Jacobs sits Monday.",
       "starterNote": "",
       "snapStatus": "matched"
     },
@@ -2083,7 +2083,7 @@
       "Standard": 3.08,
       "Half_PPR": 3.63,
       "PPR": 4.18,
-      "note": "",
+      "note": "This line assumes Woody Marks plays. Demercado is next in line if Marks sits Monday.",
       "starterNote": "",
       "snapStatus": "matched"
     },
@@ -2428,7 +2428,7 @@
       "Standard": 0.87,
       "Half_PPR": 1.47,
       "PPR": 2.07,
-      "note": "Questionable on the official Week 17 injury report.",
+      "note": "Questionable (shoulder). This line assumes he plays Saturday.",
       "starterNote": "",
       "snapStatus": "unmatched"
     },
@@ -5625,7 +5625,7 @@
       "Standard": 4.01,
       "Half_PPR": 5.53,
       "PPR": 7.04,
-      "note": "Questionable on the official Week 17 injury report.",
+      "note": "Questionable (illness). Returned to limited practice Thursday after missing two sessions. This line assumes he plays Saturday.",
       "starterNote": "",
       "snapStatus": "matched"
     },
@@ -5694,7 +5694,7 @@
       "Standard": 3.23,
       "Half_PPR": 4.91,
       "PPR": 6.59,
-      "note": "Questionable on the official Week 17 injury report.",
+      "note": "Questionable (back) after limited practice all week. This line assumes he plays Saturday.",
       "starterNote": "",
       "snapStatus": "unmatched"
     },
@@ -5924,7 +5924,7 @@
       "Standard": 3.09,
       "Half_PPR": 4.47,
       "PPR": 5.85,
-      "note": "",
+      "note": "Absent from the open portion of Saturday practice (abdomen). This line assumes he plays Monday. Check the final game designation.",
       "starterNote": "",
       "snapStatus": "matched"
     },

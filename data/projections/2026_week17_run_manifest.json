@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-02T05:42:19.159795+00:00",
+  "as_of": "2027-01-02T18:15:59.245390+00:00",
   "forecast_week": 17,
   "input_weeks": [
     1,
@@ -40,7 +40,7 @@
     "NYJ": "Cade Klubnik (if Geno Smith does not start)",
     "NE": "Tommy DeVito (questionable)"
   },
-  "update_note": "Friday injury refresh for the remaining 15 games. Official outs and doubtful players were removed. Thursday forecasts are preserved. Check game-day inactives for questionable players.",
+  "update_note": "Saturday morning injury update. Josh Jacobs and Geno Smith are game-time decisions. Woody Marks returned to practice, and Tank Dell missed the open portion of practice. Lines for questionable players assume they play unless marked conditional. Check official inactives before kickoff. Thursday forecasts are preserved.",
   "baseline_as_of": "2026-12-29T21:38:27.471896+00:00",
   "injury_refresh": {
     "recomputed_teams": [
@@ -395,5 +395,55 @@
         "Out"
       ]
     ]
+  },
+  "saturday_morning_refresh": {
+    "as_of": "2027-01-02T18:15:59.245390+00:00",
+    "previous_as_of": "2027-01-02T05:42:19.159795+00:00",
+    "notes_updated": [
+      "Josh Jacobs",
+      "Chris Brooks",
+      "Woody Marks",
+      "Emari Demercado",
+      "Tank Dell",
+      "Cade Klubnik",
+      "Stefon Diggs",
+      "Tre Harris",
+      "LeQuint Allen Jr.",
+      "Audric Estime"
+    ],
+    "numerical_projections_changed": false,
+    "sources": {
+      "official_statuses": "https://www.nfl.com/news/nfl-week-17-injury-report-2026-season",
+      "Jacobs": "https://www.nbcsports.com/fantasy/football/player-news/2027-01-02/lafleur-josh-jacobs-quad-to-be-game-time-decision",
+      "Marks": "https://www.cbssports.com/fantasy/football/news/texans-woody-marks-practicing-saturday/",
+      "Dell": "https://www.rotoballer.com/player-news?pid=30003183&sport=",
+      "Smith": "https://www.cbssports.com/fantasy/football/news/jets-geno-smith-considered-game-time-decision/",
+      "Estime": "https://app.fantasyplaybook.ai/nfl/news/sources/70"
+    }
+  },
+  "verified_out_overrides": {
+    "00-0034827": "a confirmed Week 17 absence",
+    "00-0035689": "a confirmed Week 17 absence",
+    "00-0031610": "a confirmed Week 17 absence",
+    "00-0040236": "a confirmed Week 17 absence",
+    "00-0039893": "a confirmed Week 17 absence",
+    "00-0039894": "a confirmed Week 17 absence",
+    "00-0031381": "a confirmed Week 17 absence",
+    "00-0034365": "a confirmed Week 17 absence",
+    "00-0039066": "an injured reserve designation",
+    "00-0040878": "a confirmed Week 17 absence",
+    "00-0038128": "an injured reserve designation",
+    "00-0039851": "a confirmed Week 17 absence",
+    "00-0040734": "a confirmed Week 17 absence",
+    "00-0040743": "an injured reserve designation",
+    "00-0039923": "a confirmed Week 17 absence",
+    "00-0036912": "a confirmed Week 17 absence",
+    "00-0039299": "a confirmed Week 17 absence",
+    "00-0033280": "a confirmed Week 17 absence",
+    "00-0035719": "a confirmed Week 17 absence",
+    "00-0031408": "a confirmed Week 17 absence",
+    "00-0039361": "a confirmed Week 17 absence",
+    "00-0041438": "a confirmed Week 17 absence",
+    "00-0037742": "a confirmed Week 17 absence"
   }
 }
